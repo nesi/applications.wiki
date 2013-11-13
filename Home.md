@@ -6,8 +6,8 @@ Abaqus (formerly ABAQUS) is a software suite for finite element analysis and com
 
    Versions available:
 
-      * 6.10-EF1
-      * 6.13
+ * 6.10-EF1
+ * 6.13
 
 ### Java
 
@@ -17,6 +17,6 @@ The Java programming language
 
    Versions available:
 
-      * 1.6
-      * 1.7.0_25
+ * 1.6
+ * 1.7.0_25
 
