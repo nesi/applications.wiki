@@ -1,5 +1,6 @@
 
 The Java programming language 
+### Details
 
  * **Homepage**:  http://openjdk.java.net/ 
  * **Versions available**:

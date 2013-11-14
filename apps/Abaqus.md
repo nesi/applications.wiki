@@ -1,5 +1,6 @@
 
 Abaqus (formerly ABAQUS) is a software suite for finite element analysis and computer-aided engineering, originally released in 1978. The name and logo of this software are based on the abacus calculation tool. 
+### Details
 
  * **Homepage**:  http://www.3ds.com/products-services/simulia/portfolio/abaqus 
  * **Versions available**:
@@ -7,6 +8,7 @@ Abaqus (formerly ABAQUS) is a software suite for finite element analysis and com
    * 6.13
  * **Licensing**: Commercial
 #
+### Usage
 
 Interactive with CAE
 
@@ -16,7 +18,7 @@ Icon
 If you want to test your model you must submit it as a job.
 Instructions
 
-Connect to the login node with X forwarding enabled.
+#### Connect to the login node with X forwarding enabled.
 
     ssh -Y you@login.uoa.nesi.org.nz
 
