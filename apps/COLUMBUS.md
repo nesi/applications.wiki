@@ -2,7 +2,7 @@
 ### Details
 
  * **Homepage**:  n/a
-     * **Version available**: 7.0
+ * **Version available**: 7.0
     
 
 

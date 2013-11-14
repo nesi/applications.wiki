@@ -2,7 +2,7 @@
 ### Details
 
  * **Homepage**:  n/a
-     * **Versions available**:
+ * **Versions available**:
    * 2.7.1
    * 2.5.2
    * 2.6.5

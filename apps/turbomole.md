@@ -2,7 +2,7 @@
 ### Details
 
  * **Homepage**:  n/a
-     * **Versions available**:
+ * **Versions available**:
    * mpi
    * smp
    * serial

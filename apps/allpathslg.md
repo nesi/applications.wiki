@@ -2,7 +2,7 @@
 ### Details
 
  * **Homepage**:  n/a
-     * **Version available**: 46436
+ * **Version available**: 46436
     
 
 

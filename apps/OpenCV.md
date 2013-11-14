@@ -2,7 +2,7 @@
 ### Details
 
  * **Homepage**:  n/a
-     * **Version available**: 2.4.5
+ * **Version available**: 2.4.5
     
 
 

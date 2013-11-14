@@ -2,7 +2,7 @@
 ### Details
 
  * **Homepage**:  n/a
-     * **Version available**: 2.2.3-rc7
+ * **Version available**: 2.2.3-rc7
     
 
 

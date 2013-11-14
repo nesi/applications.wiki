@@ -2,7 +2,7 @@
 ### Details
 
  * **Homepage**:  n/a
-     * **Version available**: 1.2.22q
+ * **Version available**: 1.2.22q
     
 
 
