@@ -1,8 +1,4 @@
 
 
-
-   **Homepage**:  n/a
-
-   **Version available**:
-
- * 2.2.3-rc7
+|**Homepage**|  n/a|
+|Version available**|2.2.3-rc7|

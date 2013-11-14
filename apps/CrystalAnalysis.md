@@ -1,8 +1,4 @@
 
 
-
-   **Homepage**:  n/a
-
-   **Version available**:
-
- * 31jul13-sandybridge
+|**Homepage**|  n/a|
+|Version available**|31jul13-sandybridge|

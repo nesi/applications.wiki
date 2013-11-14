@@ -1,9 +1,5 @@
 
 
-
-   **Homepage**:  n/a
-
-   **Versions available**:
-
- * r105
- * r223
+|**Homepage**|  n/a|
+|Versions available**:|r105|
+r223|

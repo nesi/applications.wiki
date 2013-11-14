@@ -1,8 +1,4 @@
 
 
-
-   **Homepage**:  n/a
-
-   **Version available**:
-
- * 5.1.0
+|**Homepage**|  n/a|
+|Version available**|5.1.0|

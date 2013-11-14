@@ -1,10 +1,6 @@
 
 
-
-   **Homepage**:  n/a
-
-   **Versions available**:
-
- * mpi
- * smp
- * serial
+|**Homepage**|  n/a|
+|Versions available**:|mpi|
+smp|
+serial|

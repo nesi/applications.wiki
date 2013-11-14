@@ -1,8 +1,4 @@
 
 
-
-   **Homepage**:  n/a
-
-   **Version available**:
-
- * 0.99
+|**Homepage**|  n/a|
+|Version available**|0.99|
