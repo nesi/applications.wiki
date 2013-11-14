@@ -1,4 +1,4 @@
 
-
-|**Homepage**|  n/a|
-|Version available**|1.07|
+    
+ * **Homepage**:  n/a     * **Version available**: 1.07
+    

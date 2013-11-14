@@ -1,4 +1,4 @@
 
-
-|**Homepage**|  n/a|
-|Version available**|1.8.1|
+    
+ * **Homepage**:  n/a     * **Version available**: 1.8.1
+    

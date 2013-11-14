@@ -1,4 +1,4 @@
 
-
-|**Homepage**|  n/a|
-|Version available**|2013-05-09|
+    
+ * **Homepage**:  n/a     * **Version available**: 2013-05-09
+    
