@@ -1,6 +1,7 @@
 
     
- * **Homepage**:  n/a     * **Versions available**:
+ * **Homepage**:  n/a        
+ * **Versions available**:
    * UoA-FoS-R2012a-test
        * UoA-FoS-R2012a-prev
        * UoA-FoE
