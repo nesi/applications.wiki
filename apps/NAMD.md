@@ -1,9 +1,11 @@
 
-
 ### Details
 
  * **Homepage**:  n/a
- * **Versions available**:
+     * **Versions available**:
    * 2.9-cuda
-   * 2.9-sandybridge
+       * 2.9-sandybridge
+                
+
+
 

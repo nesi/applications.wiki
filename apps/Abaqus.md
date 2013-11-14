@@ -1,4 +1,12 @@
 
+### Details
+
+ * **Homepage**:  http://www.3ds.com/products-services/simulia/portfolio/abaqus 
+     * **Versions available**:
+   * 6.10-EF1
+       * 6.13
+             * **Licensing**: Commercial    
+
 
 ### Description
 
@@ -14,13 +22,7 @@ The Abaqus products use the open-source scripting language Python for scripting 
 Abaqus/CAE uses the fox-toolkit for GUI development.
 
 
-### Details
 
- * **Homepage**:  http://www.3ds.com/products-services/simulia/portfolio/abaqus 
- * **Versions available**:
-   * 6.10-EF1
-   * 6.13
- * **Licensing**: Commercial
 
 ### Usage
 

@@ -1,9 +1,11 @@
 
-
 ### Details
 
  * **Homepage**:  n/a
- * **Versions available**:
+     * **Versions available**:
    * 1.8.7
-   * 1.8.6
+       * 1.8.6
+                
+
+
 
