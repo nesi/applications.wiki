@@ -1,4 +1,4 @@
-### ImageMagick
+
 
 
    **Homepage**:  n/a
