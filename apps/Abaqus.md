@@ -7,6 +7,7 @@ Abaqus (formerly ABAQUS) is a software suite for finite element analysis and com
    * 6.10-EF1
    * 6.13
  * **Licensing**: Commercial
+
 ### Usage
 
 Interactive with CAE
