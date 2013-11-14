@@ -7,4 +7,3 @@
    * mpi
    * smp
    * serial
-

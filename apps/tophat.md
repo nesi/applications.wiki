@@ -6,4 +6,3 @@
  * **Versions available**:
    * 2.0.4
    * 1.3.2
-

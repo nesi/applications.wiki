@@ -6,4 +6,3 @@
  * **Versions available**:
    * 1.1.1
    * .1.1.1.swp
-
