@@ -5,4 +5,3 @@
    * mpi
    * smp
    * serial
-
