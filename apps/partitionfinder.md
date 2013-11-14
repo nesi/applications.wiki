@@ -1,7 +1,7 @@
 
-    
- * **Homepage**:  n/a        
+
+ * **Homepage**:  n/a
+
  * **Versions available**:
    * 1.1.1
-       * .1.1.1.swp
-        
+   * .1.1.1.swp
