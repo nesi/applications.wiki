@@ -11,7 +11,8 @@
 
  * phyml-mpi-sharedfilesystem
 
-``#!/bin/bash 
+```
+#!/bin/bash 
 # PhyML SubmitScript 
 # Optimized for run parallel job of NCORES Cores at NeSI (Pandora-SandyBridge)
 ##########################################################################
@@ -47,7 +48,8 @@ cat $LOADL_HOSTFILE | sort | uniq > machinefile
 ###  Transfering the results to the home directory ($HOME) 
 mkdir -p $HOME/OUT/PhyML/
 cp -pr $SCRATCH_DIR $HOME/OUT/PhyML/
-``
+
+```
 
 
 

@@ -54,7 +54,8 @@ NOTE: This doesn't seem to work with Mac OS X
 
  * abaqus_example
 
-``#@ shell = /bin/bash
+```
+#@ shell = /bin/bash
 #@ job_name = test
 #@ class = default
 #@ group = nesi
@@ -89,7 +90,8 @@ echo "mp_mpirun_path = {HP:'/share/apps/aba/6.10-EF1/External/mpi/hpmpi-2.3/bin/
 echo "mp_rsh_command = 'ssh -x -n -l %U %H %C'" >> abaqus_v6.env
  
 /share/apps/aba/6.10-EF1/exec/abq610ef1.exe job=test input=myinput.inp cpus=10 standard_parallel=all mp_mode=mpi interactive
-``
+
+```
 
 
 
