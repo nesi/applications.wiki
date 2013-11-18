@@ -2,8 +2,10 @@
 ### Details
 
  * **Homepage**:  http://openjdk.java.net/ 
- * **Version available**: 1.7.0_25
-    
+ * **Versions available**:
+   * 1.6
+   * 1.7.0_25
+
 
 The Java programming language
 

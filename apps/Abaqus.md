@@ -3,8 +3,8 @@
 
  * **Homepage**:  http://www.3ds.com/products-services/simulia/portfolio/abaqus 
  * **Versions available**:
-   * 6.13
    * 6.10-EF1
+   * 6.13
  * **Licensing**: Commercial
 
 Abaqus FEA (formerly ABAQUS) is a suite of software applications for finite element analysis and computer-aided engineering,
