@@ -13,7 +13,9 @@ The Java programming language
 
 ### Example jobs
 
-#### [java_sleep](https://github.com/nesi/applications/tree/master//Java/jobs/java_sleep)
+#### Job: [java_sleep](https://github.com/nesi/applications/tree/master//Java/jobs/java_sleep)
+
+##### Job description
 
 ```
 ##########################################################################################
@@ -40,6 +42,11 @@ ulimit -v 13533184 -m 8290304
 
 
 ```
+
+##### Input file(s)
+
+ * [JavaSleep.jar](https://github.com/nesi/applications/tree/master//Java/jobs/java_sleep/files/JavaSleep.jar)
+
 
 
 

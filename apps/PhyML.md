@@ -9,7 +9,9 @@
 
 ### Example jobs
 
-#### [phyml-mpi-sharedfilesystem](https://github.com/nesi/applications/tree/master//PhyML/jobs/phyml-mpi-sharedfilesystem)
+#### Job: [phyml-mpi-sharedfilesystem](https://github.com/nesi/applications/tree/master//PhyML/jobs/phyml-mpi-sharedfilesystem)
+
+##### Job description
 
 ```
 #!/bin/bash 
@@ -50,6 +52,11 @@ mkdir -p $HOME/OUT/PhyML/
 cp -pr $SCRATCH_DIR $HOME/OUT/PhyML/
 
 ```
+
+##### Input file(s)
+
+ * [nucleic](https://github.com/nesi/applications/tree/master//PhyML/jobs/phyml-mpi-sharedfilesystem/files/nucleic)
+
 
 
 
