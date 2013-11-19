@@ -24,6 +24,7 @@
 * [Java](wiki/Java)
 * [MATLAB](wiki/MATLAB)
 * [MaSuRCA](wiki/MaSuRCA)
+* [Meep](wiki/Meep)
 * [MrBayes](wiki/MrBayes)
 * [NAMD](wiki/NAMD)
 * [NCBI-BLAST+](wiki/NCBI-BLAST+)

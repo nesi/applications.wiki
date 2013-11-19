@@ -2,8 +2,11 @@
 ### Details
 
  * **Homepage**:  n/a
- * **Version available**: 12-sandybridge
-    
+ * **Versions available**:
+   * pgi
+   * 12-sandybridge
+   * gcc
+
 
 
 
