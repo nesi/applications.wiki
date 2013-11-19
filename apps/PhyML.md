@@ -55,7 +55,7 @@ cp -pr $SCRATCH_DIR $HOME/OUT/PhyML/
 
 ##### Input file(s)
 
- * [nucleic](https://github.com/nesi/applications/tree/master//PhyML/jobs/phyml-mpi-sharedfilesystem/files/nucleic)
+ * [nucleic](https://github.com/nesi/applications/raw/master//PhyML/jobs/phyml-mpi-sharedfilesystem/files/nucleic)
 
 
 
