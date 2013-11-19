@@ -7,13 +7,5 @@
 
 
 
-### Example jobs
-
- * octave_print
-
-```
-$job.getLl()
-```
-
 
 

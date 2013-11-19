@@ -9,13 +9,5 @@
 
 
 
-### Example jobs
-
- * monolix_original
-
-```
-$job.getLl()
-```
-
 
 

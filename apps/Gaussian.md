@@ -9,13 +9,5 @@
 
 
 
-### Example jobs
-
- * H2O
-
-```
-$job.getLl()
-```
-
 
 

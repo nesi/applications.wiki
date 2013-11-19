@@ -11,25 +11,5 @@
 
 
 
-### Example jobs
-
- * R_rstan_andrew
-
-```
-$job.getLl()
-```
-
- * R_MPI_SNOW_simple
-
-```
-$job.getLl()
-```
-
- * R_version
-
-```
-$job.getLl()
-```
-
 
 
