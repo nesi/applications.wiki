@@ -11,7 +11,7 @@
 
 #### Job: [phyml-mpi-sharedfilesystem](https://github.com/nesi/applications/tree/master//PhyML/jobs/phyml-mpi-sharedfilesystem)
 
-##### Job description
+##### [Job description](https://github.com/nesi/applications/raw/master//PhyML/jobs/phyml-mpi-sharedfilesystem/job.ll)
 
 ```
 #!/bin/bash 

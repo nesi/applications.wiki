@@ -54,7 +54,7 @@ NOTE: This doesn't seem to work with Mac OS X
 
 #### Job: [abaqus_example](https://github.com/nesi/applications/tree/master//Abaqus/jobs/abaqus_example)
 
-##### Job description
+##### [Job description](https://github.com/nesi/applications/raw/master//Abaqus/jobs/abaqus_example/job.ll)
 
 ```
 ##########################################################################################

@@ -15,7 +15,7 @@ The Java programming language
 
 #### Job: [java_sleep](https://github.com/nesi/applications/tree/master//Java/jobs/java_sleep)
 
-##### Job description
+##### [Job description](https://github.com/nesi/applications/raw/master//Java/jobs/java_sleep/job.ll)
 
 ```
 ##########################################################################################
