@@ -5,16 +5,7 @@
  * **Version available**: v145
     
 
-Abaqus FEA (formerly ABAQUS) is a suite of software applications for finite element analysis and computer-aided engineering,
-originally released in 1978. The Abaqus product suite consists of four core software products:
-
- * Abaqus/CAE, or "Complete Abaqus Environment". It is a software application used for both the modeling and analysis of mechanical components and assemblies (pre-processing) and visualizing the finite element analysis result. A subset of Abaqus/CAE including only the post-processing module can be launched independently in the Abaqus/Viewer product.
- * Abaqus/CFD, a Computational Fluid Dynamics software application which is new to Abaqus 6.10
- * Abaqus/Standard, a general-purpose Finite-Element analyzer that employs implicit integration scheme (traditional).
- * Abaqus/Explicit, a special-purpose Finite-Element analyzer that employs explicit integration scheme to solve highly nonlinear systems with many complex contacts under transient loads.
-
-The Abaqus products use the open-source scripting language Python for scripting and customization.
-Abaqus/CAE uses the fox-toolkit for GUI development.
+Abaqus is ... 
 
 
 
@@ -35,6 +26,62 @@ Load the Abaqus module
 
     module load ANSYS/v145
 
+
+
+### Example jobs
+
+#### Job: [ansys_template](https://github.com/nesi/applications/tree/master//ANSYS/jobs/ansys_template)
+
+##### [Job description](https://github.com/nesi/applications/raw/master//ANSYS/jobs/ansys_template/job.ll)
+
+```
+#@ shell = /bin/sh
+#@ job_name = <myjob>.job
+#@ notify_user = <my-email>
+#@ notification = complete
+#@ class = default
+#@ group = nesi
+#@ account_no = /nz/nesi
+#@ wall_clock_limit = 00:30:00
+#@ resources = ConsumableMemory(3000mb) ConsumableVirtualMemory(3000mb)
+#@ job_type = parallel
+#@ total_tasks=40
+#@ requirements = (Feature != "rackA")
+#@ blocking=unlimited
+#@ initialdir = /home/<mydir>
+#@ output = $(job_name).$(jobid).out
+#@ error = $(job_name).$(jobid).err
+#@ queue
+
+# Script to run a CFX job under LoadLeveler
+ANSYS=/share/apps/ansys/v145
+
+# Make sure we use ssh
+CFX5RSH=ssh
+MPI_REMSH=ssh
+export CFX5RSH
+export MPI_REMSH
+
+# Executable and input file.
+defname=M010015.def
+exe=$ANSYS/CFX/bin/cfx5solve
+
+# Get list of hosts, and count them
+ncpu=`cat $LOADL_HOSTFILE|wc -l`
+hostlist=`cat $LOADL_HOSTFILE`
+hostlist=`echo $hostlist | sed 's/ /,/g' `
+
+ulimit -m 3000*1024 -v 3000*1024
+
+# Run the job
+if [ ${ncpu} -lt 2 ] ; then
+  $exe -batch -single -def $defname
+else
+  $exe -batch -single -def $defname -start-method 'HP MPI Distributed Parallel' -partition $ncpu -par-dist $hostlist <-initial-file <my-init-file>>
+fi
+
+
+```
 
 
 
