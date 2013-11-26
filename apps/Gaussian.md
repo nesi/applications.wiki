@@ -42,8 +42,7 @@ In its own input file, Gaussian has flags you can set relating to number of proc
 
 Gaussian Scalability attending to the used method
 
-[Gaussian scalability chart](${DOC_FILE}/Gaussian-scalability.png)
-
+[Gaussian scalability chart](https://raw.github.com/nesi/applications/master/Gaussian/doc/files//Gaussian-scalability.png)
 
 
 
