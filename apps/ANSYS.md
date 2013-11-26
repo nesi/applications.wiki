@@ -31,9 +31,9 @@ Load the Abaqus module
 
 ### Example jobs
 
-#### Job: [ansys_template](https://github.com/nesi/applications/tree/master//ANSYS/jobs/ansys_template)
+#### Job: [ansys_template](https://github.com/nesi/applications/tree/master/ANSYS/jobs/ansys_template)
 
-##### [Job description](https://raw.github.com/nesi/applications/master/ANSYS/ANSYS/jobs/ansys_template/job.ll)
+##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/ansys_template/job.ll))
 
 ```
 #@ shell = /bin/sh

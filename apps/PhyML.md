@@ -15,9 +15,9 @@ There is no documentation for this application provided yet. Please contact eres
 
 ### Example jobs
 
-#### Job: [phyml-mpi-sharedfilesystem](https://github.com/nesi/applications/tree/master//PhyML/jobs/phyml-mpi-sharedfilesystem)
+#### Job: [phyml-mpi-sharedfilesystem](https://github.com/nesi/applications/tree/master/PhyML/jobs/phyml-mpi-sharedfilesystem)
 
-##### [Job description](https://raw.github.com/nesi/applications/master/PhyML/PhyML/jobs/phyml-mpi-sharedfilesystem/job.ll)
+##### Job description ([download](https://raw.github.com/nesi/applications/master/PhyML/jobs/phyml-mpi-sharedfilesystem/job.ll))
 
 ```
 #!/bin/bash 
