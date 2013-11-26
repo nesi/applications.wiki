@@ -52,7 +52,7 @@ ulimit -v 13533184 -m 8290304
 
 ##### Input file(s)
 
- * [JavaSleep.jar](https://raw.github.com/nesi/applications/master/Java/Java/jobs/java_sleep/files/JavaSleep.jar)
+ * [JavaSleep.jar](https://raw.github.com/nesi/applications/master/Java/jobs/java_sleep/files/JavaSleep.jar)
 
 
 
