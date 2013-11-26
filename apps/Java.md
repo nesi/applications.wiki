@@ -20,7 +20,7 @@ There is no documentation for this application provided yet. Please contact eres
 
 ### Example jobs
 
-#### Job: [java_sleep](https://github.com/nesi/applications/tree/master/Java/jobs/java_sleep)
+#### Job: java_sleep ([link](https://github.com/nesi/applications/tree/master/Java/jobs/java_sleep))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/Java/jobs/java_sleep/job.ll))
 
