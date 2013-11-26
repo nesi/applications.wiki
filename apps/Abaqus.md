@@ -1,4 +1,5 @@
 
+
 ### Details
 
  * **Homepage**:  http://www.3ds.com/products-services/simulia/portfolio/abaqus 
@@ -20,16 +21,13 @@ Abaqus/CAE uses the fox-toolkit for GUI development.
 
 
 
-
 ### Usage
 
-##### Interactive with CAE
 
 You can run CAE in interactive mode on one of our build nodes. This is only for design purposes.
 
 NOTE: If you want to test your model you must submit it as a job.
 
-##### Instructions
 
 Connect to the login node with X forwarding enabled.
 
@@ -52,12 +50,11 @@ NOTE: This doesn't seem to work with Mac OS X
 
 
 
-
 ### Example jobs
 
 #### Job: [abaqus_example](https://github.com/nesi/applications/tree/master//Abaqus/jobs/abaqus_example)
 
-##### [Job description](https://github.com/nesi/applications/raw/master//Abaqus/jobs/abaqus_example/job.ll)
+##### [Job description](https://raw.github.com/nesi/applications/master/Abaqus/Abaqus/jobs/abaqus_example/job.ll)
 
 ```
 ##########################################################################################

@@ -1,4 +1,5 @@
 
+
 ### Details
 
  * **Homepage**:  http://openjdk.java.net/ 
@@ -11,9 +12,7 @@ There is no documentation for this application provided yet. Please contact eres
 
 
 
-
 ### Usage
-
 
 
 
@@ -23,7 +22,7 @@ There is no documentation for this application provided yet. Please contact eres
 
 #### Job: [java_sleep](https://github.com/nesi/applications/tree/master//Java/jobs/java_sleep)
 
-##### [Job description](https://github.com/nesi/applications/raw/master//Java/jobs/java_sleep/job.ll)
+##### [Job description](https://raw.github.com/nesi/applications/master/Java/Java/jobs/java_sleep/job.ll)
 
 ```
 ##########################################################################################
@@ -53,7 +52,7 @@ ulimit -v 13533184 -m 8290304
 
 ##### Input file(s)
 
- * [JavaSleep.jar](https://github.com/nesi/applications/raw/master//Java/jobs/java_sleep/files/JavaSleep.jar)
+ * [JavaSleep.jar](https://raw.github.com/nesi/applications/master/Java/Java/jobs/java_sleep/files/JavaSleep.jar)
 
 
 

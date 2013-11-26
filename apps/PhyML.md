@@ -1,4 +1,5 @@
 
+
 ### Details
 
  * **Homepage**:  n/a
@@ -16,7 +17,7 @@ There is no documentation for this application provided yet. Please contact eres
 
 #### Job: [phyml-mpi-sharedfilesystem](https://github.com/nesi/applications/tree/master//PhyML/jobs/phyml-mpi-sharedfilesystem)
 
-##### [Job description](https://github.com/nesi/applications/raw/master//PhyML/jobs/phyml-mpi-sharedfilesystem/job.ll)
+##### [Job description](https://raw.github.com/nesi/applications/master/PhyML/PhyML/jobs/phyml-mpi-sharedfilesystem/job.ll)
 
 ```
 #!/bin/bash 
@@ -60,7 +61,7 @@ cp -pr $SCRATCH_DIR $HOME/OUT/PhyML/
 
 ##### Input file(s)
 
- * [nucleic](https://github.com/nesi/applications/raw/master//PhyML/jobs/phyml-mpi-sharedfilesystem/files/nucleic)
+ * [nucleic](https://raw.github.com/nesi/applications/master/PhyML/PhyML/jobs/phyml-mpi-sharedfilesystem/files/nucleic)
 
 
 

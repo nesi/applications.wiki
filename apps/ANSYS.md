@@ -1,4 +1,5 @@
 
+
 ### Details
 
  * **Homepage**:  http://www.ansys.com 
@@ -9,10 +10,8 @@ Abaqus is ...
 
 
 
-
 ### Usage
 
-##### Instructions
 
 Connect to the login node with X forwarding enabled.
 
@@ -30,12 +29,11 @@ Load the Abaqus module
 
 
 
-
 ### Example jobs
 
 #### Job: [ansys_template](https://github.com/nesi/applications/tree/master//ANSYS/jobs/ansys_template)
 
-##### [Job description](https://github.com/nesi/applications/raw/master//ANSYS/jobs/ansys_template/job.ll)
+##### [Job description](https://raw.github.com/nesi/applications/master/ANSYS/ANSYS/jobs/ansys_template/job.ll)
 
 ```
 #@ shell = /bin/sh
