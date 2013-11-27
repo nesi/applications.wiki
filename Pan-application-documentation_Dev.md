@@ -1,8 +1,9 @@
 #Top 10 applications
 * [Abaqus](Abaqus)
+* [ANSYS](ANSYS)
 * [MATLAB](MATLAB)
 
-#Other applications (alphabetically)
+#All applications (alphabetically)
 ##A
  [Abaqus](Abaqus)-
  [ABYSS](ABYSS)-
