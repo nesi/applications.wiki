@@ -6,7 +6,7 @@
  * **Version available**: 2.3.11
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Integrated Genome Viewer (version 2.3.11)"
 
 
 

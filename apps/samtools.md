@@ -6,7 +6,7 @@
  * **Version available**: 0.1.19
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Sequence alignment map (SAM) Toolkit (version 0.1.19)"
 
 
 

@@ -6,7 +6,7 @@
  * **Version available**: 7.2
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Nonmem (version 7.2)"
 
 
 

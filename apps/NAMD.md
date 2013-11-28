@@ -8,7 +8,7 @@
    * 2.9-sandybridge
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"NAMD : Scalable molecular dynamics - Compiled with Intel Cluster Studio 2013, Charm++ 6.4.0 and FFTW 2.1.5"
 
 
 

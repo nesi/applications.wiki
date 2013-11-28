@@ -2,11 +2,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
+ * **Homepage**:  https://github.com/jameskermode/AtomEye\n" 
  * **Version available**: trunk-418561e
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"AtomEye 3: atomistic configuration viewer"
 
 
 

@@ -6,7 +6,7 @@
  * **Version available**: 1.07
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Plink (Whole Genome Association analysis toolkit (version 1..07)"
 
 
 

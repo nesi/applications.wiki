@@ -6,7 +6,7 @@
  * **Version available**: 1.28
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"AmpliconNoise: Noise removal from sequence amplicons (v. 1.25)"
 
 
 

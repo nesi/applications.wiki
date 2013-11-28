@@ -6,7 +6,7 @@
  * **Version available**: 20120412-sandybridge
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"PhyML: Maximum likelihood phylogenies (version 20120412) Optimized for Intel SandyBridge"
 
 
 

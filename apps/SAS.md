@@ -8,7 +8,7 @@
    * 9.4
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"SAS (version 9.4)"
 
 
 

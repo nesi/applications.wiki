@@ -10,7 +10,7 @@
    * 2.2.26
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"mpiBLAST built against OpenMPI 1.4.3 using GCC"
 
 
 

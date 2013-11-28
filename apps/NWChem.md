@@ -9,7 +9,7 @@
    * 6.3-2013-05-28-sandybridge-testing
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"NWChem 6.3-2013-05-17 compiled with Intel Cluster Studio 2013"
 
 
 

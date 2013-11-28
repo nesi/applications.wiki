@@ -6,7 +6,7 @@
  * **Version available**: 2.75
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"A Java-based GUI front end for WPS, the WRF Preprocessing System"
 
 
 

@@ -6,7 +6,7 @@
  * **Version available**: 1.9.5
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"MaSuRCA (version 1.9.5)"
 
 
 

@@ -6,7 +6,7 @@
  * **Version available**: 3.8.31
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Muscle: A multiple sequence aligner (version 3.8.31)"
 
 
 

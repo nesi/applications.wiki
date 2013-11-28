@@ -6,7 +6,7 @@
  * **Version available**: 01Aug13-noarch
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"SGA - String Graph Assembler - Compiled on 01 Aug 2013 with GCC 4.4.6 (NOARCH)"
 
 
 

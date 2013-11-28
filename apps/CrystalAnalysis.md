@@ -6,7 +6,7 @@
  * **Version available**: 31jul13-sandybridge
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Crystal Analysis Tool - installed on 31 July 2013 from the official Git repository"
 
 
 

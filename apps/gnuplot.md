@@ -6,7 +6,7 @@
  * **Version available**: 4.6.3
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Gnuplot: A portable, command-line driven graphing utility (version 4.6.3)"
 
 
 

@@ -9,7 +9,7 @@
    * pgi
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Amber: A molecular dynamics and refinement package (version 12)"
 
 
 

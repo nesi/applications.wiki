@@ -8,7 +8,7 @@
    * 2.3.0e-sandybridge
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"STAR aligns RNA-seq reads to a reference genome using uncompressed suffix arrays. Version 2.3.0e pre-build"
 
 
 

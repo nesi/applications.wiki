@@ -6,7 +6,7 @@
  * **Version available**: 3.2a
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"snpEff (version 3.2a)"
 
 
 

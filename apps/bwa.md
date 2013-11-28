@@ -6,7 +6,7 @@
  * **Version available**: 0.7.4
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Burrows-Wheeler Alignment Tool 0.7.4"
 
 
 

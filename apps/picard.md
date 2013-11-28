@@ -8,7 +8,7 @@
    * 1.96
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Picard (version 1.19) for working with next generation sequencing data in BAM format"
 
 
 

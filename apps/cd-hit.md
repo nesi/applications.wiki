@@ -6,7 +6,7 @@
  * **Version available**: 3.1.1
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"The CD-HIT sequence clustering tool"
 
 
 

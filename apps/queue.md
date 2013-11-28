@@ -9,7 +9,7 @@
    * 2.6.5
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Queue (version 2.5.2)"
 
 
 

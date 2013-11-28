@@ -6,7 +6,7 @@
  * **Version available**: 0.99
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"A FASTA file indexing and retrieval tool"
 
 
 

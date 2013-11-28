@@ -8,7 +8,7 @@
    * 2.1.2
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Ncview: a netCDF visual browser - version 2.1.2"
 
 
 

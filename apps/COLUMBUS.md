@@ -6,7 +6,7 @@
  * **Version available**: 7.0
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"A collection of programs for high-level ab initio molecular electronic structure calculations"
 
 
 

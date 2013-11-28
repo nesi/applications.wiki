@@ -8,7 +8,7 @@
    * 2.1.0
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Bowtie (version 0.12.7)"
 
 
 

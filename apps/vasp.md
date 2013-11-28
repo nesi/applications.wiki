@@ -6,7 +6,7 @@
  * **Version available**: 5.3.2-sandybridge
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"The Vienna Ab initio Simulation Package version 5.3.2 compiled with Intel Cluster Studio"
 
 
 

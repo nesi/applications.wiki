@@ -6,7 +6,7 @@
  * **Version available**: 1.8.1
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"PHENIX is a software suite for the automated determination of macromolecular structures using X-ray crystallography and other methods."
 
 
 

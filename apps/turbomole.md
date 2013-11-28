@@ -9,7 +9,7 @@
    * smp
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"TURBOMOLE -- electronic structure calculations (v 6.4, serial)"
 
 
 

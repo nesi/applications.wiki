@@ -9,7 +9,7 @@
    * 1.8.0
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"BEAST is a cross-platform program for Bayesian MCMC analysis of molecular sequences (version 1.8.0)"
 
 
 

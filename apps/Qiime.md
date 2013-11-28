@@ -9,7 +9,7 @@
    * 1.7.0_backup
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"QIIME: A collection of bioinformatics workflows (version 1.7.0)"
 
 
 

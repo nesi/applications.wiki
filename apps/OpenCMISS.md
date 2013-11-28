@@ -9,7 +9,7 @@
    * 20131002_intel-2013-testing
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+OpenCMISS: A mathematical modelling environment for complex bioengineering problems (build 2013-10-02)
 
 
 

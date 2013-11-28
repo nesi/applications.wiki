@@ -2,7 +2,7 @@
 
 ### Details
 
- * **Homepage**:  n/a
+ * **Homepage**:  http://www.wrf-model.org 
  * **Versions available**:
    * 2006-sandybridge
    * 2006-westmere
@@ -10,7 +10,7 @@
    * 3.5_ics-2013-sandybridge
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"FLEXPART model is a Lagrangian Particle Dispersion Model developed at the Norwegian Institute - compiled with NetCDF 4.1.3 and PGI 12.5"
 
 
 

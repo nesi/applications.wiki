@@ -6,7 +6,7 @@
  * **Version available**: 2013-05-09
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"GMAP and GSNAP - Version 2013-05-09"
 
 
 

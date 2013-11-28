@@ -6,7 +6,7 @@
  * **Version available**: 2.4.010312
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"CEGMA: (Core Eukaryotic Genes Mapping Approach) is a pipeline for building a set of high reliable set of gene annotations in virtually any eukaryotic genome."
 
 
 

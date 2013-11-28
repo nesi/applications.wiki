@@ -6,7 +6,7 @@
  * **Version available**: 1.1
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"GPU-BLAST: Protein-Protein BLAST 2.2.26+ with GPU support"
 
 
 

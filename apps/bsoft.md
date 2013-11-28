@@ -11,7 +11,7 @@
    * testomp
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Bsoft is a collection of programs and a platform for development of software for image and molecular processing in structural biology"
 
 
 

@@ -6,7 +6,7 @@
  * **Version available**: 6.8.6-1
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"ImageMagic (version 6.8.6-1) for manipulating bitmap images"
 
 
 

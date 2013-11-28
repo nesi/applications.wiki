@@ -6,7 +6,7 @@
  * **Version available**: 1.6.1
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"Migrate estimates effective population sizes and past migration rates beween n populations"
 
 
 

@@ -8,7 +8,7 @@
    * 3.4
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+"WRFDA: The WRF data assimilator (version 3.3.1)"
 
 
 
