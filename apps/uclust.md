@@ -3,7 +3,7 @@
 ### Details
 
  * **Homepage**:   
- * **Version available**: $versions.get(0)
+ * **Version available**: 1.2.22q
     
 
 There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.

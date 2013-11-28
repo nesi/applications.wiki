@@ -3,7 +3,7 @@
 ### Details
 
  * **Homepage**:  http://www.ansys.com 
- * **Version available**: $versions.get(0)
+ * **Version available**: v145
     
 
 Abaqus is ... 
