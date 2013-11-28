@@ -3,7 +3,7 @@
 ### Details
 
  * **Homepage**:  http://www.gnu.org/software/octave/ 
- * **Version available**: 3.6.4
+ * **Version available**: $versions.get(0)
     
 
 test
