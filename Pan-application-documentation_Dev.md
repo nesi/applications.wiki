@@ -5,32 +5,27 @@
 
 #All applications (alphabetically)
 ##A
- [Abaqus](Abaqus)-
- [ABYSS](ABYSS)-
- [allpathslg](allpathslg)-
- [amber](amber)-
- [AmpliconNoise](AmpliconNoise)
- [ANSYS](ANSYS)
- [ant](ant)
- [ANTs](ANTs)
- [AtomEye](AtomEye)
+
+||||||
+|----|----|----|----|----|----|
+ [Abaqus](Abaqus)|[ABYSS](ABYSS)|[allpathslg](allpathslg)|[amber](amber)|[AmpliconNoise](AmpliconNoise)|
+ [ANSYS](ANSYS)|[ant](ant)|[ANTs](ANTs)|[AtomEye](AtomEye)
+
 #B
-[BamTools](BamTools)
- [BEAST](BEAST)
- [BioPerl](BioPerl)
- [BLAST](BLAST)
- [bowtie](bowtie)
- [bsoft](bsoft)
- [bwa](bwa)
+||||||
+|----|----|----|----|----|----|
+[BamTools](BamTools)|[BEAST](BEAST)|[BioPerl](BioPerl)|[BLAST](BLAST)|[bowtie](bowtie)|
+[bsoft](bsoft)|[bwa](bwa)|
 #C
- [cd-hit](cd-hit)
- [cdbfasta](cdbfasta)
- [cegma](cegma)
- [COLUMBUS](COLUMBUS)
- [CrystalAnalysis](CrystalAnalysis)
- [Cytoscape](Cytoscape)
+
+||||||
+|----|----|----|----|----|----|
+ [cd-hit](cd-hit)|[cdbfasta](cdbfasta)|[cegma](cegma)|[COLUMBUS](COLUMBUS)|[CrystalAnalysis](CrystalAnalysis)|
+[Cytoscape](Cytoscape)|
 #E
-  [eeglab](eeglab)
+||||||
+|----|----|----|----|----|----|
+  [eeglab](eeglab)|
 
 
 (old lay-out below)
