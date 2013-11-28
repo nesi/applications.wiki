@@ -8,7 +8,7 @@
    * 2.1.0
 
 
-"Bowtie (version 0.12.7)"
+Bowtie (version 0.12.7)
 
 
 

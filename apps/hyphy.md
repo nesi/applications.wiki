@@ -6,7 +6,7 @@
  * **Version available**: 2.22
     
 
-"hyphy: Hypothesis testing using Phylogenies"
+hyphy: Hypothesis testing using Phylogenies
 
 
 

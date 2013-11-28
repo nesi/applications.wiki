@@ -8,7 +8,7 @@
    * 3.4
 
 
-"WRFDA: The WRF data assimilator (version 3.3.1)"
+WRFDA: The WRF data assimilator (version 3.3.1)
 
 
 

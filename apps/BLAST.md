@@ -10,7 +10,7 @@
    * 2.2.26
 
 
-"mpiBLAST built against OpenMPI 1.4.3 using GCC"
+mpiBLAST built against OpenMPI 1.4.3 using GCC
 
 
 

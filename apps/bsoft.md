@@ -11,7 +11,7 @@
    * testomp
 
 
-"Bsoft is a collection of programs and a platform for development of software for image and molecular processing in structural biology"
+Bsoft is a collection of programs and a platform for development of software for image and molecular processing in structural biology
 
 
 

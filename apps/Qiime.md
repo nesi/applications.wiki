@@ -9,7 +9,7 @@
    * 1.7.0_backup
 
 
-"QIIME: A collection of bioinformatics workflows (version 1.7.0)"
+QIIME: A collection of bioinformatics workflows (version 1.7.0)
 
 
 

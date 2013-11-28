@@ -8,7 +8,7 @@
    * 2.7.4
 
 
-"An environment in which Python 2.7.4 is the default python"
+An environment in which Python 2.7.4 is the default python
 
 
 

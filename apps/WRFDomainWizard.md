@@ -6,7 +6,7 @@
  * **Version available**: 2.75
     
 
-"A Java-based GUI front end for WPS, the WRF Preprocessing System"
+A Java-based GUI front end for WPS, the WRF Preprocessing System
 
 
 

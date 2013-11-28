@@ -21,7 +21,7 @@
    * pgi
 
 
-"Compiled with Intel Cluster Studio XE 2013 (SERIAL)"
+Compiled with Intel Cluster Studio XE 2013 (SERIAL)
 
 
 

@@ -10,7 +10,7 @@
    * 3.5_ics-2013-sandybridge
 
 
-"FLEXPART model is a Lagrangian Particle Dispersion Model developed at the Norwegian Institute - compiled with NetCDF 4.1.3 and PGI 12.5"
+FLEXPART model is a Lagrangian Particle Dispersion Model developed at the Norwegian Institute - compiled with NetCDF 4.1.3 and PGI 12.5
 
 
 

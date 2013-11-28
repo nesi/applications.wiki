@@ -6,7 +6,7 @@
  * **Version available**: 0.99
     
 
-"A FASTA file indexing and retrieval tool"
+A FASTA file indexing and retrieval tool
 
 
 

@@ -9,7 +9,7 @@
    * 6.3-2013-05-28-sandybridge-testing
 
 
-"NWChem 6.3-2013-05-17 compiled with Intel Cluster Studio 2013"
+NWChem 6.3-2013-05-17 compiled with Intel Cluster Studio 2013
 
 
 

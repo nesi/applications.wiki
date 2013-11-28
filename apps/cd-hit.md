@@ -6,7 +6,7 @@
  * **Version available**: 3.1.1
     
 
-"The CD-HIT sequence clustering tool"
+The CD-HIT sequence clustering tool
 
 
 
