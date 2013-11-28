@@ -8,7 +8,7 @@
 ## All applications (alphabetically)
 
 
-### a
+### A
 
 * [Abaqus](wiki/Abaqus)
 * [ABYSS](wiki/ABYSS)
@@ -20,7 +20,7 @@
 * [ANTs](wiki/ANTs)
 * [AtomEye](wiki/AtomEye)
 
-### b
+### B
 
 * [BamTools](wiki/BamTools)
 * [BEAST](wiki/BEAST)
@@ -30,7 +30,7 @@
 * [bsoft](wiki/bsoft)
 * [bwa](wiki/bwa)
 
-### c
+### C
 
 * [cd-hit](wiki/cd-hit)
 * [cdbfasta](wiki/cdbfasta)
@@ -39,21 +39,21 @@
 * [CrystalAnalysis](wiki/CrystalAnalysis)
 * [Cytoscape](wiki/Cytoscape)
 
-### d
+### D
 
 
-### e
+### E
 
 * [eeglab](wiki/eeglab)
 
-### f
+### F
 
 * [FASTASplitN](wiki/FASTASplitN)
 * [FastTree](wiki/FastTree)
 * [flexpart-wrf](wiki/flexpart-wrf)
 * [FSL](wiki/FSL)
 
-### g
+### G
 
 * [GATK](wiki/GATK)
 * [Gaussian](wiki/Gaussian)
@@ -66,30 +66,30 @@
 * [gpublast](wiki/gpublast)
 * [gromacs](wiki/gromacs)
 
-### h
+### H
 
 * [hmmer](wiki/hmmer)
 * [hyphy](wiki/hyphy)
 
-### i
+### I
 
 * [IGV](wiki/IGV)
 * [ImageMagick](wiki/ImageMagick)
 * [Instruct](wiki/Instruct)
 * [ITK](wiki/ITK)
 
-### j
+### J
 
 * [Java](wiki/Java)
 
-### k
+### K
 
 
-### l
+### L
 
 * [lammps](wiki/lammps)
 
-### m
+### M
 
 * [MaSuRCA](wiki/MaSuRCA)
 * [MATLAB](wiki/MATLAB)
@@ -104,7 +104,7 @@
 * [msvar](wiki/msvar)
 * [muscle](wiki/muscle)
 
-### n
+### N
 
 * [NAMD](wiki/NAMD)
 * [NCBI-BLAST+](wiki/NCBI-BLAST+)
@@ -113,7 +113,7 @@
 * [nonmem](wiki/nonmem)
 * [NWChem](wiki/NWChem)
 
-### o
+### O
 
 * [Octave](wiki/Octave)
 * [OpenBUGS](wiki/OpenBUGS)
@@ -122,7 +122,7 @@
 * [orca](wiki/orca)
 * [ovito](wiki/ovito)
 
-### p
+### P
 
 * [partitionfinder](wiki/partitionfinder)
 * [phenix](wiki/phenix)
@@ -132,19 +132,19 @@
 * [plink](wiki/plink)
 * [Python](wiki/Python)
 
-### q
+### Q
 
 * [Qiime](wiki/Qiime)
 * [queue](wiki/queue)
 
-### r
+### R
 
 * [R](wiki/R)
 * [RAxML](wiki/RAxML)
 * [rdp_classifier](wiki/rdp_classifier)
 * [rna-star](wiki/rna-star)
 
-### s
+### S
 
 * [samtools](wiki/samtools)
 * [SAS](wiki/SAS)
@@ -156,7 +156,7 @@
 * [sratoolkit](wiki/sratoolkit)
 * [sspace-basic](wiki/sspace-basic)
 
-### t
+### T
 
 * [tabix](wiki/tabix)
 * [tophat](wiki/tophat)
@@ -164,18 +164,18 @@
 * [trinity](wiki/trinity)
 * [turbomole](wiki/turbomole)
 
-### u
+### U
 
 * [uclust](wiki/uclust)
 * [UltraBEAST](wiki/UltraBEAST)
 
-### v
+### V
 
 * [vasp](wiki/vasp)
 * [vcftools](wiki/vcftools)
 * [velvet](wiki/velvet)
 
-### w
+### W
 
 * [wise](wiki/wise)
 * [WPS](wiki/WPS)
@@ -183,11 +183,11 @@
 * [WRFDA](wiki/WRFDA)
 * [WRFDomainWizard](wiki/WRFDomainWizard)
 
-### x
+### X
 
 
-### y
+### Y
 
 
-### z
+### Z
 
