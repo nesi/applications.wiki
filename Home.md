@@ -2,6 +2,7 @@
 ## Top applications
 
 * [ANSYS](wiki/ANSYS)
+* [BLAST](wiki/BLAST)
 * [gromacs](wiki/gromacs)
 * [MATLAB](wiki/MATLAB)
 * [Octave](wiki/Octave)
