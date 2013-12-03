@@ -1,7 +1,6 @@
 
 ## Top applications
 
-* [Abaqus](wiki/Abaqus)
 * [Java](wiki/Java)
 
 
@@ -64,7 +63,6 @@
 * [gnuplot](wiki/gnuplot)
 * [gplot](wiki/gplot)
 * [gplots](wiki/gplots)
-* [gpublast](wiki/gpublast)
 * [gromacs](wiki/gromacs)
 
 ### H
