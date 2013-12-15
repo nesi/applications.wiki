@@ -56,6 +56,10 @@ matlab -nodesktop -nosplash -r fftex
 
 ```
 
+##### Input file(s)
+
+ * fftex.m ([download](https://raw.github.com/nesi/applications/master/MATLAB/jobs/fftex/files/fftex.m))
+
 
 
 
