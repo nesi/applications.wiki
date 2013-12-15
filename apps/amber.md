@@ -9,7 +9,7 @@
    * pgi
 
 
-Amber: A molecular dynamics and refinement package (version 12)
+Molecular dynamics and refinement package
 
 
 

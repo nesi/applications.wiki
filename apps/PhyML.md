@@ -6,7 +6,7 @@
  * **Version available**: 20120412-sandybridge
     
 
-PhyML: Maximum likelihood phylogenies (version 20120412) Optimized for Intel SandyBridge
+Maximum likelihood phylogenies
 
 
 

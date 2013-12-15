@@ -8,7 +8,7 @@
    * 3.0.0-sandybridge
 
 
-The Orca computational chemistry package (version 3.0.0)
+The Orca computational chemistry package (version 2.9.1)
 
 
 

@@ -9,7 +9,7 @@
    * 1.8.0
 
 
-BEAST is a cross-platform program for Bayesian MCMC analysis of molecular sequences (version 1.8.0)
+Bayesian MCMC analysis of molecular sequences
 
 
 

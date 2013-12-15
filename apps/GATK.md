@@ -10,7 +10,7 @@
    * 2.7.1
 
 
-Genome Analysis Toolkit (GATK) (version 2.5-2)
+Genome Analysis Toolkit
 
 
 

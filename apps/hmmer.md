@@ -8,7 +8,7 @@
    * 3.0-ics-2013-serial-sandybridge
 
 
-Compiled with Intel Cluster Studio XE 2013 (SERIAL)
+Protein sequence search and alignment with Hidden Markov Models
 
 
 

@@ -8,7 +8,7 @@
    * 1.1.1
 
 
-Python-based tools for selecting best-fit partitioning schemes and models of molecular evolution for nucleotide and amino acid alignments.
+Best-fit partitioning schemes and models of molecular evolution for alignments
 
 
 

@@ -6,7 +6,7 @@
  * **Version available**: 1.07
     
 
-Plink (Whole Genome Association analysis toolkit (version 1..07)
+Whole Genome Association analysis toolkit
 
 
 
