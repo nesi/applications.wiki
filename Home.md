@@ -4,7 +4,6 @@
 * [Abaqus](wiki/Abaqus)
 * [ANSYS](wiki/ANSYS)
 * [BLAST](wiki/BLAST)
-* [bsoft](wiki/bsoft)
 * [Gaussian](wiki/Gaussian)
 * [MATLAB](wiki/MATLAB)
 * [Octave](wiki/Octave)
