@@ -1,11 +1,16 @@
 
 ## Top applications
 
+* [Abaqus](wiki/Abaqus)
 * [ANSYS](wiki/ANSYS)
+* [BLAST](wiki/BLAST)
+* [bsoft](wiki/bsoft)
 * [Gaussian](wiki/Gaussian)
-* [gromacs](wiki/gromacs)
 * [MATLAB](wiki/MATLAB)
 * [Octave](wiki/Octave)
+* [Python](wiki/Python)
+* [R](wiki/R)
+* [vasp](wiki/vasp)
 
 
 ## All applications (alphabetically)

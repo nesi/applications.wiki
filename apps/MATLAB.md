@@ -20,6 +20,11 @@ MATLAB provides a number of features for documenting and sharing your work. You 
 
 
 
+### Usage
+
+Unfortunately, maxNumCompThreads() call is deprecated and may not work as desired. Matlab will try to use all available CPUs significantly affecting the performance of other jobs located on the same node. In order to prevent this from happening it is advisable to add the following Loadleveler directive:
+#@ node_usage=not_shared
+
 
 
 

@@ -6,25 +6,29 @@
  * **Version available**: v145
     
 
-Abaqus is ... 
+ANSYS, Inc. is an engineering simulation software (computer-aided engineering, or CAE) that is headquartered in Canonsburg, Pennsylvania, United States.
 
 
 
 ### Usage
 
+To run an Ansys job, have a look at the load-leveler file below.
+
+To post-process your data:
 
 Connect to the login node with X forwarding enabled.
 
-    ssh -Y you@login.uoa.nesi.org.nz
+    ssh -YC you@login.uoa.nesi.org.nz
 
 Then connect to one of the build nodes:
 
-    ssh -Y build-gpu-p
+    ssh -YC build-gpu-p
 
 Load the Abaqus module
 
     module load ANSYS/v145
 
+And run your post-processing tool, e.g. cfx-post. 
 
 
 
