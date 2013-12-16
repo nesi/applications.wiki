@@ -28,11 +28,74 @@ R provides a wide variety of statistical (linear and nonlinear modelling, classi
 
 ### Usage
 
-* Plots and graphics
+Plots usually require interactive operations/windows to be commenced. To avoid this and to capture graphical output redirection can be used. Below is an example of redirecting plots to an external png file: 
+```
+png(filename="plot.png")  # This line is added to redirect plots below to plot.png file
+par(mfrow=c(2,1))
+plot(dispersed,type="l",ylab="dispersed")
+plot(nondispersed,type="l",ylab="nondispersed")
+```
 
-* Plots and graphics
+If you can see the list of available libraries in by typing library() at the R prompt.
+```
+R
+...
+> library()
+```
+
+To install more libraries use install.packages("package_name"). It's best to do this from one of the build nodes, for example, to install the sampling library:
+```
+ssh build-gpu-p
+R
+...
+> install.packages("sampling")
+```
+You may be asked to select a directory for installing libraries. The default location is recommended.
+If you are installing several packages, the first may be ask you to choose a download mirror. New Zealand should be listed.
+
+You can confirm the library has been installed by using the library() command:
+```
+> library(package_name)
+```
+At the R command prompt when you want to quit R type quit(). You will be asked "Save workspace image? [y/n/c]".  Type n. 
+If you have any issues or questions about installing R libraries, please contact us.
 
 
+
+
+### Example jobs
+
+#### Job: example ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/example))
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/example/job.ll))
+
+```
+#@ shell = /bin/bash
+#@ job_name = R_test
+#@ class = default
+#@ group = nesi
+#@ account_no = uoa
+#@ wall_clock_limit = 00:30:00
+#@ resources = ConsumableMemory(4096mb) ConsumableVirtualMemory(4096mb)
+#@ job_type = serial
+#@ parallel_threads = 1
+#@ initialdir = ~/demo
+#@ output = stdout.txt
+#@ error = stderr.txt
+#@ queue
+ 
+# Enforce memory constraints for jobs running on single nodes. Value is in KB
+let "limit = 4096 * 1024"
+ulimit -v ${limit} -m ${limit}
+ 
+ 
+R CMD BATCH test.R
+
+```
+
+##### Input file(s)
+
+ * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/example/files/test.R))
 
 
 
