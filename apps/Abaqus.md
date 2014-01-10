@@ -6,7 +6,7 @@
  * **Versions available**:
    * 6.10-EF1
    * 6.13
- * **Licensing**: Commercial,top_app
+ * **Licensing**: Commercial
 
 Abaqus FEA (formerly ABAQUS) is a suite of software applications for finite element analysis and computer-aided engineering,
 originally released in 1978. The Abaqus product suite consists of four core software products:

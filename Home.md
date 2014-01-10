@@ -3,13 +3,11 @@
 
 * [Abaqus](wiki/Abaqus)
 * [ANSYS](wiki/ANSYS)
-* [BLAST](wiki/BLAST)
 * [Gaussian](wiki/Gaussian)
+* [gromacs](wiki/gromacs)
 * [MATLAB](wiki/MATLAB)
+* [NCBI-BLAST+](wiki/NCBI-BLAST+)
 * [Octave](wiki/Octave)
-* [Python](wiki/Python)
-* [R](wiki/R)
-* [vasp](wiki/vasp)
 
 
 ## All applications (alphabetically)

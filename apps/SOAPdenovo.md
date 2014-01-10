@@ -8,7 +8,7 @@
    * r223
 
 
-SOAPdenovo (version r105)
+SOAPdenovo (version r223)
 
 
 
