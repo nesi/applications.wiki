@@ -26,5 +26,76 @@ Databases are located in /share/db/blast/db and will be updated on the 1st of th
 
 
 
+### Example jobs
+
+#### Job: multi-core ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core))
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/multi-core/job.ll))
+
+```
+#@ shell = /bin/bash
+#@ job_name = blast+
+#@ job_type = serial
+#@ parallel_threads = 12
+#@ wall_clock_limit = 00:30:00
+#@ class = default
+#@ group = nesi
+#@ initialdir = $(home)
+#@ output = $(job_name).$(jobid).$(stepid).out
+#@ error = $(job_name).$(jobid).$(stepid).err
+#@ resources = ConsumableMemory(2048mb) ConsumableVirtualMemory(2048mb)
+#@ queue
+ 
+# Enforce memory constraints for jobs running on single nodes. Value is in KB
+let "limit = 2048 * 1024"
+ulimit -v ${limit} -m ${limit}
+ 
+# Load the BLAST module
+module load NCBI-BLAST+/2.2.28
+ 
+# Run the query
+blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -num_threads 12 -out output.txt
+
+```
+
+##### Input file(s)
+
+ * test.fas ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/multi-core/files/test.fas))
+
+
+#### Job: single ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single))
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/single/job.ll))
+
+```
+#@ shell = /bin/bash
+#@ job_name = blast+
+#@ job_type = serial
+#@ wall_clock_limit = 00:30:00
+#@ class = default
+#@ group = nesi
+#@ initialdir = $(home)
+#@ output = $(job_name).$(jobid).$(stepid).out
+#@ error = $(job_name).$(jobid).$(stepid).err
+#@ resources = ConsumableMemory(2048mb) ConsumableVirtualMemory(2048mb)
+#@ queue
+ 
+# Enforce memory constraints for jobs running on single nodes. Value is in KB
+let "limit = 2048 * 1024"
+ulimit -v ${limit} -m ${limit}
+ 
+# Load the BLAST module
+module load NCBI-BLAST+/2.2.28
+ 
+# Run the query
+blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -out output.txt
+
+```
+
+##### Input file(s)
+
+ * test.fas ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/single/files/test.fas))
+
+
 
 
