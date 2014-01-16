@@ -42,6 +42,7 @@
 * [cegma](wiki/cegma)
 * [clustalw](wiki/clustalw)
 * [COLUMBUS](wiki/COLUMBUS)
+* [consel](wiki/consel)
 * [CrystalAnalysis](wiki/CrystalAnalysis)
 * [Cytoscape](wiki/Cytoscape)
 
@@ -65,6 +66,7 @@
 * [Gaussian](wiki/Gaussian)
 * [geneid](wiki/geneid)
 * [gerris](wiki/gerris)
+* [gfsview](wiki/gfsview)
 * [gmap](wiki/gmap)
 * [gnuplot](wiki/gnuplot)
 * [gplot](wiki/gplot)
@@ -86,6 +88,7 @@
 ### J
 
 * [Java](wiki/Java)
+* [julia](wiki/julia)
 
 ### K
 
@@ -119,6 +122,7 @@
 
 ### O
 
+* [Oases](wiki/Oases)
 * [Octave](wiki/Octave)
 * [OpenBUGS](wiki/OpenBUGS)
 * [OpenCMISS](wiki/OpenCMISS)
@@ -130,6 +134,7 @@
 
 * [partitionfinder](wiki/partitionfinder)
 * [phenix](wiki/phenix)
+* [PhyloBayesMPI](wiki/PhyloBayesMPI)
 * [PhyML](wiki/PhyML)
 * [PhymmBL](wiki/PhymmBL)
 * [picard](wiki/picard)

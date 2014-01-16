@@ -3,8 +3,10 @@
 ### Details
 
  * **Homepage**:  http://www.ansys.com 
- * **Version available**: v145
-    
+ * **Versions available**:
+   * v145
+   * v150
+ * **Licensing**: Commercial
 
 Abaqus is ... 
 
