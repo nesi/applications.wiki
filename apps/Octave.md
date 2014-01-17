@@ -17,5 +17,44 @@ module load Octave/3.6.4
 
 
 
+### Example jobs
+
+#### Job: octave_print ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/octave_print))
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave_print/job.ll))
+
+```
+#! /bin/bash
+# @ job_name	   = getting_started
+# @ job_type       = serial
+# @ initialdir     = $(home)/Octave
+# @ input          = /dev/null
+# @ output         = $(home)/stdout.txt
+# @ error          = $(home)/stderr.txt
+# @ wall_clock_limit = 1:00
+# @ class          = default
+# @ account_no = uoa
+# @ restart        = no
+# @ resources   =  ConsumableMemory(2048mb) ConsumableVirtualMemory(2048mb)
+# @ group   = nesi
+# @ shell = /bin/bash
+# @ notification = complete
+# @ queue
+#
+
+module load Octave/3.6.4
+
+let "limit = 2048 * 1024"
+ulimit -v ${limit} -m ${limit}
+octave  'myTest.m'
+
+
+```
+
+##### Input file(s)
+
+ * script.m ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave_print/files/script.m))
+
+
 
 
