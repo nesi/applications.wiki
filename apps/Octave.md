@@ -53,7 +53,7 @@ octave  'myTest.m'
 
 ##### Input file(s)
 
- * script.m ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave_print/files/script.m))
+ * myTest.m ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave_print/files/myTest.m))
 
 
 
