@@ -180,6 +180,7 @@
 
 ### V
 
+* [vasp](wiki/vasp)
 * [vcftools](wiki/vcftools)
 * [velvet](wiki/velvet)
 
