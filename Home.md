@@ -48,6 +48,7 @@
 
 ### D
 
+* [Delft3D](wiki/Delft3D)
 
 ### E
 
@@ -117,6 +118,7 @@
 * [NCBI-BLAST+](wiki/NCBI-BLAST+)
 * [ncview](wiki/ncview)
 * [NetLogo](wiki/NetLogo)
+* [NEURON](wiki/NEURON)
 * [nonmem](wiki/nonmem)
 * [NWChem](wiki/NWChem)
 
@@ -132,6 +134,7 @@
 
 ### P
 
+* [Paraview](wiki/Paraview)
 * [partitionfinder](wiki/partitionfinder)
 * [phenix](wiki/phenix)
 * [PhyloBayesMPI](wiki/PhyloBayesMPI)
