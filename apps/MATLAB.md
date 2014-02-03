@@ -23,11 +23,18 @@ MATLAB provides a number of features for documenting and sharing your work. You 
 
 ### Usage
 
-
+#### Licensing
 
 University of Auckland, Faculty of Science: all versions with FoS 
 
 University of Auckland, Faculty of Engineering: all versions with FoE
+
+#### Single and Multi-core usage
+
+Matlab runs by default in multi-core mode. However, it does not allow to control to amount of CPUs used. This makes that your job may interfere with other users jobs. Therefore, you have have two options:
+
++ run Matlab with the '-singleCompThread' flag.
++ reserve a whole node, by adding '#@ node_usage=not_shared' to the submission script. 
 
 
 
