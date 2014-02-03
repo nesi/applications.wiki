@@ -23,6 +23,8 @@ MATLAB provides a number of features for documenting and sharing your work. You 
 
 ### Usage
 
+#### Licensing
+
 University of Auckland, Faculty of Science: all versions with FoS 
 University of Auckland, Faculty of Engineering: all versions with FoE
 
