@@ -130,7 +130,7 @@ module load ANSYS/v150
 # and writes the results fluent.dat. 
 # 'yes' is the answer to 'do you want to overwrite data in fluent.dat'
 
-fluent -v2d -g -t8 -cnf=$LOADL_HOSTFILE -pinfiniband -ssh << EOFluentInput > output.dat
+fluent -v2d -g -cnf=$LOADL_HOSTFILE -pinfiniband -ssh << EOFluentInput > output.dat
   rc fluent.cas
   rd fluent.dat
   /solve/init/init
