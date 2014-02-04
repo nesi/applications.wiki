@@ -8,25 +8,40 @@
    * v150
  * **Licensing**: Commercial
 
-Abaqus is ... 
+ANSYS, Inc. is an engineering simulation software (computer-aided engineering, or CAE) that is headquartered in Canonsburg, Pennsylvania, United States.
+
+ANSYS Fluent software contains the broad physical modeling capabilities needed to model flow, turbulence, heat transfer, and reactions for industrial applications ranging from air flow over an aircraft wing to combustion in a furnace, from bubble columns to oil platforms, from blood flow to semiconductor manufacturing, and from clean room design to wastewater treatment plants. Special models that give the software the ability to model in-cylinder combustion, aeroacoustics, turbomachinery, and multiphase systems have served to broaden its reach. 
 
 
 
 ### Usage
 
+#### Connecting to the build node
 
-Connect to the login node with X forwarding enabled.
+You can use the graphical interfaces of Ansys on the build nodes. Be aware that there are limitations for processes running on the build nodes, e.g., run time is limited. 
+
+First connect to the login node with X forwarding enabled:
 
     ssh -Y you@login.uoa.nesi.org.nz
 
 Then connect to one of the build nodes:
 
-    ssh -Y build-gpu-p
+    ssh -YC build
 
-Load the Abaqus module
+Load the Abaqus module:
 
     module load ANSYS/v145
 
+Run e.g.
+	fluent
+or
+	cfx5post
+and the GUI will appear. 
+
+#### Running compute jobs
+
+See the two example jobs below. You can submit them to the compute nodes by running
+	llsubmit job.ll
 
 
 
