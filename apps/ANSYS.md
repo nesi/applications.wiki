@@ -22,7 +22,7 @@ You can use the graphical interfaces of Ansys on the build nodes. Be aware that 
 
 First connect to the login node with X forwarding enabled:
 
-    ssh -Y you@login.uoa.nesi.org.nz
+    ssh -CY you@login.uoa.nesi.org.nz
 
 Then connect to one of the build nodes:
 
@@ -33,14 +33,19 @@ Load the Abaqus module:
     module load ANSYS/v145
 
 Run e.g.
+	
 	fluent
-or
+
+or	
+
 	cfx5post
+
 and the GUI will appear. 
 
 #### Running compute jobs
 
 See the two example jobs below. You can submit them to the compute nodes by running
+	
 	llsubmit job.ll
 
 
