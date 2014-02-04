@@ -102,10 +102,10 @@ fi
 #@ group = nesi
 #@ account_no = uoa
 #@ environment=COPY_ALL
-#@ wall_clock_limit = 12:00:00
+#@ wall_clock_limit = 00:30:00
 #@ resources = ConsumableMemory(1048mb) ConsumableVirtualMemory(1048mb)
 #@ job_type = parallel
-#@ initialdir = /gpfs1m/users/aper001
+#@ initialdir = $(HOME)
 #@ total_tasks=8
 #@ output = $(job_name).$(jobid).out
 #@ error = $(job_name).$(jobid).err
