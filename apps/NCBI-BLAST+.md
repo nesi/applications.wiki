@@ -42,7 +42,7 @@ Databases are located in /share/db/blast/db and will be updated on the 1st of th
 #@ class = default
 #@ group = nesi
 #@ account_no = uoa12345
-#@ initialdir = $(home)
+#@ initialdir = /projects/uoa12345
 #@ output = $(job_name).$(jobid).$(stepid).out
 #@ error = $(job_name).$(jobid).$(stepid).err
 #@ resources = ConsumableMemory(2048mb) ConsumableVirtualMemory(2048mb)
@@ -76,8 +76,8 @@ blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -num_threa
 #@ wall_clock_limit = 00:30:00
 #@ class = default
 #@ group = nesi
-#@ initialdir = $(home)
 #@ account_no = uoa12345
+#@ initialdir = /projects/uoa12345
 #@ output = $(job_name).$(jobid).$(stepid).out
 #@ error = $(job_name).$(jobid).$(stepid).err
 #@ resources = ConsumableMemory(2048mb) ConsumableVirtualMemory(2048mb)

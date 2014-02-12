@@ -65,13 +65,13 @@ See the two example jobs below. You can submit them to the compute nodes by runn
 #@ class = default
 #@ group = nesi
 #@ account_no = uoa12345
+#@ initialdir = /projects/uoa12345
 #@ wall_clock_limit = 00:30:00
 #@ resources = ConsumableMemory(3000mb) ConsumableVirtualMemory(3000mb)
 #@ job_type = parallel
 #@ total_tasks=40
 #@ requirements = (Feature != "rackA")
 #@ blocking=unlimited
-#@ initialdir = /home/<mydir>
 #@ output = $(job_name).$(jobid).out
 #@ error = $(job_name).$(jobid).err
 #@ queue
@@ -121,11 +121,11 @@ fi
 #@ class = default
 #@ group = nesi
 #@ account_no = uoa12345
+#@ initialdir = /projects/uoa12345
 #@ environment=COPY_ALL
 #@ wall_clock_limit = 00:30:00
 #@ resources = ConsumableMemory(1048mb) ConsumableVirtualMemory(1048mb)
 #@ job_type = parallel
-#@ initialdir = $(HOME)
 #@ total_tasks=8
 #@ output = $(job_name).$(jobid).out
 #@ error = $(job_name).$(jobid).err

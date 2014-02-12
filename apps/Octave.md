@@ -25,7 +25,7 @@ module load Octave/3.6.4
 
 ```
 #! /bin/bash
-#@ job_name	   = getting_started
+#@ job_name	      = getting_started
 #@ job_type       = serial
 #@ initialdir     = $(home)/Octave
 #@ input          = /dev/null
@@ -33,12 +33,13 @@ module load Octave/3.6.4
 #@ error          = $(home)/stderr.txt
 #@ wall_clock_limit = 1:00
 #@ class          = default
-#@ account_no = uoa12345
+#@ account_no     = uoa12345
+#@ initialdir     = /projects/uoa12345
 #@ restart        = no
-#@ resources   =  ConsumableMemory(2048mb) ConsumableVirtualMemory(2048mb)
-#@ group   = nesi
-#@ shell = /bin/bash
-#@ notification = complete
+#@ resources      =  ConsumableMemory(2048mb) ConsumableVirtualMemory(2048mb)
+#@ group          = nesi
+#@ shell          = /bin/bash
+#@ notification   = complete
 #@ queue
 #
 

@@ -27,7 +27,8 @@ Maximum likelihood phylogenies
 #@ job_name = PhyML_TEST
 #@ class = default
 #@ group = nesi
-#@ account_no = uoa
+#@ account_no = uoa123456
+#@ initialdir = /projects/uoa12345
 #@ notification = never
 #@ wall_clock_limit = 00:20:00
 #@ resources = ConsumableMemory(4096mb) ConsumableVirtualMemory(4096mb)

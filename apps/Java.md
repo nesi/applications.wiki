@@ -36,6 +36,7 @@ Java is a computer programming language that is concurrent, class-based, object-
 #@ resources   =  ConsumableMemory(8096) ConsumableVirtualMemory(8096)
 #@ group   = nesi
 #@ account_no = uoa12345
+#@ initialdir = /projects/uoa12345
 #@ shell = /bin/bash
 #@ queue
 

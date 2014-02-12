@@ -60,11 +60,11 @@ Matlab runs by default in multi-core mode. However, it does not allow to control
 #@ class = default
 #@ group = nesi
 #@ account_no = uoa12345
+#@ initialdir = /projects/uoa12345
 #@ wall_clock_limit = 00:30:00
 #@ resources = ConsumableMemory(4096mb) ConsumableVirtualMemory(4096mb)
 #@ job_type = serial
 #@ parallel_threads = 1
-#@ initialdir = ~
 #@ output = stdout.txt
 #@ error = stderr.txt
 #@ queue
