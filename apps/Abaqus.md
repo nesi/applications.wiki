@@ -68,6 +68,7 @@ NOTE: This doesn't seem to work with Mac OS X
 #@ job_name = test
 #@ class = default
 #@ group = nesi
+#@ account_no = uoa12345
 #@ wall_clock_limit = 1:00:00
 #@ resources = ConsumableMemory(10gb) ConsumableVirtualMemory(10gb)
 #@ job_type = parallel

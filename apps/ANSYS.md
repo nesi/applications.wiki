@@ -64,7 +64,7 @@ See the two example jobs below. You can submit them to the compute nodes by runn
 #@ notification = complete
 #@ class = default
 #@ group = nesi
-#@ account_no = /nz/nesi
+#@ account_no = uoa12345
 #@ wall_clock_limit = 00:30:00
 #@ resources = ConsumableMemory(3000mb) ConsumableVirtualMemory(3000mb)
 #@ job_type = parallel
@@ -120,7 +120,7 @@ fi
 #@ notification = complete
 #@ class = default
 #@ group = nesi
-#@ account_no = uoa
+#@ account_no = uoa12345
 #@ environment=COPY_ALL
 #@ wall_clock_limit = 00:30:00
 #@ resources = ConsumableMemory(1048mb) ConsumableVirtualMemory(1048mb)

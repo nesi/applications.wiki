@@ -59,7 +59,7 @@ Matlab runs by default in multi-core mode. However, it does not allow to control
 #@ shell = /bin/bash
 #@ class = default
 #@ group = nesi
-#@ account_no = uoa
+#@ account_no = uoa12345
 #@ wall_clock_limit = 00:30:00
 #@ resources = ConsumableMemory(4096mb) ConsumableVirtualMemory(4096mb)
 #@ job_type = serial

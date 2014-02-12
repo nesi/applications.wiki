@@ -43,6 +43,8 @@ Your access may be version specific. If you are in doubt about which versions ar
 #!/bin/sh
  
 #@ job_name         = run33
+#@ group            = nesi
+#@ account_no       = uoa12345
 #@ job_type         = MPICH
 #@ node             = 1
 #@ tasks_per_node   = 12
