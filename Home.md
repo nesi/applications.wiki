@@ -8,6 +8,7 @@
 * [MATLAB](wiki/MATLAB)
 * [NCBI-BLAST+](wiki/NCBI-BLAST+)
 * [Octave](wiki/Octave)
+* [R](wiki/R)
 
 
 ## All applications (alphabetically)
