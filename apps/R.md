@@ -31,6 +31,7 @@ R provides a wide variety of statistical (linear and nonlinear modelling, classi
 #### Plots and graphics
 
 Plots usually require interactive operations/windows to be commenced. To avoid this and to capture graphical output redirection can be used. Below is an example of redirecting plots to an external png file:
+
 	png(filename="plot.png")  # This line is added to redirect plots below to plot.png file
 	par(mfrow=c(2,1))
 	plot(dispersed,type="l",ylab="dispersed")
