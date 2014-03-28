@@ -3,7 +3,7 @@
 
 [Free applications](wiki/free)
 
-## Top applications
+#### Top applications
 
 * [Abaqus](wiki/Abaqus)
 
@@ -23,7 +23,7 @@
 
 
 
-## All applications (alphabetically)
+#### All applications (alphabetically)
 
 
 ### A
