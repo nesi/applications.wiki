@@ -1,26 +1,19 @@
 
 
-[Back to Pan User Documentation](https://wiki.auckland.ac.nz/x/CA-sAg)
+[Back to the Pan User Documentation](https://wiki.auckland.ac.nz/x/CA-sAg)
+
 [Free applications](wiki/free)
 
 #### Top applications
 
 * [Abaqus](wiki/Abaqus)
-
 * [ANSYS](wiki/ANSYS)
-
 * [Gaussian](wiki/Gaussian)
-
 * [gromacs](wiki/gromacs)
-
 * [MATLAB](wiki/MATLAB)
-
 * [NCBI-BLAST+](wiki/NCBI-BLAST+)
-
 * [Octave](wiki/Octave)
-
 * [R](wiki/R)
-
 
 
 #### All applications (alphabetically)
