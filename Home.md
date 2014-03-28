@@ -1,9 +1,8 @@
 
-
  * [Back to the Pan User Documentation](https://wiki.auckland.ac.nz/x/CA-sAg)
  * [Free applications](wiki/free)
 
-<a href="https://wiki.auckland.ac.nz/display/CER/Centre+for+eResearch+User+Documentation+Start"><img src="img.jpg"></a>
+<a href="https://wiki.auckland.ac.nz/display/CER/Centre+for+eResearch+User+Documentation+Start"><img src="img.jpg"/></a>
 
 #### Top applications
 
