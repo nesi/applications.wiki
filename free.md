@@ -3,9 +3,9 @@
 
 ## Free applications
 
-* [Octave](wiki/Octave.md)
+* [Octave](Octave.md)
 
-* [R](wiki/R.md)
+* [R](R.md)
 
 
 
