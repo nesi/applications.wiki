@@ -3,9 +3,9 @@
 
 ## Free applications
 
-* [Octave](wiki/$appSubPage)
+* [Octave](wiki/Octave.md)
 
-* [R](wiki/$appSubPage)
+* [R](wiki/R.md)
 
 
 
