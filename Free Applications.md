@@ -1,11 +1,10 @@
 
 
 
-## Free applications
 
-* [Octave](Octave)
+* [Octave](Octave.md)
 
-* [R](R)
+* [R](R.md)
 
 
 
