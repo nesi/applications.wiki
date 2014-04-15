@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  http://tophat.cbcb.umd.edu 
@@ -10,7 +12,6 @@
  * **Licensing**: Artistic
 
 Fast splice junction mapper for RNA-Seq reads
-
 
 
 

@@ -1,7 +1,7 @@
+
+
  * [Back to the Pan User Documentation](https://wiki.auckland.ac.nz/x/CA-sAg)
  * [Free applications](wiki/free)
-
-<a href="https://wiki.auckland.ac.nz/display/CER/Centre+for+eResearch+User+Documentation+Start"><img src="wiki/img.jpg"/></a>
 
 #### Top applications
 
@@ -85,6 +85,7 @@
 * [fftw3](wiki/fftw3)
 * [flex](wiki/flex)
 * [flexpart-wrf](wiki/flexpart-wrf)
+* [freexl](wiki/freexl)
 * [FSL](wiki/FSL)
 
 ##### G
@@ -94,20 +95,31 @@
 * [GCC](wiki/GCC)
 * [gccxml](wiki/gccxml)
 * [geneid](wiki/geneid)
+* [GEOS](wiki/GEOS)
 * [gerris](wiki/gerris)
+* [gettext](wiki/gettext)
 * [gfsview](wiki/gfsview)
+* [GLib](wiki/GLib)
 * [gmap](wiki/gmap)
+* [GMP](wiki/GMP)
+* [gmpich2](wiki/gmpich2)
+* [gmpolf](wiki/gmpolf)
+* [gmvapich2](wiki/gmvapich2)
+* [gmvolf](wiki/gmvolf)
 * [gnuplot](wiki/gnuplot)
 * [goalf](wiki/goalf)
 * [gompi](wiki/gompi)
+* [goolf](wiki/goolf)
 * [gplot](wiki/gplot)
 * [gplots](wiki/gplots)
 * [gromacs](wiki/gromacs)
 * [GSL](wiki/GSL)
 * [gts](wiki/gts)
+* [guile](wiki/guile)
 
 ##### H
 
+* [Harminv](wiki/Harminv)
 * [HDF5](wiki/HDF5)
 * [hmmer](wiki/hmmer)
 * [HPCToolkit](wiki/HPCToolkit)
@@ -121,9 +133,12 @@
 * [I-TASSER](wiki/I-TASSER)
 * [ibm](wiki/ibm)
 * [icc](wiki/icc)
+* [ictce](wiki/ictce)
 * [ifort](wiki/ifort)
 * [IGV](wiki/IGV)
 * [ImageMagick](wiki/ImageMagick)
+* [imkl](wiki/imkl)
+* [impi](wiki/impi)
 * [Instruct](wiki/Instruct)
 * [intel](wiki/intel)
 * [intel-mpi](wiki/intel-mpi)
@@ -142,14 +157,20 @@
 
 * [lammps](wiki/lammps)
 * [LAPACK](wiki/LAPACK)
+* [libctl](wiki/libctl)
 * [libdrm](wiki/libdrm)
 * [libffi](wiki/libffi)
 * [libpng](wiki/libpng)
+* [libreadline](wiki/libreadline)
 * [libspatialite](wiki/libspatialite)
 * [libtool](wiki/libtool)
+* [libunistring](wiki/libunistring)
+* [libxml2](wiki/libxml2)
+* [LLVM](wiki/LLVM)
 
 ##### M
 
+* [M4](wiki/M4)
 * [MaSuRCA](wiki/MaSuRCA)
 * [MATLAB](wiki/MATLAB)
 * [Meep](wiki/Meep)
@@ -164,6 +185,7 @@
 * [MrBayes](wiki/MrBayes)
 * [msbayes](wiki/msbayes)
 * [msvar](wiki/msvar)
+* [MUMPS](wiki/MUMPS)
 * [muscle](wiki/muscle)
 * [mvapich2](wiki/mvapich2)
 
@@ -171,6 +193,7 @@
 
 * [NAMD](wiki/NAMD)
 * [NCBI-BLAST+](wiki/NCBI-BLAST+)
+* [ncurses](wiki/ncurses)
 * [ncview](wiki/ncview)
 * [netCDF](wiki/netCDF)
 * [netCDF-Fortran](wiki/netCDF-Fortran)
@@ -183,6 +206,7 @@
 
 * [Oases](wiki/Oases)
 * [Octave](wiki/Octave)
+* [OpenBLAS](wiki/OpenBLAS)
 * [OpenBUGS](wiki/OpenBUGS)
 * [OpenCMISS](wiki/OpenCMISS)
 * [OpenCV](wiki/OpenCV)
@@ -205,6 +229,7 @@
 * [PhyML](wiki/PhyML)
 * [PhymmBL](wiki/PhymmBL)
 * [picard](wiki/picard)
+* [pkg-config](wiki/pkg-config)
 * [plink](wiki/plink)
 * [Python](wiki/Python)
 
@@ -228,6 +253,7 @@
 * [SAS](wiki/SAS)
 * [ScaLAPACK](wiki/ScaLAPACK)
 * [Scalasca](wiki/Scalasca)
+* [SCOTCH](wiki/SCOTCH)
 * [seq-gen](wiki/seq-gen)
 * [SGA](wiki/SGA)
 * [snpEff](wiki/snpEff)
@@ -240,6 +266,7 @@
 ##### T
 
 * [tabix](wiki/tabix)
+* [Tcl](wiki/Tcl)
 * [tophat](wiki/tophat)
 * [trans-ABySS](wiki/trans-ABySS)
 * [trinity](wiki/trinity)

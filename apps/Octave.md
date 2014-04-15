@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  http://www.gnu.org/software/octave/ 
@@ -19,9 +21,9 @@ module load Octave/3.6.4
 
 ### Example jobs
 
-#### Job: octave_print ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/octave_print))
+#### Job: octave_print ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/octave_print))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave_print/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/octave_print/job.ll))
 
 ```
 #! /bin/bash
@@ -54,8 +56,7 @@ octave  'myTest.m'
 
 ##### Input file(s)
 
- * myTest.m ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave_print/files/myTest.m))
-
+ * myTest.m ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/octave_print/files/myTest.m))
 
 
 

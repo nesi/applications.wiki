@@ -1,13 +1,16 @@
 
 
+
+
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 3.2a
-    
+ * **Homepage**:  http://snpeff.sourceforge.net 
+ * **Versions available**:
+   * 3.2a
+   * 3.5
 
-snpEff (version 3.2a)
 
+Description: Genetic variant annotation and effect prediction toolbox. - Homepage: http://snpeff.sourceforge.net
 
 
 

@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  http://www.gaussian.com/ 
@@ -34,14 +36,6 @@ In its own input file, Gaussian has flags you can set relating to number of proc
 
     %NProcShared=<np> (where <np> is the number of cores to be used)
     %Mem=<number><units>. See the Gaussian manual or online help pages for instructions on how to set %Mem. It is good practice to set %Mem to somewhere between 80% and 90% of the memory specification in the node_resources directive of your LoadLeveler file. Setting %Mem this way ensures that, if Gaussian should go marginally out of its own bounds (as I've seen happen from time to time), it won't be killed with extreme prejudice by the queueing system
-
-
-
-### Scalability
-
-Gaussian Scalability attending to the used method
-
-[[https://raw.github.com/nesi/applications/master/Gaussian/doc/files//Gaussian-scalability.png]]
 
 
 

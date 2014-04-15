@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  http://www.3ds.com/products-services/simulia/portfolio/abaqus 
@@ -52,9 +54,9 @@ NOTE: This doesn't seem to work with Mac OS X
 
 ### Example jobs
 
-#### Job: abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example))
+#### Job: abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/abaqus_example))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/Abaqus/jobs/abaqus_example/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/abaqus_example/job.ll))
 
 ```
 ##########################################################################################
@@ -102,7 +104,6 @@ echo "mp_rsh_command = 'ssh -x -n -l %U %H %C'" >> abaqus_v6.env
 /share/apps/aba/6.10-EF1/exec/abq610ef1.exe job=test input=myinput.inp cpus=10 standard_parallel=all mp_mode=mpi interactive
 
 ```
-
 
 
 

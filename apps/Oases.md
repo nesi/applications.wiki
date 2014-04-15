@@ -1,15 +1,18 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  http://www.ebi.ac.uk/~zerbino/oases/ 
  * **Versions available**:
+   * 0.2.08-goolf-1.6.10
    * XL
+   * XL-0.2.08-goolf-1.6.10
    * default
  * **Licensing**: GPL
 
 Transcriptome assembler designed to produce transcripts from short reads without any genomic assembly
-
 
 
 

@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  http://julialang.org/ 
@@ -7,7 +9,6 @@
     
 
 High-level dynamic programming language for technical computing
-
 
 
 

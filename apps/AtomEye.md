@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  https://github.com/jameskermode/AtomEye\n" 
@@ -7,7 +9,6 @@
     
 
 Atomistic configuration viewer
-
 
 
 

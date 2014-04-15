@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  n/a
@@ -7,7 +9,6 @@
     
 
 Interactive Matlab toolbox for processing continuous and event-related EEG, MEG
-
 
 
 

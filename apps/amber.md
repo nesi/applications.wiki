@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  n/a
@@ -26,7 +28,6 @@ There is no documentation for this application provided yet. Please contact eres
     Switch your MPI version to openmpi_intel-1.5.5.
     Load the Amber CUDA module:
     module load amber/12.cuda
-
 
 
 

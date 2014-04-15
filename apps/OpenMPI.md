@@ -1,0 +1,36 @@
+
+
+
+
+### Details
+
+ * **Homepage**:  http://www.open-mpi.org/ 
+ * **Versions available**:
+   * 1.4.3_gcc-4.4.6
+   * 1.4.3_pgi-12.5
+   * 1.4.4_gcc-4.4.6
+   * 1.4.4_gcc-4.4.6-debug
+   * 1.4.5-GCC-4.6.3-no-OFED
+   * 1.6.4_gcc-4.4.6
+   * 1.6.4_gcc-4.4.6-debug
+   * 1.6.4_intel-2013-sandybridge
+   * 1.6.4_intel-2013-sandybridge-debug
+   * 1.6.4_intel-2013-sandybridge-static
+   * 1.6.5_gcc-4.7.3-OFED-sandybridge
+   * 1.6.5_gcc-4.7.3-sandybridge-static
+   * 1.6.5_gcc-4.7.3-sandybridge-static-debug
+   * 1.6.5_intel-2013-sandybridge-static
+   * 1.6_gcc-4.4.6
+   * 1.6_intel-2011
+   * 1.6_pgi-12.5
+   * 1.7.3-GCC-4.8.2
+
+
+The Open MPI Project is an open source MPI-2 implementation. - Homepage: http://www.open-mpi.org/
+
+
+
+
+
+
+

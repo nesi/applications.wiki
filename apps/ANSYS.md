@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  http://www.ansys.com 
@@ -53,9 +55,9 @@ See the two example jobs below. You can submit them to the compute nodes by runn
 
 ### Example jobs
 
-#### Job: ansys_template ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/ansys_template))
+#### Job: ansys_template ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/ansys_template))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/ansys_template/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/ansys_template/job.ll))
 
 ```
 #@ shell = /bin/sh
@@ -110,9 +112,9 @@ fi
 ```
 
 
-#### Job: fluent ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent))
+#### Job: fluent ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fluent))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/job.ll))
 
 ```
 #@ job_name = FluentJobName
@@ -163,9 +165,8 @@ EOFluentInput
 
 ##### Input file(s)
 
- * fluent.cas ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/files/fluent.cas))
- * fluent.dat ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/files/fluent.dat))
-
+ * fluent.cas ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/files/fluent.cas))
+ * fluent.dat ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/files/fluent.dat))
 
 
 

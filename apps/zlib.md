@@ -1,0 +1,26 @@
+
+
+
+
+### Details
+
+ * **Homepage**:  http://www.zlib.net/ 
+ * **Versions available**:
+   * 1.2.5_gcc-4.7.3-sandybridge
+   * 1.2.5_intel-2013-sandybridge
+   * 1.2.7-gmpolf-1.4.8
+   * 1.2.7-goalf-1.1.0-no-OFED
+   * 1.2.8-gmpolf-1.4.8
+   * 1.2.8-goalf-1.6.10
+   * 1.2.8-goolf-1.6.10
+   * 1.2.8_pgi-13.6-sandybridge
+
+
+Description: zlib is designed to be a free, general-purpose, legally unencumbered -- that is,
+
+
+
+
+
+
+

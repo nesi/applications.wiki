@@ -1,0 +1,24 @@
+
+
+
+
+### Details
+
+ * **Homepage**:  http://www.gnu.org/software/libtool 
+ * **Versions available**:
+   * 2.4.2-gmpolf-1.4.8
+   * 2.4.2-gmpolf-1.4.9
+   * 2.4.2-goalf-1.6.10
+   * 2.4.2-goolf-1.6.10
+   * 2.4.2-ictce-5.4.0
+   * 2.4.2_gcc-4.4.6
+
+
+Description: GNU libtool is a generic library support script. Libtool hides the complexity of using shared libraries
+
+
+
+
+
+
+

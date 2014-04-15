@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  http://www.ncbi.nlm.nih.gov/books/NBK1763/ 
@@ -8,6 +10,7 @@
    * 2.2.25_ics-2013-sandybridge
    * 2.2.28
    * 2.2.28_ics-2013-sandybridge
+   * 2.2.29
 
 
 The Basic Local Alignment Search Tool (BLAST) finds regions of local similarity between sequences. The program compares nucleotide or protein sequences to sequence databases and calculates the statistical significance of matches. BLAST can be used to infer functional and evolutionary relationships between sequences as well as help identify members of gene families.
@@ -29,9 +32,9 @@ Databases are located in /share/db/blast/db and will be updated on the 1st of th
 
 ### Example jobs
 
-#### Job: multi-core ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core))
+#### Job: multi-core ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/multi-core))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/multi-core/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/multi-core/job.ll))
 
 ```
 #@ shell = /bin/bash
@@ -62,12 +65,12 @@ blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -num_threa
 
 ##### Input file(s)
 
- * test.fas ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/multi-core/files/test.fas))
+ * test.fas ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/multi-core/files/test.fas))
 
 
-#### Job: single ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single))
+#### Job: single ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/single))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/single/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/single/job.ll))
 
 ```
 #@ shell = /bin/bash
@@ -97,8 +100,7 @@ blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -out outpu
 
 ##### Input file(s)
 
- * test.fas ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/single/files/test.fas))
-
+ * test.fas ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/single/files/test.fas))
 
 
 

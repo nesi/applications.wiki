@@ -1,5 +1,7 @@
 
 
+
+
 ### Details
 
  * **Homepage**:  http://www.r-project.org/ 
@@ -8,15 +10,22 @@
    * 1.1.1
    * 1.3
    * 1.30
+   * 1.900.1-goalf-1.1.0-no-OFED
+   * 1.900.1_intel-2013-sandybridge
    * 12-sandybridge
    * 2.15.3
    * 2.15.3-sas-support
    * 2.2
    * 2.3.0e
    * 2.3.0e-sandybridge
+   * 2.70
    * 3.0-ics-2013-mpi-sandybridge
    * 3.0-ics-2013-serial-sandybridge
+   * 3.0-noarch
    * 3.0.1
+   * 3.0.2-goolf-1.6.10
+   * 3.0.3-goolf-1.6.10
+   * 5.3.2-r1593
    * gcc
    * pgi
  * **Licensing**: free
@@ -40,6 +49,7 @@ Plots usually require interactive operations/windows to be commenced. To avoid t
 #### Installing libraries
 
 If you can see the list of available libraries in by typing library() at the R prompt.
+	
 	R
 	...
 	> library()
@@ -61,14 +71,26 @@ You can confirm the library has been installed by using the library() command:
 At the R command prompt when you want to quit R type quit(). You will be asked "Save workspace image? [y/n/c]".  Type n. 
 If you have any issues or questions about installing R libraries, please contact us.
 
+#### Compiling Libraries
+
+You can compile custom C libraries for use with R using the R shared library compiler. It is best to do this from one of the build nodes:
+
+	ssh build-gpu-p
+	R CMD SHLIB mylib.c
+
+This will create the shared object mylib.so. You can then reference the library in your R script
+
+	dyn.load("~/R/lib64/mylib.so")
+
+
 
 
 
 ### Example jobs
 
-#### Job: test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))
+#### Job: test ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/test))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/job.ll))
 
 ```
 #@ shell = /bin/bash
@@ -95,8 +117,7 @@ R CMD BATCH test.R
 
 ##### Input file(s)
 
- * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/files/test.R))
-
+ * test.R ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/files/test.R))
 
 
 
