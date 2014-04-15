@@ -3,6 +3,10 @@
  * [Back to the Pan User Documentation](https://wiki.auckland.ac.nz/x/CA-sAg)
  * [Free applications](wiki/free)
 
+Hallo
+
+<a href="http://www.google.co.nz"><IMG src="img.jpg"></a>
+
 #### Top applications
 
 * [Abaqus](wiki/Abaqus)
