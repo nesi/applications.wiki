@@ -1,11 +1,10 @@
 
 
- * [Back to the Pan User Documentation](https://wiki.auckland.ac.nz/x/CA-sAg)
 
 
-<a href="Free Applications"><IMG width="30%" src="https://raw.githubusercontent.com/wiki/nesi/applications/freesoftware.jpg"></a>
-<a href="Compilers"><IMG width="30%" src="https://raw.githubusercontent.com/wiki/nesi/applications/compilers.jpg"></a>
-<a href="Libraries"><IMG width="30%" src="https://raw.githubusercontent.com/wiki/nesi/applications/libraries.jpg"></a>
+<a href="Free Applications"><IMG width="25%" src="https://raw.githubusercontent.com/wiki/nesi/applications/freesoftware.jpg"></a>
+<a href="Compilers"><IMG width="25%" src="https://raw.githubusercontent.com/wiki/nesi/applications/compilers.jpg"></a>
+<a href="Libraries"><IMG width="25%" src="https://raw.githubusercontent.com/wiki/nesi/applications/libraries.jpg"></a>
 
 
 
