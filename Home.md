@@ -5,7 +5,7 @@
 
 Hallo
 
-<a href="http://www.google.co.nz"><IMG src="img.jpg"></a>
+<a href="http://www.google.co.nz"><IMG src="https://raw.githubusercontent.com/wiki/nesi/applications/img.jpg"></a>
 
 #### Top applications
 
