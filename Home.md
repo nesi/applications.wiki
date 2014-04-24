@@ -1,11 +1,15 @@
 
 
  * [Back to the Pan User Documentation](https://wiki.auckland.ac.nz/x/CA-sAg)
- * [Free applications](wiki/free)
 
-Hallo
 
-<a href="http://www.google.co.nz"><IMG src="https://raw.githubusercontent.com/wiki/nesi/applications/img.jpg"></a>
+<a href="Free Applications"><IMG src="https://raw.githubusercontent.com/wiki/nesi/applications/freesoftware.jpg"></a>
+<a href="Compilers"><IMG src="https://raw.githubusercontent.com/wiki/nesi/applications/compilers.jpg"></a>
+<a href="Libraries"><IMG src="https://raw.githubusercontent.com/wiki/nesi/applications/libraries.jpg"></a>
+
+
+
+ * [Back to the Pan User Documentation](https://wiki.auckland.ac.nz/x/CA-sAg)
 
 #### Top applications
 
