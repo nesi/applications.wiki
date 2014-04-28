@@ -17,7 +17,7 @@ Java is a computer programming language that is concurrent, class-based, object-
 
 
 
-### Example jobs
+### Example Load-leveler jobs
 
 #### Job: java_sleep ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/java_sleep))
 
@@ -51,9 +51,6 @@ ulimit -v 13533184 -m 8290304
 
 ```
 
-##### Input file(s)
-
- * JavaSleep.jar ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/java_sleep/files/JavaSleep.jar))
 
 
 

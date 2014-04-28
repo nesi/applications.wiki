@@ -53,7 +53,7 @@ See the two example jobs below. You can submit them to the compute nodes by runn
 
 
 
-### Example jobs
+### Example Load-leveler jobs
 
 #### Job: ansys_template ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/ansys_template))
 
@@ -110,8 +110,6 @@ fi
 
 
 ```
-
-
 #### Job: fluent ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fluent))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/job.ll))
@@ -163,10 +161,6 @@ EOFluentInput
 
 ```
 
-##### Input file(s)
-
- * fluent.cas ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/files/fluent.cas))
- * fluent.dat ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/files/fluent.dat))
 
 
 

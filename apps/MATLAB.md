@@ -51,7 +51,7 @@ Matlab runs by default in multi-core mode. However, it does not allow to control
 
 
 
-### Example jobs
+### Example Load-leveler jobs
 
 #### Job: fft-example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fft-example))
 
@@ -80,9 +80,6 @@ matlab -nodesktop -nosplash -singleCompThread -r fftex
 
 ```
 
-##### Input file(s)
-
- * fftex.m ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fft-example/files/fftex.m))
 
 
 

@@ -15,7 +15,7 @@ Maximum likelihood phylogenies
 
 
 
-### Example jobs
+### Example Load-leveler jobs
 
 #### Job: phyml-mpi-sharedfilesystem ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/phyml-mpi-sharedfilesystem))
 
@@ -62,9 +62,6 @@ cp -pr $SCRATCH_DIR $HOME/OUT/PhyML/
 
 ```
 
-##### Input file(s)
-
- * nucleic ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/phyml-mpi-sharedfilesystem/files/nucleic))
 
 
 

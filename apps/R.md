@@ -6,28 +6,11 @@
 
  * **Homepage**:  http://www.r-project.org/ 
  * **Versions available**:
-   * .1.1.1.swp
-   * 1.1.1
-   * 1.3
-   * 1.30
-   * 1.900.1-goalf-1.1.0-no-OFED
-   * 1.900.1_intel-2013-sandybridge
-   * 12-sandybridge
    * 2.15.3
    * 2.15.3-sas-support
-   * 2.2
-   * 2.3.0e
-   * 2.3.0e-sandybridge
-   * 2.70
-   * 3.0-ics-2013-mpi-sandybridge
-   * 3.0-ics-2013-serial-sandybridge
-   * 3.0-noarch
    * 3.0.1
    * 3.0.2-goolf-1.6.10
    * 3.0.3-goolf-1.6.10
-   * 5.3.2-r1593
-   * gcc
-   * pgi
  * **Licensing**: free
 
 R is a language and environment for statistical computing and graphics. It is a GNU project which is similar to the S language and environment which was developed at Bell Laboratories (formerly AT&T, now Lucent Technologies) by John Chambers and colleagues. R can be considered as a different implementation of S. There are some important differences, but much code written for S runs unaltered under R.
@@ -86,7 +69,7 @@ This will create the shared object mylib.so. You can then reference the library 
 
 
 
-### Example jobs
+### Example Load-leveler jobs
 
 #### Job: test ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/test))
 
@@ -115,9 +98,6 @@ R CMD BATCH test.R
 
 ```
 
-##### Input file(s)
-
- * test.R ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/files/test.R))
 
 
 

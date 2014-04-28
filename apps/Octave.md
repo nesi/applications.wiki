@@ -19,7 +19,7 @@ module load Octave/3.6.4
 
 
 
-### Example jobs
+### Example Load-leveler jobs
 
 #### Job: octave_print ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/octave_print))
 
@@ -54,9 +54,6 @@ octave  'myTest.m'
 
 ```
 
-##### Input file(s)
-
- * myTest.m ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/octave_print/files/myTest.m))
 
 
 
