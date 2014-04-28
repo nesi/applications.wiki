@@ -17,5 +17,3 @@ Migrate estimates effective population sizes and past migration rates beween n p
 
 
 
-
-

@@ -71,5 +71,3 @@ MPIRUN vasp.MPI
 ```
 
 
-
-

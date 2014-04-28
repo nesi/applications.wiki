@@ -17,5 +17,3 @@ Toolkit for analyzing and managing BAM files
 
 
 
-
-

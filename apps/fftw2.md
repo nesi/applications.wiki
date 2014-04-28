@@ -17,5 +17,3 @@ FFTW 2.1.5 compiled with Intel Cluster Studio XE 2013
 
 
 
-
-

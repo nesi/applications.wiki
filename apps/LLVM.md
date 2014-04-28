@@ -17,5 +17,3 @@ Description: TEMPLATE DESCRIPTION - Homepage: http://www.example.com
 
 
 
-
-

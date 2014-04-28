@@ -17,5 +17,3 @@ Automated determination of macromolecular structures using X-ray crystallography
 
 
 
-
-

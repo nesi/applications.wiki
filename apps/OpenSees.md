@@ -35,8 +35,11 @@ source /etc/profile
 module load OpenSees
 srun OpenSeesMP ./example.tcl
 
-`
+```
 
+##### Input file(s)
+
+ * example.tcl ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/example/files/example.tcl))
 
 
 

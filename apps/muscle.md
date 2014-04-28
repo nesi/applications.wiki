@@ -17,5 +17,3 @@ Multiple sequence aligner
 
 
 
-
-

@@ -17,5 +17,3 @@ Integrated Genome Viewer
 
 
 
-
-

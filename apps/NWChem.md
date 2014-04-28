@@ -20,5 +20,3 @@ NWChem 6.3-2013-05-17 compiled with Intel Cluster Studio 2013
 
 
 
-
-

@@ -19,5 +19,3 @@ SOAPdenovo (version r223)
 
 
 
-
-

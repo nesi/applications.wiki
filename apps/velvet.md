@@ -26,5 +26,3 @@ Sequence assembler for very short reads
 
 
 
-
-

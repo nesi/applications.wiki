@@ -20,5 +20,3 @@ Legacy version. See NCBI-BLAST+ instead.
 
 
 
-
-

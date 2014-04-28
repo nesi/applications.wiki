@@ -19,5 +19,3 @@ Burrows-Wheeler Alignment Tool
 
 
 
-
-

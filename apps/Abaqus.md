@@ -106,5 +106,3 @@ echo "mp_rsh_command = 'ssh -x -n -l %U %H %C'" >> abaqus_v6.env
 ```
 
 
-
-

@@ -17,5 +17,3 @@ GMAP and GSNAP
 
 
 
-
-

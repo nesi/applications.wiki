@@ -17,5 +17,3 @@ The Open Visualization Tool
 
 
 
-
-

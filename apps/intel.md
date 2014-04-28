@@ -22,5 +22,3 @@ The Intel Cluster Studio XE 2013
 
 
 
-
-

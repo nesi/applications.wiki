@@ -17,5 +17,3 @@ GROMACS is a versatile package to perform molecular dynamics, i.e. simulate the 
 
 
 
-
-

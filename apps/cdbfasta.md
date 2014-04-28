@@ -17,5 +17,3 @@ FASTA file indexing and retrieval tool
 
 
 
-
-

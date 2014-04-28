@@ -23,5 +23,3 @@ Description: The Ncurses (new curses) library is a free software emulation of cu
 
 
 
-
-

@@ -17,5 +17,3 @@ The Intel(R) MPI Library for Linux* OS is a multi-fabric message
 
 
 
-
-

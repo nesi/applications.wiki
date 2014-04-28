@@ -17,5 +17,3 @@ The Core Eukaryotic Genes Mapping Approach, a gene annotation pipeline for eukar
 
 
 
-
-

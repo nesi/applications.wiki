@@ -17,5 +17,3 @@ Sequence alignment map (SAM) Toolkit
 
 
 
-
-

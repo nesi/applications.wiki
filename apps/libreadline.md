@@ -21,5 +21,3 @@ Description: The GNU Readline library provides a set of functions for use by app
 
 
 
-
-

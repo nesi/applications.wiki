@@ -93,5 +93,3 @@ blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -out outpu
 ```
 
 
-
-

@@ -17,5 +17,3 @@ Insight Toolkit
 
 
 
-
-

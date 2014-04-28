@@ -17,5 +17,3 @@ String Graph Assembler
 
 
 
-
-

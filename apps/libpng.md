@@ -19,5 +19,3 @@ libpng is the official PNG reference library - Homepage: http://www.libpng.org/p
 
 
 
-
-
