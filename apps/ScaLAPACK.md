@@ -10,6 +10,8 @@
    * 2.0.2-gmpich2-1.4.8-OpenBLAS-0.2.6-LAPACK-3.4.2
    * 2.0.2-gmpich2-1.4.9-OpenBLAS-0.2.6-LAPACK-3.4.2
    * 2.0.2-gmvapich2-1.7.12-OpenBLAS-0.2.6-LAPACK-3.4.2
+   * 2.0.2-gompi-1.4.10-OpenBLAS-0.2.6-LAPACK-3.4.2
+   * 2.0.2-gompi-1.5.14-OpenBLAS-0.2.8-LAPACK-3.5.0
    * 2.0.2-gompi-1.6.10-ATLAS-3.10.1-LAPACK-3.4.2
    * 2.0.2-gompi-1.6.10-OpenBLAS-0.2.8-LAPACK-3.4.2
 

@@ -32,7 +32,7 @@ Then connect to one of the build nodes:
 
 Load the Abaqus module:
 
-    module load ANSYS/v145
+    module load ANSYS
 
 Run e.g.
 	
@@ -46,15 +46,65 @@ and the GUI will appear.
 
 #### Running compute jobs
 
-See the two example jobs below. You can submit them to the compute nodes by running
+See the example jobs below. You can submit them to the compute nodes by running
 	
-	llsubmit job.ll
+	sbatch job.sl
 
 
 
 
 ### Example Load-leveler jobs
 
+#### Job: fluent-ll ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fluent-ll))
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent-ll/job.ll))
+
+```
+#@ job_name = FluentJobName
+#@ notify_user = a.person@auckland.ac.nz
+#@ notification = complete
+#@ class = default
+#@ group = nesi
+#@ account_no = uoa12345
+#@ initialdir = /projects/uoa12345
+#@ environment=COPY_ALL
+#@ wall_clock_limit = 00:30:00
+#@ resources = ConsumableMemory(1048mb) ConsumableVirtualMemory(1048mb)
+#@ job_type = parallel
+#@ total_tasks=8
+#@ output = $(job_name).$(jobid).out
+#@ error = $(job_name).$(jobid).err
+#@ queue
+
+let "limit = 1048 * 1024"
+ulimit -v ${limit} -m ${limit}
+
+# Script to run a Fluent job under Loadleveller
+ 
+# Load the moduel file
+module load ANSYS/v150
+ 
+#########################################################
+# the following is a generic command. In order to get this command working
+# please decide if you want to run the 2d or 2ddp OR 3d OR 3ddp solver and
+# please use ONLY one of the options in the <> shown below
+# fluent <2d|2ddp|3d|3ddp> -g -t2
+
+# Between the two EOFluentInput, you can put your fluent script. The example
+# reads a case and a data file, initialises the system, does 6000 iterations 
+# and writes the results fluent.dat. 
+# 'yes' is the answer to 'do you want to overwrite data in fluent.dat'
+
+fluent -v2d -g -cnf=$LOADL_HOSTFILE -pinfiniband -ssh << EOFluentInput > output.dat
+  rc fluent.cas
+  rd fluent.dat
+  /solve/init/init
+  it 6000
+  wd fluent.dat
+  exit
+EOFluentInput
+
+```
 #### Job: ansys_template ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/ansys_template))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/ansys_template/job.ll))
@@ -110,35 +160,31 @@ fi
 
 
 ```
+
+### Example Slurm jobs
+
 #### Job: fluent ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fluent))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/job.sl))
 
 ```
-#@ job_name = FluentJobName
-#@ notify_user = a.person@auckland.ac.nz
-#@ notification = complete
-#@ class = default
-#@ group = nesi
-#@ account_no = uoa12345
-#@ initialdir = /projects/uoa12345
-#@ environment=COPY_ALL
-#@ wall_clock_limit = 00:30:00
-#@ resources = ConsumableMemory(1048mb) ConsumableVirtualMemory(1048mb)
-#@ job_type = parallel
-#@ total_tasks=8
-#@ output = $(job_name).$(jobid).out
-#@ error = $(job_name).$(jobid).err
-#@ queue
+#!/bin/bash
+# ANSYS_FLUENT SubmitScript
+# Optimized for run parallel job 
+######################################################
+#SBATCH -J ANSYS_FLUENT_TEST
+#SBATCH -A uoa99999         # Project Account
+#SBATCH --time=01:03:00     # Walltime
+#SBATCH --ntasks=24         # number of tasks
+#SBATCH --mem-per-cpu=1024  # memory/cpu (in MB)
+#SBATCH -C wm               # sb=Sandybridge,wm=Westmere
+######################################################
+###  Load the Environment
+module load ANSYS/15.0
 
-let "limit = 1048 * 1024"
-ulimit -v ${limit} -m ${limit}
-
-# Script to run a Fluent job under Loadleveller
- 
-# Load the moduel file
-module load ANSYS/v150
- 
+rm FLUENT_HOSTFILE
+srun hostname > FLUENT_HOSTFILE
+cat FLUENT_HOSTFILE
 #########################################################
 # the following is a generic command. In order to get this command working
 # please decide if you want to run the 2d or 2ddp OR 3d OR 3ddp solver and
@@ -150,7 +196,7 @@ module load ANSYS/v150
 # and writes the results fluent.dat. 
 # 'yes' is the answer to 'do you want to overwrite data in fluent.dat'
 
-fluent -v2d -g -cnf=$LOADL_HOSTFILE -pinfiniband -ssh << EOFluentInput > output.dat
+fluent -v2d -g -t$SLURM_NTASKS -mpi=pcmpi -cnf=FLUENT_HOSTFILE -pib -ssh << EOFluentInput > output.dat
   rc fluent.cas
   rd fluent.dat
   /solve/init/init
@@ -160,5 +206,11 @@ fluent -v2d -g -cnf=$LOADL_HOSTFILE -pinfiniband -ssh << EOFluentInput > output.
 EOFluentInput
 
 ```
+
+##### Input file(s)
+
+ * fluent.cas ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/files/fluent.cas))
+ * fluent.dat ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/files/fluent.dat))
+
 
 
