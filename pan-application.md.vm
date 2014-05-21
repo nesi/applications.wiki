@@ -108,20 +108,6 @@ $H$H$H Scalability
 #end
 
 
-#if ($jobs.hasLlJobs())
-$H$H$H Example Load-leveler jobs
-
-#foreach ($job in $jobs.getLlJobs())
-$H$H$H$H Job: $job.getJobBaseName() ([repository link]($URL/$application/jobs/$job.getJobBaseName()))
-
-$H$H$H$H$H Job description ([download]($RAW_URL/jobs/$job.getJobBaseName()/job.ll))
-
-```
-$job.getLl()
-```
-#end
-#end
-
 #if ($jobs.hasSlurmJobs())
 $H$H$H Example Slurm jobs
 
@@ -146,5 +132,20 @@ $H$H$H$H$H Input file(s)
 
 #end
 #end
+
+#if ($jobs.hasLlJobs())
+$H$H$H Example Load-leveler jobs
+
+#foreach ($job in $jobs.getLlJobs())
+$H$H$H$H Job: $job.getJobBaseName() ([repository link]($URL/$application/jobs/$job.getJobBaseName()))
+
+$H$H$H$H$H Job description ([download]($RAW_URL/jobs/$job.getJobBaseName()/job.ll))
+
+```
+$job.getLl()
+```
+#end
+#end
+
 
 #end
