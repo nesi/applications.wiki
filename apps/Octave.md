@@ -19,12 +19,38 @@ module load Octave/3.6.4
 
 
 
+### Example Slurm jobs
+
+#### Job: example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/example))
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/example/job.sl))
+
+```
+#!/bin/bash
+#SBATCH -J Serial_Job
+#SBATCH --job-name=octave
+#SBATCH -A uoa99999         # Project Account
+#SBATCH --time=00:10:00     # Walltime
+#SBATCH --mem-per-cpu=2048  # memory/cpu (in MB)
+#SBATCH -C wm               # sb=Sandybridge,wm=Westmere
+#SBATCH --mail-user=b.verleye@auckland.ac.nz
+#SBATCH --mail-type=ALL
+module load Octave
+octave  'myTest.m'
+
+```
+
+##### Input file(s)
+
+ * myTest.m ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/example/files/myTest.m))
+
+
 
 ### Example Load-leveler jobs
 
-#### Job: octave_print ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/octave_print))
+#### Job: octave-ll ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/octave-ll))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/octave_print/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/octave-ll/job.ll))
 
 ```
 #! /bin/bash
