@@ -20,7 +20,7 @@
 * [R](wiki/R)
 
 
-#### All applications (alphabetically)
+#### All software (alphabetically)
 
 
 ##### A
