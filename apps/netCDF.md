@@ -10,9 +10,11 @@
    * 4.1.3-pgi
    * 4.2-gmpolf-1.4.8
    * 4.2-goalf-1.1.0-no-OFED
+   * 4.2-goolf-1.5.14
    * 4.2-goolf-1.6.10
    * 4.3.0_intel-2013-impi-sandybridge
    * 4.3.0_intel-2013-serial-sandybridge
+   * default
 
 
 NetCDF Serial 4.3.0 compiled with Intel Cluster Studio XE 2013, HDF5 1.8.11 and GPFS (STATIC)

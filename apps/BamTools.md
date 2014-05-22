@@ -4,9 +4,12 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 2d7685d2ae_gcc-4.6
-    
+ * **Homepage**:  https://github.com/pezmaster31/bamtools 
+ * **Versions available**:
+   * 2.2.3-goolf-1.5.14
+   * 2.3.0-goolf-1.5.14
+   * 2d7685d2ae_gcc-4.6
+
 
 Toolkit for analyzing and managing BAM files
 

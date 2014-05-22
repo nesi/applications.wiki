@@ -8,6 +8,7 @@
  * **Versions available**:
    * 6.10-EF1
    * 6.13
+   * 6.13.2-linux-x86_64
  * **Licensing**: Commercial
 
 Abaqus FEA (formerly ABAQUS) is a suite of software applications for finite element analysis and computer-aided engineering,

@@ -6,8 +6,10 @@
 
  * **Homepage**:  http://www.ebi.ac.uk/~zerbino/oases/ 
  * **Versions available**:
+   * 0.2.08-goolf-1.5.14
    * 0.2.08-goolf-1.6.10
    * XL
+   * XL-0.2.08-goolf-1.5.14
    * XL-0.2.08-goolf-1.6.10
    * default
  * **Licensing**: GPL

@@ -5,8 +5,10 @@
 ### Details
 
  * **Homepage**:  http://opensees.berkeley.edu/ 
- * **Version available**: 1.4.8
-    
+ * **Versions available**:
+   * 1.4.8
+   * 2.4.3-gmpolf-1.4.8
+
 
 OpenSees is a software framework for developing applications to simulate the performance of structural and geotechnical systems subjected to earthquakes.
 

@@ -6,6 +6,7 @@
 
  * **Homepage**:  http://www.ansys.com 
  * **Versions available**:
+   * 15.0
    * v145
    * v150
  * **Licensing**: Commercial

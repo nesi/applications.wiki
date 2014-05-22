@@ -6,6 +6,8 @@
 
  * **Homepage**:  http://www.mathworks.com.au/products/matlab/ 
  * **Versions available**:
+   * 2012b
+   * 2012b-Lincoln
    * UoA-FoE
    * UoA-FoE-R2012b
    * UoA-FoS

@@ -12,6 +12,7 @@
    * 1.8.9-gmpolf-1.4.8
    * 1.8.9-goalf-1.1.0-no-OFED
    * 1.8.9-goalf-1.6.10
+   * 1.8.9-goolf-1.5.14
    * 1.8.9-goolf-1.6.10
    * 1.8.9_intel-2013-sandybridge
 

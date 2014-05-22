@@ -7,7 +7,9 @@
  * **Homepage**:  http://code.google.com/p/cutadapt/ 
  * **Versions available**:
    * 1.3
+   * 1.3-goolf-1.5.14-Python-2.7.6
    * 1.3-goolf-1.6.10-Python-2.7.5
+   * default
 
 
 Description:  cutadapt removes adapter sequences

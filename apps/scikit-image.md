@@ -1,0 +1,20 @@
+
+
+
+
+### Details
+
+ * **Homepage**:  http://scikit-image.org/docs/dev/api/skimage.html 
+ * **Version available**: 0.9.3-goolf-1.5.14-Python-2.7.6
+    
+
+Description: Image processing algorithms for SciPy, including IO, morphology, filtering, warping, color manipulation, object detection, etc.
+
+
+
+
+
+
+
+
+

@@ -5,10 +5,14 @@
 ### Details
 
  * **Homepage**:  n/a
- * **Version available**: 1.6.10
-    
+ * **Versions available**:
+   * 1.4.10
+   * 1.5.14
+   * 1.6.10
+   * default
 
-GNU Compiler Collection (GCC) based compiler toolchain, including
+
+Description: GNU Compiler Collection (GCC) based compiler toolchain, including
 
 
 

@@ -10,7 +10,9 @@
    * 2.15.3-sas-support
    * 3.0.1
    * 3.0.2-goolf-1.6.10
+   * 3.0.3-goolf-1.5.14
    * 3.0.3-goolf-1.6.10
+   * default
  * **Licensing**: free
 
 R is a language and environment for statistical computing and graphics. It is a GNU project which is similar to the S language and environment which was developed at Bell Laboratories (formerly AT&T, now Lucent Technologies) by John Chambers and colleagues. R can be considered as a different implementation of S. There are some important differences, but much code written for S runs unaltered under R.

@@ -1,0 +1,20 @@
+
+
+
+
+### Details
+
+ * **Homepage**:  http://pillow.readthedocs.org 
+ * **Version available**: 2.4.0-goolf-1.5.14-Python-2.7.6
+    
+
+Description: A fork of the Python Imaging Library - Homepage: http://pillow.readthedocs.org
+
+
+
+
+
+
+
+
+
