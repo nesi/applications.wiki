@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Usage](#usage)
+  - [Plots and graphics](#plots-and-graphics)
+  - [Installing libraries](#installing-libraries)
+  - [Compiling Libraries](#compiling-libraries)
+- [Example Load-leveler jobs](#example-load-leveler-jobs)
+  - [Job: test ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/test))](#job-test-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobstest)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobstestjobll)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 

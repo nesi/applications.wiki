@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Usage](#usage)
+- [Example Load-leveler jobs](#example-load-leveler-jobs)
+  - [Job: example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/example))](#job-example-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsexample)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/example/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsexamplejobll)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 

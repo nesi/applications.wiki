@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Usage](#usage)
+- [Example Load-leveler jobs](#example-load-leveler-jobs)
+  - [Job: multi-core ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/multi-core))](#job-multi-core-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsmulti-core)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/multi-core/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsmulti-corejobll)
+  - [Job: single ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/single))](#job-single-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobssingle)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/single/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobssinglejobll)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 

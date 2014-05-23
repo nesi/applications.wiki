@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Top 10 applications](#top-10-applications)
+- [All applications (alphabetically)](#all-applications-alphabetically)
+  - [A](#a)
+- [B](#b)
+- [C](#c)
+- [E](#e)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 #Top 10 applications
 * [Abaqus](Abaqus)
 * [ANSYS](ANSYS)
