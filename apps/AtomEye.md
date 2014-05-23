@@ -18,4 +18,3 @@ Atomistic configuration viewer
 
 
 
-

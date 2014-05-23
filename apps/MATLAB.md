@@ -6,6 +6,8 @@
 
  * **Homepage**:  http://www.mathworks.com.au/products/matlab/ 
  * **Versions available**:
+   * 2012b
+   * 2012b-Lincoln
    * UoA-FoE
    * UoA-FoE-R2012b
    * UoA-FoS
@@ -51,6 +53,7 @@ Matlab runs by default in multi-core mode. However, it does not allow to control
 
 
 
+
 ### Example Load-leveler jobs
 
 #### Job: fft-example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fft-example))
@@ -79,7 +82,5 @@ module load MATLAB/UoA-FoS-R2012a
 matlab -nodesktop -nosplash -singleCompThread -r fftex
 
 ```
-
-
 
 

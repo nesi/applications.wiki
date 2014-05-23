@@ -108,6 +108,31 @@ $H$H$H Scalability
 #end
 
 
+#if ($jobs.hasSlurmJobs())
+$H$H$H Example Slurm jobs
+
+#foreach ($job in $jobs.getSlurmJobs())
+$H$H$H$H Job: $job.getJobBaseName() ([repository link]($URL/$application/jobs/$job.getJobBaseName()))
+
+$H$H$H$H$H Job description ([download]($RAW_URL/jobs/$job.getJobBaseName()/job.sl))
+
+```
+$job.getSlurm()
+```
+
+#if($job.getInputFiles().size() > 0)
+$H$H$H$H$H Input file(s)
+
+#foreach ($file in $job.getInputFiles())
+#set ($fileName = $file.getName())
+ * $fileName ([download]($RAW_URL/jobs/$job.getJobBaseName()/files/$fileName))
+#end
+
+#end
+
+#end
+#end
+
 #if ($jobs.hasLlJobs())
 $H$H$H Example Load-leveler jobs
 
@@ -122,29 +147,5 @@ $job.getLl()
 #end
 #end
 
-#if ($jobs.hasSlurmJobs())
-$H$H$H Example Slurm jobs
-
-#foreach ($job in $jobs.getSlurmJobs())
-$H$H$H$H Job: $job.getJobBaseName() ([repository link]($URL/$application/jobs/$job.getJobBaseName()))
-
-$H$H$H$H$H Job description ([download]($RAW_URL/jobs/$job.getJobBaseName()/job.sl))
-
-```
-$job.getSlurm()
-`
-
-#if($job.getInputFiles().size() > 0)
-$H$H$H$H$H Input file(s)
-
-#foreach ($file in $job.getInputFiles())
-#set ($fileName = $file.getName())
- * $fileName ([download]($RAW_URL/jobs/$job.getJobBaseName()/files/$fileName))
-#end
-
-#end
-
-#end
-#end
 
 #end

@@ -1,0 +1,24 @@
+
+
+
+
+### Details
+
+ * **Homepage**:  http://www.bzip.org/ 
+ * **Versions available**:
+   * 1.0.6-gmpolf-1.4.8
+   * 1.0.6-goolf-1.5.14
+   * 1.0.6-goolf-1.6.10
+   * 1.0.6-ictce-5.4.0
+
+
+Description: bzip2 is a freely available, patent free, high-quality data compressor. It typically
+
+
+
+
+
+
+
+
+

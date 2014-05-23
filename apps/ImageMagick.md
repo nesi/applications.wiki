@@ -18,4 +18,3 @@ ImageMagic for manipulating bitmap images
 
 
 
-

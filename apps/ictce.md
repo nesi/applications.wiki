@@ -18,4 +18,3 @@ Description: Intel Cluster Toolkit Compiler Edition provides Intel C/C++ and For
 
 
 
-

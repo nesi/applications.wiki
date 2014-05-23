@@ -4,12 +4,13 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 1.3.5
-    
+ * **Homepage**:  http://www.bcgsc.ca/platform/bioinfo/software/abyss 
+ * **Versions available**:
+   * 1.3.4-ictce-5.4.0-Python-2.7.3
+   * 1.3.5
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
 
+Description: Assembly By Short Sequences - a de novo, parallel, paired-end sequence assembler - Homepage: http://www.bcgsc.ca/platform/bioinfo/software/abyss
 
 
 

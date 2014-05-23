@@ -18,4 +18,3 @@ The ClustalW multiple sequence aligner
 
 
 
-

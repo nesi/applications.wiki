@@ -4,14 +4,14 @@
 
 ### Details
 
- * **Homepage**:  n/a
+ * **Homepage**:  http://code.google.com/p/beast-mcmc/ 
  * **Versions available**:
    * 1.7.5
    * 1.8.0
+   * 1.8.0-goolf-1.5.14
 
 
 Bayesian MCMC analysis of molecular sequences
-
 
 
 

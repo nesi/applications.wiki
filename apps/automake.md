@@ -6,16 +6,17 @@
 
  * **Homepage**:  http://www.gnu.org/software/automake/automake.html 
  * **Versions available**:
+   * 1.13.4-goolf-1.5.14
    * 1.13.4-goolf-1.6.10
    * 1.13.4-ictce-5.4.0
    * 1.14
    * 1.14-GCC-4.8.2
+   * 1.14-goolf-1.5.14
    * 1.14-goolf-1.6.10
    * 1.14-ictce-5.4.0
 
 
 Automake: GNU Standards-compliant Makefile generator - Homepage: http://www.gnu.org/software/automake/automake.html
-
 
 
 

@@ -30,6 +30,7 @@ Databases are located in /share/db/blast/db and will be updated on the 1st of th
 
 
 
+
 ### Example Load-leveler jobs
 
 #### Job: multi-core ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/multi-core))
@@ -91,7 +92,5 @@ module load NCBI-BLAST+/2.2.28
 blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -out output.txt
 
 ```
-
-
 
 

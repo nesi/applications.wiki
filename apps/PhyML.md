@@ -4,11 +4,14 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 20120412-sandybridge
-    
+ * **Homepage**:  http://code.google.com/p/phyml 
+ * **Versions available**:
+   * 20120412-goolf-1.5.14
+   * 20120412-sandybridge
+
 
 Maximum likelihood phylogenies
+
 
 
 
@@ -61,7 +64,5 @@ mkdir -p $HOME/OUT/PhyML/
 cp -pr $SCRATCH_DIR $HOME/OUT/PhyML/
 
 ```
-
-
 
 
