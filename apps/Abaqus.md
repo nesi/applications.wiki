@@ -11,12 +11,6 @@
   - [Job: abaqus_example-ll ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/abaqus_example-ll))](#job-abaqus_example-ll-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsabaqus_example-ll)
     - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/abaqus_example-ll/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsabaqus_example-lljobll)
   - [Job: abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/abaqus_example))](#job-abaqus_example-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsabaqus_example-1)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/abaqus_example/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsabaqus_examplejobll)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-
-
 
 
 ### Details
