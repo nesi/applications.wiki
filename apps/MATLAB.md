@@ -1,17 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Usage](#usage)
-  - [Licensing](#licensing)
-  - [Single and Multi-core usage](#single-and-multi-core-usage)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
-  - [Job: fft-example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fft-example))](#job-fft-example-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsfft-example)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fft-example/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsfft-examplejobll)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -70,7 +56,7 @@ Matlab runs by default in multi-core mode. However, it does not allow to control
 
 ### Example Load-leveler jobs
 
-#### Job: fft-example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fft-example))
+#### Job: fft-example ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/fft-example))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fft-example/job.ll))
 

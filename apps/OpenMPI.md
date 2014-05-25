@@ -1,11 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -30,6 +22,7 @@
    * 1.6.5_gcc-4.7.3-OFED-sandybridge
    * 1.6.5_gcc-4.7.3-sandybridge-static
    * 1.6.5_gcc-4.7.3-sandybridge-static-debug
+   * 1.6.5_gcc-4.8.2-westmere-static
    * 1.6.5_intel-2013-sandybridge-static
    * 1.6_gcc-4.4.6
    * 1.6_intel-2011

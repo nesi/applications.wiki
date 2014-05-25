@@ -1,18 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Usage](#usage)
-  - [Plots and graphics](#plots-and-graphics)
-  - [Installing libraries](#installing-libraries)
-  - [Compiling Libraries](#compiling-libraries)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
-  - [Job: test ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/test))](#job-test-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobstest)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobstestjobll)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -62,7 +47,7 @@ To install more libraries use install.packages("package_name"). It's best to do 
 	> install.packages("sampling")
 
 You may be asked to select a directory for installing libraries. The default location is recommended.
-If you are installing several packages, the first may be ask you to choose a download mirror. New Zealand should be listed.
+If you are installing several packages, you may be asked to choose a download mirror. New Zealand should be listed.
 
 You can confirm the library has been installed by using the library() command:
 	
@@ -85,11 +70,32 @@ This will create the shared object mylib.so. You can then reference the library 
 
 
 
+### Example Slurm jobs
+
+#### Job: test ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/test))
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/job.sl))
+
+```
+#!/bin/bash
+#SBATCH -J R-test
+#SBATCH -A uoa12345         # Project Account
+#SBATCH --time=01:00:00     # Walltime (hh:mm:ss)
+#SBATCH --mem-per-cpu=2048  # memory/cpu (in MB)
+#SBATCH -C wm               # sb=Sandybridge,wm=Westmere
+srun R CMD BATCH test.R
+
+```
+
+##### Input file(s)
+
+ * test.R ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/files/test.R))
+
 
 
 ### Example Load-leveler jobs
 
-#### Job: test ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/test))
+#### Job: test ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/test))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/job.ll))
 

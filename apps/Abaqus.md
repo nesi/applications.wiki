@@ -1,16 +1,5 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
 
-- [Details](#details)
-- [Usage](#usage)
-- [Example Slurm jobs](#example-slurm-jobs)
-  - [Job: abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/abaqus_example))](#job-abaqus_example-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsabaqus_example)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/abaqus_example/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsabaqus_examplejobsl)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
-  - [Job: abaqus_example-ll ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/abaqus_example-ll))](#job-abaqus_example-ll-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsabaqus_example-ll)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/abaqus_example-ll/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsabaqus_example-lljobll)
-  - [Job: abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/abaqus_example))](#job-abaqus_example-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsabaqus_example-1)
+
 
 
 ### Details
@@ -105,7 +94,7 @@ cp -pr $SCRATCH_DIR $HOME/OUT/abaqus
 
 ### Example Load-leveler jobs
 
-#### Job: abaqus_example-ll ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/abaqus_example-ll))
+#### Job: abaqus_example-ll ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/abaqus_example-ll))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/abaqus_example-ll/job.ll))
 
@@ -155,7 +144,7 @@ echo "mp_rsh_command = 'ssh -x -n -l %U %H %C'" >> abaqus_v6.env
 /share/apps/aba/6.10-EF1/exec/abq610ef1.exe job=test input=myinput.inp cpus=10 standard_parallel=all mp_mode=mpi interactive
 
 ```
-#### Job: abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/abaqus_example))
+#### Job: abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/abaqus_example))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/abaqus_example/job.ll))
 

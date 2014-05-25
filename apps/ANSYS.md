@@ -1,23 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Usage](#usage)
-  - [Connecting to the build node](#connecting-to-the-build-node)
-  - [Running compute jobs](#running-compute-jobs)
-- [Example Slurm jobs](#example-slurm-jobs)
-  - [Job: fluent ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fluent))](#job-fluent-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsfluent)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsfluentjobsl)
-    - [Input file(s)](#input-files)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
-  - [Job: fluent-ll ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fluent-ll))](#job-fluent-ll-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsfluent-ll)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent-ll/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsfluent-lljobll)
-  - [Job: ansys_template ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/ansys_template))](#job-ansys_template-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsansys_template)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/ansys_template/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsansys_templatejobll)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -129,7 +109,7 @@ EOFluentInput
 
 ### Example Load-leveler jobs
 
-#### Job: fluent-ll ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fluent-ll))
+#### Job: fluent-ll ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/fluent-ll))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent-ll/job.ll))
 
@@ -179,7 +159,7 @@ fluent -v2d -g -cnf=$LOADL_HOSTFILE -pinfiniband -ssh << EOFluentInput > output.
 EOFluentInput
 
 ```
-#### Job: ansys_template ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/ansys_template))
+#### Job: ansys_template ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/ansys_template))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/ansys_template/job.ll))
 

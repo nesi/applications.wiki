@@ -1,19 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Usage](#usage)
-- [Example Slurm jobs](#example-slurm-jobs)
-  - [Job: example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/example))](#job-example-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsexample)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/example/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsexamplejobsl)
-    - [Input file(s)](#input-files)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
-  - [Job: octave-ll ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/octave-ll))](#job-octave-ll-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsoctave-ll)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/octave-ll/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsoctave-lljobll)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -64,7 +48,7 @@ octave  'myTest.m'
 
 ### Example Load-leveler jobs
 
-#### Job: octave-ll ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/octave-ll))
+#### Job: octave-ll ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/octave-ll))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/octave-ll/job.ll))
 

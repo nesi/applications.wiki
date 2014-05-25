@@ -1,17 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Usage](#usage)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
-  - [Job: multi-core ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/multi-core))](#job-multi-core-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsmulti-core)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/multi-core/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsmulti-corejobll)
-  - [Job: single ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/single))](#job-single-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobssingle)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/single/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobssinglejobll)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -47,7 +33,7 @@ Databases are located in /share/db/blast/db and will be updated on the 1st of th
 
 ### Example Load-leveler jobs
 
-#### Job: multi-core ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/multi-core))
+#### Job: multi-core ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/multi-core))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/multi-core/job.ll))
 
@@ -77,7 +63,7 @@ module load NCBI-BLAST+/2.2.28
 blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -num_threads 12 -out output.txt
 
 ```
-#### Job: single ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/single))
+#### Job: single ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/single))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/single/job.ll))
 

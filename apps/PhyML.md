@@ -1,14 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
-  - [Job: phyml-mpi-sharedfilesystem ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/phyml-mpi-sharedfilesystem))](#job-phyml-mpi-sharedfilesystem-repository-linkhttpsgithubcomnesiapplicationstreemaster$applicationjobsphyml-mpi-sharedfilesystem)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/phyml-mpi-sharedfilesystem/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmaster$applicationjobsphyml-mpi-sharedfilesystemjobll)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -31,7 +20,7 @@ Maximum likelihood phylogenies
 
 ### Example Load-leveler jobs
 
-#### Job: phyml-mpi-sharedfilesystem ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/phyml-mpi-sharedfilesystem))
+#### Job: phyml-mpi-sharedfilesystem ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/phyml-mpi-sharedfilesystem))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/phyml-mpi-sharedfilesystem/job.ll))
 
