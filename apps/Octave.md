@@ -21,9 +21,9 @@ module load Octave
 
 ### Example Slurm jobs
 
-#### Job: example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/example))
+#### Job: example ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/example))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/example/job.sl))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/example/job.sl))
 
 ```
 #!/bin/bash
@@ -42,15 +42,15 @@ octave  'myTest.m'
 
 ##### Input file(s)
 
- * myTest.m ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/example/files/myTest.m))
+ * myTest.m ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/example/files/myTest.m))
 
 
 
 ### Example Load-leveler jobs
 
-#### Job: octave-ll ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/octave-ll))
+#### Job: octave-ll ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/octave-ll))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/octave-ll/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave-ll/job.ll))
 
 ```
 #! /bin/bash

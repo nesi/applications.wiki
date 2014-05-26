@@ -36,9 +36,9 @@ Your access may be version specific. If you are in doubt about which versions ar
 
 ### Example Load-leveler jobs
 
-#### Job: example ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/example))
+#### Job: example ([repository link](https://github.com/nesi/applications/tree/master/vasp/jobs/example))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/example/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/vasp/jobs/example/job.ll))
 
 ```
 # You don't have write permissions on /share/test/VASP

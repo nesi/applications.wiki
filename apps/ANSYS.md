@@ -56,9 +56,9 @@ See the example jobs below. You can submit them to the compute nodes by running
 
 ### Example Slurm jobs
 
-#### Job: fluent ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/fluent))
+#### Job: fluent ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/job.sl))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/job.sl))
 
 ```
 #!/bin/bash
@@ -102,16 +102,16 @@ EOFluentInput
 
 ##### Input file(s)
 
- * fluent.cas ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/files/fluent.cas))
- * fluent.dat ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent/files/fluent.dat))
+ * fluent.cas ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/files/fluent.cas))
+ * fluent.dat ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/files/fluent.dat))
 
 
 
 ### Example Load-leveler jobs
 
-#### Job: fluent-ll ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/fluent-ll))
+#### Job: fluent-ll ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent-ll))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fluent-ll/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent-ll/job.ll))
 
 ```
 #@ job_name = FluentJobName
@@ -159,9 +159,9 @@ fluent -v2d -g -cnf=$LOADL_HOSTFILE -pinfiniband -ssh << EOFluentInput > output.
 EOFluentInput
 
 ```
-#### Job: ansys_template ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/ansys_template))
+#### Job: ansys_template ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/ansys_template))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/ansys_template/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/ansys_template/job.ll))
 
 ```
 #@ shell = /bin/sh
