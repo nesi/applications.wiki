@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Example Slurm jobs](#example-slurm-jobs)
+  - [Job: example ([repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example))](#job-example-repository-linkhttpsgithubcomnesiapplicationstreemasteropenseesjobsexample)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/OpenSees/jobs/example/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasteropenseesjobsexamplejobsl)
+    - [Input file(s)](#input-files)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 

@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Example Load-leveler jobs](#example-load-leveler-jobs)
+  - [Job: java_sleep ([repository link](https://github.com/nesi/applications/tree/master/Java/jobs/java_sleep))](#job-java_sleep-repository-linkhttpsgithubcomnesiapplicationstreemasterjavajobsjava_sleep)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/Java/jobs/java_sleep/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasterjavajobsjava_sleepjobll)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 

@@ -1,3 +1,25 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Usage](#usage)
+  - [Plots and graphics](#plots-and-graphics)
+  - [Installing libraries](#installing-libraries)
+  - [Compiling Libraries](#compiling-libraries)
+- [Example Slurm jobs](#example-slurm-jobs)
+  - [Job: array ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/array))](#job-array-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobsarray)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/array/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasterrjobsarrayjobsl)
+    - [Input file(s)](#input-files)
+  - [Job: test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))](#job-test-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasterrjobstestjobsl)
+    - [Input file(s)](#input-files-1)
+- [Example Load-leveler jobs](#example-load-leveler-jobs)
+  - [Job: test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))](#job-test-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest-1)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasterrjobstestjobll)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 

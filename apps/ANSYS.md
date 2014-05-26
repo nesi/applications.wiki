@@ -1,3 +1,23 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Usage](#usage)
+  - [Connecting to the build node](#connecting-to-the-build-node)
+  - [Running compute jobs](#running-compute-jobs)
+- [Example Slurm jobs](#example-slurm-jobs)
+  - [Job: fluent ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent))](#job-fluent-repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsfluent)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasteransysjobsfluentjobsl)
+    - [Input file(s)](#input-files)
+- [Example Load-leveler jobs](#example-load-leveler-jobs)
+  - [Job: ansys_template ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/ansys_template))](#job-ansys_template-repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsansys_template)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/ansys_template/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasteransysjobsansys_templatejobll)
+  - [Job: fluent-ll ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent-ll))](#job-fluent-ll-repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsfluent-ll)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent-ll/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasteransysjobsfluent-lljobll)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 
