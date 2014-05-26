@@ -15,7 +15,7 @@
    * default
 
 
-Description: ParMETIS is an MPI-based parallel library that implements a variety of algorithms for partitioning unstructured graphs,
+ParMETIS is an MPI-based parallel library that implements a variety of algorithms for partitioning unstructured graphs,
 
 
 

@@ -13,7 +13,7 @@
    * 1.6.6-goolf-1.6.10
 
 
-Description: libpng is the official PNG reference library - Homepage: http://www.libpng.org/pub/png/libpng.html
+libpng is the official PNG reference library - Homepage: http://www.libpng.org/pub/png/libpng.html
 
 
 

@@ -10,7 +10,7 @@
    * 2.3.0-ictce-5.4.0
 
 
-OpenFOAM is a free, open source CFD software package.
+Description: OpenFOAM is a free, open source CFD software package.
 
 
 

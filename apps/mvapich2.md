@@ -4,14 +4,14 @@
 
 ### Details
 
- * **Homepage**:  http://mvapich.cse.ohio-state.edu/overview/mvapich2/ 
+ * **Homepage**:  http://www.mpich.org 
  * **Versions available**:
    * 1.4.1p1_gcc-4.3
    * 1.9-GCC-4.7.3
    * 1.9-GCC-4.8.2
 
 
-Description: This is an MPI 3.0 implementation.  It is based on MPICH2 and MVICH. - Homepage: http://mvapich.cse.ohio-state.edu/overview/mvapich2/
+MVAPICH2 1.4.1p1 compiled with GNU Compilers 4.3
 
 
 

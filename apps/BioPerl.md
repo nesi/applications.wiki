@@ -10,7 +10,7 @@
    * 1.6.923-goolf-1.5.14-Perl-5.18.2
 
 
-Description: Bioperl is the product of a community effort to produce Perl code which is useful in biology.
+Migrate estimates effective population sizes and past migration rates beween n populations
 
 
 

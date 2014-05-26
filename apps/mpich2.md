@@ -13,7 +13,7 @@
    * 3.0.4_intel-2013
 
 
-MPICH2 mpiled with GNU Compilers 4.4.6
+MPICH2 1.5 compiled with GNU Compilers 4.3
 
 
 

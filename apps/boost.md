@@ -18,7 +18,7 @@
    * 1.55.0-goolf-1.5.14-Python-2.7.6
 
 
-BOOST Libraries compiled with Intel Cluster Studio XE 2013 (SERIAL)
+Description: Boost provides free peer-reviewed portable C++ source libraries. - Homepage: http://www.boost.org/
 
 
 

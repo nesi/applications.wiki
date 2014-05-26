@@ -17,7 +17,7 @@
    * 1.8.9_intel-2013-sandybridge
 
 
-HDF5 1.8.9 compiled with Intel Cluster Studio XE 2013
+HDF5 1.8.11 compiled with Intel Cluster Studio XE 2013 MPI Version
 
 
 

@@ -4,7 +4,7 @@
 
 ### Details
 
- * **Homepage**:  http://sourceware.org/libffi/ 
+ * **Homepage**:  http://sourceware.org/libffi 
  * **Versions available**:
    * 3.0.11-goolf-1.6.10
    * 3.0.13-gmpolf-1.4.8
@@ -15,7 +15,7 @@
    * 3.0.14-noarch
 
 
-Description: The libffi library provides a portable, high level programming interface to various calling
+Description: The libffi library provides a portable, high level programming interface to various calling conventions.
 
 
 

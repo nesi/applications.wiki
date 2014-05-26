@@ -13,7 +13,7 @@
    * ics-2013.SP1
 
 
-The Intel Cluster Studio XE 2013
+The Intel compiler suite (2011 version, 32-bit)
 
 
 

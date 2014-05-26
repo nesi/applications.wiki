@@ -10,7 +10,7 @@
    * 1.1-gompi-1.1.0-no-OFED
 
 
-Description: The BLACS (Basic Linear Algebra Communication Subprograms) project is
+The BLACS (Basic Linear Algebra Communication Subprograms) project is
 
 
 

@@ -4,7 +4,7 @@
 
 ### Details
 
- * **Homepage**:  http://www.zlib.net/ 
+ * **Homepage**:  http://www.open-mpi.org/" 
  * **Versions available**:
    * 1.2.5_gcc-4.7.3-sandybridge
    * 1.2.5_intel-2013-sandybridge
@@ -20,7 +20,7 @@
    * 1.2.8_pgi-13.6-sandybridge
 
 
-Description: zlib is designed to be a free, general-purpose, legally unencumbered -- that is,
+ZLIB 1.2.5 compiled with GCC 4.7.3
 
 
 

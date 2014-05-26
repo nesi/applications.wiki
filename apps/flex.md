@@ -11,7 +11,7 @@
    * 2.5.37-ictce-5.4.0
 
 
-Description: Flex (Fast Lexical Analyzer) is a tool for generating scanners. A scanner,
+Flex (Fast Lexical Analyzer) is a tool for generating scanners. A scanner,
 
 
 

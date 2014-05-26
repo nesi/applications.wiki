@@ -20,7 +20,7 @@
    * pypy_2.0.2
 
 
-An environment in which Python 3.3.2 is the default python
+An environment in which Python 2.6.8 is the default python
 
 
 

@@ -13,7 +13,7 @@
    * 4.8.2
 
 
-Description: The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran,
+The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran,
 
 
 

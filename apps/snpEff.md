@@ -10,7 +10,7 @@
    * 3.5
 
 
-Description: Genetic variant annotation and effect prediction toolbox. - Homepage: http://snpeff.sourceforge.net
+snpEff (version 3.2a)
 
 
 
