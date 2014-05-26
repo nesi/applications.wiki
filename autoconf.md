@@ -1,0 +1,26 @@
+
+
+
+
+### Details
+
+ * **Homepage**:  http://www.gnu.org/software/autoconf/ 
+ * **Versions available**:
+   * 2.69
+   * 2.69-GCC-4.7.2
+   * 2.69-GCC-4.8.2
+   * 2.69-goolf-1.5.14
+   * 2.69-goolf-1.6.10
+   * 2.69-ictce-5.4.0
+
+
+Description: Autoconf is an extensible package of M4 macros that produce shell scripts to automatically configure software source code packages. These scripts can adapt the packages to many kinds of UNIX-like systems without manual user intervention. Autoconf creates a configuration script for a package from a template file that lists the operating system features that the package can use, in the form of M4 macro calls. - Homepage: http://www.gnu.org/software/autoconf/
+
+
+
+
+
+
+
+
+

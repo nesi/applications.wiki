@@ -1,0 +1,20 @@
+
+
+
+
+### Details
+
+ * **Homepage**:  http://www.repeatmasker.org/RMBlast.html 
+ * **Version available**: 2.2.28-goolf-1.5.14
+    
+
+Description: RMBlast supports RepeatMasker searches by adding a few necessary features to the stock NCBI blastn program. These include:
+
+
+
+
+
+
+
+
+
