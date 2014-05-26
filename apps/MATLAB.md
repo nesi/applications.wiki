@@ -56,9 +56,9 @@ Matlab runs by default in multi-core mode. However, it does not allow to control
 
 ### Example Load-leveler jobs
 
-#### Job: fft-example ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/fft-example))
+#### Job: fft-example ([repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/fft-example))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/fft-example/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/MATLAB/jobs/fft-example/job.ll))
 
 ```
 #@ shell = /bin/bash

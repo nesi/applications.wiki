@@ -20,9 +20,9 @@ Maximum likelihood phylogenies
 
 ### Example Load-leveler jobs
 
-#### Job: phyml-mpi-sharedfilesystem ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/phyml-mpi-sharedfilesystem))
+#### Job: phyml-mpi-sharedfilesystem ([repository link](https://github.com/nesi/applications/tree/master/PhyML/jobs/phyml-mpi-sharedfilesystem))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/phyml-mpi-sharedfilesystem/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/PhyML/jobs/phyml-mpi-sharedfilesystem/job.ll))
 
 ```
 #!/bin/bash 

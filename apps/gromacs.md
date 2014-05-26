@@ -17,9 +17,9 @@ GROMACS is a versatile package to perform molecular dynamics, i.e. simulate the 
 
 ### Example Slurm jobs
 
-#### Job: mpi ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/mpi))
+#### Job: mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/mpi))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/mpi/job.sl))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/mpi/job.sl))
 
 ```
 #!/bin/bash
@@ -49,9 +49,9 @@ cp -pr $SCRATCH_DIR $HOME/results/
 ```
 
 
-#### Job: openmp ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/openmp))
+#### Job: openmp ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/openmp))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/openmp/job.sl))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/openmp/job.sl))
 
 ```
 #!/bin/bash
@@ -81,9 +81,9 @@ cp -pr $SCRATCH_DIR $HOME/results/
 ```
 
 
-#### Job: cuda-mpi ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/cuda-mpi))
+#### Job: cuda-mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/cuda-mpi))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/cuda-mpi/job.sl))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/cuda-mpi/job.sl))
 
 ```
 #!/bin/bash

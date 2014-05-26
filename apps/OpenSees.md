@@ -21,9 +21,9 @@ The goal of the OpenSees development is to improve the modeling and computationa
 
 ### Example Slurm jobs
 
-#### Job: example ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/example))
+#### Job: example ([repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/example/job.sl))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/OpenSees/jobs/example/job.sl))
 
 ```
 #!/bin/bash
@@ -42,7 +42,7 @@ srun OpenSeesMP ./example.tcl
 
 ##### Input file(s)
 
- * example.tcl ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/example/files/example.tcl))
+ * example.tcl ([download](https://raw.github.com/nesi/applications/master/OpenSees/jobs/example/files/example.tcl))
 
 
 

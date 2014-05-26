@@ -72,9 +72,9 @@ This will create the shared object mylib.so. You can then reference the library 
 
 ### Example Slurm jobs
 
-#### Job: test ([repository link](https://github.com/nesi/applications/tree/master/$application/jobs/test))
+#### Job: test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/job.sl))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/job.sl))
 
 ```
 #!/bin/bash
@@ -89,15 +89,15 @@ srun R CMD BATCH test.R
 
 ##### Input file(s)
 
- * test.R ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/files/test.R))
+ * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/files/test.R))
 
 
 
 ### Example Load-leveler jobs
 
-#### Job: test ([repository link](https://github.com/nesi/applications/tree/master/${application}/jobs/test))
+#### Job: test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/${application}/jobs/test/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/job.ll))
 
 ```
 #@ shell = /bin/bash
