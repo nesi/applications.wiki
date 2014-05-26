@@ -1,11 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -19,7 +11,7 @@
    * 2.7-GCC-4.8.2
 
 
-Bison is a general-purpose parser generator that converts an annotated context-free grammar
+Description: Bison is a general-purpose parser generator that converts an annotated context-free grammar
 
 
 

@@ -1,11 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -18,7 +10,7 @@
    * 5.1.0_intel-2013-sandybridge
 
 
-METIS 5.1.0 compiled with GCC 4.4.6
+metis 5.1.0 commpiled with Intel Cluster Studio XE 2013
 
 
 

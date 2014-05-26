@@ -1,11 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -19,7 +11,7 @@
    * smp
 
 
-TURBOMOLE -- electronic structure calculations (v6.4 MPI)
+TURBOMOLE -- electronic structure calculations (v 6.4, serial)
 
 
 

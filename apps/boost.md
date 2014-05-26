@@ -1,11 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -26,7 +18,7 @@
    * 1.55.0-goolf-1.5.14-Python-2.7.6
 
 
-Description: Boost provides free peer-reviewed portable C++ source libraries. - Homepage: http://www.boost.org/
+BOOST Libraries compiled with Intel Cluster Studio XE 2013 (SERIAL)
 
 
 

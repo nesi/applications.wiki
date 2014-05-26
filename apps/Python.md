@@ -1,11 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -28,7 +20,7 @@
    * pypy_2.0.2
 
 
-An environment in which Python 2.6.8 is the default python
+An environment in which Python 3.3.2 is the default python
 
 
 

@@ -1,11 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -21,7 +13,7 @@
    * 1.6.6-goolf-1.6.10
 
 
-libpng is the official PNG reference library - Homepage: http://www.libpng.org/pub/png/libpng.html
+Description: libpng is the official PNG reference library - Homepage: http://www.libpng.org/pub/png/libpng.html
 
 
 
