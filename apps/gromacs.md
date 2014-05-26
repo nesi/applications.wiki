@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Example Slurm jobs](#example-slurm-jobs)
+  - [mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/mpi))](#mpi-repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobsmpi)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/mpi/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmastergromacsjobsmpijobsl)
+  - [openmp ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/openmp))](#openmp-repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobsopenmp)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/openmp/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmastergromacsjobsopenmpjobsl)
+  - [cuda-mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/cuda-mpi))](#cuda-mpi-repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobscuda-mpi)
+    - [Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/cuda-mpi/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmastergromacsjobscuda-mpijobsl)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 
