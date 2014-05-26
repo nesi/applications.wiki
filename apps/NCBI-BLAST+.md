@@ -6,9 +6,7 @@
 - [Usage](#usage)
 - [Example Load-leveler jobs](#example-load-leveler-jobs)
   - [multi-core ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core))](#multi-core-repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobsmulti-core)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/multi-core/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasterncbi-blastjobsmulti-corejobll)
   - [single ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single))](#single-repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobssingle)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/single/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasterncbi-blastjobssinglejobll)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

@@ -6,7 +6,6 @@
 - [Usage](#usage)
 - [Example Load-leveler jobs](#example-load-leveler-jobs)
   - [example ([repository link](https://github.com/nesi/applications/tree/master/vasp/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemastervaspjobsexample)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/vasp/jobs/example/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmastervaspjobsexamplejobll)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

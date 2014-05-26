@@ -6,12 +6,9 @@
 - [Usage](#usage)
 - [Example Slurm jobs](#example-slurm-jobs)
   - [abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example))](#abaqus_example-repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobsabaqus_example)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/Abaqus/jobs/abaqus_example/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasterabaqusjobsabaqus_examplejobsl)
 - [Example Load-leveler jobs](#example-load-leveler-jobs)
   - [abaqus_example-ll ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example-ll))](#abaqus_example-ll-repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobsabaqus_example-ll)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/Abaqus/jobs/abaqus_example-ll/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasterabaqusjobsabaqus_example-lljobll)
   - [abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example))](#abaqus_example-repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobsabaqus_example-1)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/Abaqus/jobs/abaqus_example/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasterabaqusjobsabaqus_examplejobll)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

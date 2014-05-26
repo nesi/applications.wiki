@@ -5,8 +5,6 @@
 - [Details](#details)
 - [Example Slurm jobs](#example-slurm-jobs)
   - [example ([repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemasteropenseesjobsexample)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/OpenSees/jobs/example/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasteropenseesjobsexamplejobsl)
-    - [Input file(s)](#input-files)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

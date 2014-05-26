@@ -6,11 +6,8 @@
 - [Usage](#usage)
 - [Example Slurm jobs](#example-slurm-jobs)
   - [example ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemasteroctavejobsexample)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/example/job.sl))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasteroctavejobsexamplejobsl)
-    - [Input file(s)](#input-files)
 - [Example Load-leveler jobs](#example-load-leveler-jobs)
   - [octave-ll ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/octave-ll))](#octave-ll-repository-linkhttpsgithubcomnesiapplicationstreemasteroctavejobsoctave-ll)
-    - [Job description ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave-ll/job.ll))](#job-description-downloadhttpsrawgithubcomnesiapplicationsmasteroctavejobsoctave-lljobll)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
