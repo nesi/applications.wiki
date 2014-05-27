@@ -4,7 +4,8 @@
 
 - [Details](#details)
 - [Usage](#usage)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
+- [Example SLURM jobs](#example-slurm-jobs)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [multi-core ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core))](#multi-core-repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobsmulti-core)
   - [single ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single))](#single-repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobssingle)
 
@@ -42,8 +43,10 @@ Databases are located in /share/db/blast/db and will be updated on the 1st of th
 
 
 
+### Example SLURM jobs
+There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
-### Example Load-leveler jobs
+### Example LoadLeveler jobs
 
 #### multi-core ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core))
 
@@ -104,5 +107,4 @@ module load NCBI-BLAST+/2.2.28
 blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -out output.txt
 
 ```
-
 

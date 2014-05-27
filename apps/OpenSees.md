@@ -3,8 +3,9 @@
 **Table of Contents**
 
 - [Details](#details)
-- [Example Slurm jobs](#example-slurm-jobs)
+- [Example SLURM jobs](#example-slurm-jobs)
   - [example ([repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemasteropenseesjobsexample)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -29,7 +30,7 @@ The goal of the OpenSees development is to improve the modeling and computationa
 
 
 
-### Example Slurm jobs
+### Example SLURM jobs
 
 #### example ([repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example))
 
@@ -56,5 +57,7 @@ srun OpenSeesMP ./example.tcl
 
 
 
-
+### Example LoadLeveler jobs
+LoadLeveler is being replaced by Slurm. For LoadLever jobs files, please visit the old documentation page: 
+https://wiki.auckland.ac.nz/display/CERES/Cluster+Software. 
 

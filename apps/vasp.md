@@ -4,7 +4,8 @@
 
 - [Details](#details)
 - [Usage](#usage)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
+- [Example SLURM jobs](#example-slurm-jobs)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [example ([repository link](https://github.com/nesi/applications/tree/master/vasp/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemastervaspjobsexample)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -44,8 +45,10 @@ Your access may be version specific. If you are in doubt about which versions ar
 
 
 
+### Example SLURM jobs
+There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
-### Example Load-leveler jobs
+### Example LoadLeveler jobs
 
 #### example ([repository link](https://github.com/nesi/applications/tree/master/vasp/jobs/example))
 
@@ -81,5 +84,4 @@ ulimit -v 6291456 -m 6291456
 MPIRUN vasp.MPI
 
 ```
-
 

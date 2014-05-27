@@ -108,8 +108,8 @@ $H$H$H Scalability
 #end
 
 
-#if ($jobs.hasSlurmJobs())
 $H$H$H Example SLURM jobs
+#if ($jobs.hasSlurmJobs())
 
 #foreach ($job in $jobs.getSlurmJobs())
 $H$H$H$H $job.getJobBaseName() ([repository link]($URL/$application/jobs/$job.getJobBaseName()))
@@ -131,10 +131,12 @@ $H$H$H$H$H Input file(s)
 #end
 
 #end
+#else
+There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 #end
 
-#if ($jobs.hasLlJobs())
 $H$H$H Example LoadLeveler jobs
+#if ($jobs.hasLlJobs())
 
 #foreach ($job in $jobs.getLlJobs())
 $H$H$H$H $job.getJobBaseName() ([repository link]($URL/${application}/jobs/$job.getJobBaseName()))
@@ -145,7 +147,9 @@ $H$H$H$H$H Job description ([download]($RAW_URL/jobs/$job.getJobBaseName()/job.l
 $job.getLl()
 ```
 #end
+#else
+LoadLeveler is being replaced by Slurm. For LoadLever jobs files, please visit the old documentation page: 
+https://wiki.auckland.ac.nz/display/CERES/Cluster+Software. 
 #end
-
 
 #end

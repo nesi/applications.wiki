@@ -7,10 +7,10 @@
   - [Plots and graphics](#plots-and-graphics)
   - [Installing libraries](#installing-libraries)
   - [Compiling Libraries](#compiling-libraries)
-- [Example Slurm jobs](#example-slurm-jobs)
+- [Example SLURM jobs](#example-slurm-jobs)
   - [test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))](#test-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest)
   - [array ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/array))](#array-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobsarray)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))](#test-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -87,7 +87,7 @@ This will create the shared object mylib.so. You can then reference the library 
 
 
 
-### Example Slurm jobs
+### Example SLURM jobs
 
 #### test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))
 
@@ -141,7 +141,7 @@ srun R CMD BATCH array.R
 
 
 
-### Example Load-leveler jobs
+### Example LoadLeveler jobs
 
 #### test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))
 
@@ -169,5 +169,4 @@ ulimit -v ${limit} -m ${limit}
 R CMD BATCH test.R
 
 ```
-
 

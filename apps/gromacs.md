@@ -3,10 +3,11 @@
 **Table of Contents**
 
 - [Details](#details)
-- [Example Slurm jobs](#example-slurm-jobs)
+- [Example SLURM jobs](#example-slurm-jobs)
   - [mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/mpi))](#mpi-repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobsmpi)
   - [openmp ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/openmp))](#openmp-repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobsopenmp)
   - [cuda-mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/cuda-mpi))](#cuda-mpi-repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobscuda-mpi)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -27,7 +28,7 @@ GROMACS is a versatile package to perform molecular dynamics, i.e. simulate the 
 
 
 
-### Example Slurm jobs
+### Example SLURM jobs
 
 #### mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/mpi))
 
@@ -130,5 +131,7 @@ cp -pr $SCRATCH_DIR $HOME/results/
 
 
 
-
+### Example LoadLeveler jobs
+LoadLeveler is being replaced by Slurm. For LoadLever jobs files, please visit the old documentation page: 
+https://wiki.auckland.ac.nz/display/CERES/Cluster+Software. 
 

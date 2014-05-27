@@ -4,9 +4,9 @@
 
 - [Details](#details)
 - [Usage](#usage)
-- [Example Slurm jobs](#example-slurm-jobs)
+- [Example SLURM jobs](#example-slurm-jobs)
   - [abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example))](#abaqus_example-repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobsabaqus_example)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [abaqus_example-ll ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example-ll))](#abaqus_example-ll-repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobsabaqus_example-ll)
   - [abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example))](#abaqus_example-repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobsabaqus_example-1)
 
@@ -68,7 +68,7 @@ NOTE: This doesn't seem to work with Mac OS X
 
 
 
-### Example Slurm jobs
+### Example SLURM jobs
 
 #### abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example))
 
@@ -106,7 +106,7 @@ cp -pr $SCRATCH_DIR $HOME/OUT/abaqus
 
 
 
-### Example Load-leveler jobs
+### Example LoadLeveler jobs
 
 #### abaqus_example-ll ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example-ll))
 
@@ -208,5 +208,4 @@ echo "mp_rsh_command = 'ssh -x -n -l %U %H %C'" >> abaqus_v6.env
 /share/apps/aba/6.10-EF1/exec/abq610ef1.exe job=test input=myinput.inp cpus=10 standard_parallel=all mp_mode=mpi interactive
 
 ```
-
 

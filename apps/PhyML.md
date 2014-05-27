@@ -3,7 +3,8 @@
 **Table of Contents**
 
 - [Details](#details)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
+- [Example SLURM jobs](#example-slurm-jobs)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [phyml-mpi-sharedfilesystem ([repository link](https://github.com/nesi/applications/tree/master/PhyML/jobs/phyml-mpi-sharedfilesystem))](#phyml-mpi-sharedfilesystem-repository-linkhttpsgithubcomnesiapplicationstreemasterphymljobsphyml-mpi-sharedfilesystem)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -27,8 +28,10 @@ Maximum likelihood phylogenies
 
 
 
+### Example SLURM jobs
+There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
-### Example Load-leveler jobs
+### Example LoadLeveler jobs
 
 #### phyml-mpi-sharedfilesystem ([repository link](https://github.com/nesi/applications/tree/master/PhyML/jobs/phyml-mpi-sharedfilesystem))
 
@@ -74,5 +77,4 @@ mkdir -p $HOME/OUT/PhyML/
 cp -pr $SCRATCH_DIR $HOME/OUT/PhyML/
 
 ```
-
 

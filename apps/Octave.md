@@ -4,9 +4,9 @@
 
 - [Details](#details)
 - [Usage](#usage)
-- [Example Slurm jobs](#example-slurm-jobs)
+- [Example SLURM jobs](#example-slurm-jobs)
   - [example ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemasteroctavejobsexample)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [octave-ll ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/octave-ll))](#octave-ll-repository-linkhttpsgithubcomnesiapplicationstreemasteroctavejobsoctave-ll)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -32,7 +32,7 @@ module load Octave
 
 
 
-### Example Slurm jobs
+### Example SLURM jobs
 
 #### example ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/example))
 
@@ -59,7 +59,7 @@ octave  'myTest.m'
 
 
 
-### Example Load-leveler jobs
+### Example LoadLeveler jobs
 
 #### octave-ll ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/octave-ll))
 
@@ -93,5 +93,4 @@ octave  'myTest.m'
 
 
 ```
-
 

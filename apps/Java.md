@@ -3,7 +3,8 @@
 **Table of Contents**
 
 - [Details](#details)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
+- [Example SLURM jobs](#example-slurm-jobs)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [java_sleep ([repository link](https://github.com/nesi/applications/tree/master/Java/jobs/java_sleep))](#java_sleep-repository-linkhttpsgithubcomnesiapplicationstreemasterjavajobsjava_sleep)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -28,8 +29,10 @@ Java is a computer programming language that is concurrent, class-based, object-
 
 
 
+### Example SLURM jobs
+There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
-### Example Load-leveler jobs
+### Example LoadLeveler jobs
 
 #### java_sleep ([repository link](https://github.com/nesi/applications/tree/master/Java/jobs/java_sleep))
 
@@ -62,5 +65,4 @@ ulimit -v 13533184 -m 8290304
 
 
 ```
-
 

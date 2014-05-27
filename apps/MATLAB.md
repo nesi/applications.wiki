@@ -6,7 +6,8 @@
 - [Usage](#usage)
   - [Licensing](#licensing)
   - [Single and Multi-core usage](#single-and-multi-core-usage)
-- [Example Load-leveler jobs](#example-load-leveler-jobs)
+- [Example SLURM jobs](#example-slurm-jobs)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [fft-example ([repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/fft-example))](#fft-example-repository-linkhttpsgithubcomnesiapplicationstreemastermatlabjobsfft-example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -66,8 +67,10 @@ Matlab runs by default in multi-core mode. However, it does not allow to control
 
 
 
+### Example SLURM jobs
+There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
-### Example Load-leveler jobs
+### Example LoadLeveler jobs
 
 #### fft-example ([repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/fft-example))
 
@@ -95,5 +98,4 @@ module load MATLAB/UoA-FoS-R2012a
 matlab -nodesktop -nosplash -singleCompThread -r fftex
 
 ```
-
 
