@@ -132,6 +132,6 @@ cp -pr $SCRATCH_DIR $HOME/results/
 
 
 ### Example LoadLeveler jobs
-LoadLeveler is being replaced by Slurm. For LoadLever jobs files, please visit the old documentation page: 
+LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 
 https://wiki.auckland.ac.nz/display/CERES/Cluster+Software. 
 
