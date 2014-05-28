@@ -1,16 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Usage](#usage)
-- [Example SLURM jobs](#example-slurm-jobs)
-  - [example ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemasteroctavejobsexample)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [octave-ll ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/octave-ll))](#octave-ll-repository-linkhttpsgithubcomnesiapplicationstreemasteroctavejobsoctave-ll)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 

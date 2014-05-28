@@ -1,17 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Usage](#usage)
-- [Example SLURM jobs](#example-slurm-jobs)
-  - [abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example))](#abaqus_example-repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobsabaqus_example)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [abaqus_example-ll ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example-ll))](#abaqus_example-ll-repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobsabaqus_example-ll)
-  - [abaqus_example ([repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example))](#abaqus_example-repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobsabaqus_example-1)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 

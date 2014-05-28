@@ -1,16 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Usage](#usage)
-- [Example SLURM jobs](#example-slurm-jobs)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [multi-core ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core))](#multi-core-repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobsmulti-core)
-  - [single ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single))](#single-repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobssingle)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 

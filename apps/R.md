@@ -1,20 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Usage](#usage)
-  - [Plots and graphics](#plots-and-graphics)
-  - [Installing libraries](#installing-libraries)
-  - [Compiling Libraries](#compiling-libraries)
-- [Example SLURM jobs](#example-slurm-jobs)
-  - [test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))](#test-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest)
-  - [array ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/array))](#array-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobsarray)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))](#test-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest-1)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
