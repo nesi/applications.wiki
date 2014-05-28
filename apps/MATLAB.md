@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Usage](#usage)
+  - [Licensing](#licensing)
+  - [Single and Multi-core usage](#single-and-multi-core-usage)
+- [Example SLURM jobs](#example-slurm-jobs)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
+  - [fft-example ([repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/fft-example))](#fft-example-repository-linkhttpsgithubcomnesiapplicationstreemastermatlabjobsfft-example)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 

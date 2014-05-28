@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Example SLURM jobs](#example-slurm-jobs)
+  - [mpi ([repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/mpi))](#mpi-repository-linkhttpsgithubcomnesiapplicationstreemasternamdjobsmpi)
+  - [cuda ([repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/cuda))](#cuda-repository-linkhttpsgithubcomnesiapplicationstreemasternamdjobscuda)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 
