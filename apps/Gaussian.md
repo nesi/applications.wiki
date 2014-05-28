@@ -5,6 +5,7 @@
 - [Details](#details)
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
+  - [test ([repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test))](#test-repository-linkhttpsgithubcomnesiapplicationstreemastergaussianjobstest)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -52,7 +53,40 @@ In its own input file, Gaussian has flags you can set relating to number of proc
 
 
 ### Example SLURM jobs
-There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
+
+#### test ([repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test))
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/test/job.sl))
+
+```
+#!/bin/bash
+# Gaussian SubmitScript
+# Optimized for run parallel job of 8 Cores @ NeSI 
+######################################################
+#SBATCH -J Gaussian
+#SBATCH -A uoa99999         # Project Account
+#SBATCH --time=01:00:00     # Walltime
+#SBATCH --cpus-per-task=8   # 8 OpenMP Threads
+#SBATCH --mem-per-cpu=8132  # memory/cpu (in MB)
+######################################################
+###  Load the Environment Modules for Gaussian
+source /etc/profile.d/modules.sh
+module load Gaussian/D.01
+######################################################
+###  Transferring the data to the local disk  ($SCRATCH_DIR)
+cd $SCRATCH_DIR
+cp /share/test/Gaussian/test0324.com .
+export GAUSS_SCRDIR=$SCRATCH_DIR
+######################################################
+###  Run the Parallel Program
+srun g09 < ./test0324.com > test0324.out
+######################################################
+###  Transferring the results to the project directory
+cp -pr $SCRATCH_DIR $PROJECT/OUT/gaussian/
+
+```
+
+
 
 ### Example LoadLeveler jobs
 LoadLeveler is being replaced by Slurm. For LoadLever jobs files, please visit the old documentation page: 

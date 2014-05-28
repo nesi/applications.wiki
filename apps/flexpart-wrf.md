@@ -4,6 +4,7 @@
 
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
+  - [example ([repository link](https://github.com/nesi/applications/tree/master/flexpart-wrf/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemasterflexpart-wrfjobsexample)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -28,7 +29,34 @@ A Lagrangian Particle Dispersion Model
 
 
 ### Example SLURM jobs
-There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
+
+#### example ([repository link](https://github.com/nesi/applications/tree/master/flexpart-wrf/jobs/example))
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/flexpart-wrf/jobs/example/job.sl))
+
+```
+#!/bin/bash
+# FLEXPART-WRF SubmitScript
+# Optimized for run on NeSI Pan Cluster
+######################################################
+#SBATCH -J FLEXPART-WRF
+#SBATCH -A nesi99999           # Project Account
+#SBATCH --time=00:10:00        # Walltime
+#SBATCH --mem-per-cpu=1024     # memory/cpu (in MB)
+######################################################
+###  Load the Environment
+source /etc/profile.d/modules.sh
+module load flexpart-wrf/2006-westmere
+######################################################
+###  The files will be allocated in the shared FS 
+cd /share/src/flexpart-wrf/run.example2
+######################################################
+###  Run the Parallel Program
+srun flexpart_wrf
+
+```
+
+
 
 ### Example LoadLeveler jobs
 LoadLeveler is being replaced by Slurm. For LoadLever jobs files, please visit the old documentation page: 
