@@ -9,7 +9,6 @@
 - [Example SLURM jobs](#example-slurm-jobs)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [fft-example](#fft-example)
-  - [[repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/fft-example)](#repository-linkhttpsgithubcomnesiapplicationstreemastermatlabjobsfft-example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -103,5 +102,5 @@ matlab -nodesktop -nosplash -singleCompThread -r fftex
 
  * fftex.m ([download](https://raw.github.com/nesi/applications/master/MATLAB/jobs/fft-example/files/fftex.m))
 
-#### [repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/fft-example)
+##### [repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/fft-example)
 

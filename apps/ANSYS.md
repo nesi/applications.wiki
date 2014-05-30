@@ -8,12 +8,9 @@
   - [Running compute jobs](#running-compute-jobs)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [fluent](#fluent)
-  - [[repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent)](#repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsfluent)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [fluent-ll](#fluent-ll)
-  - [[repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent-ll)](#repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsfluent-ll)
   - [ansys_template](#ansys_template)
-  - [[repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/ansys_template)](#repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsansys_template)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -124,7 +121,7 @@ EOFluentInput
  * fluent.cas ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/files/fluent.cas))
  * fluent.dat ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/files/fluent.dat))
 
-#### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent)
+##### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent)
 
 ### Example LoadLeveler jobs
 
@@ -183,7 +180,7 @@ EOFluentInput
  * fluent.cas ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent-ll/files/fluent.cas))
  * fluent.dat ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent-ll/files/fluent.dat))
 
-#### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent-ll)
+##### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent-ll)
 #### ansys_template 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/ansys_template/job.ll))
@@ -239,5 +236,5 @@ fi
 
 
 ```
-#### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/ansys_template)
+##### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/ansys_template)
 

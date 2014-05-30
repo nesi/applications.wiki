@@ -6,7 +6,6 @@
 - [Example SLURM jobs](#example-slurm-jobs)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [java_sleep](#java_sleep)
-  - [[repository link](https://github.com/nesi/applications/tree/master/Java/jobs/java_sleep)](#repository-linkhttpsgithubcomnesiapplicationstreemasterjavajobsjava_sleep)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -70,5 +69,5 @@ ulimit -v 13533184 -m 8290304
 
  * JavaSleep.jar ([download](https://raw.github.com/nesi/applications/master/Java/jobs/java_sleep/files/JavaSleep.jar))
 
-#### [repository link](https://github.com/nesi/applications/tree/master/Java/jobs/java_sleep)
+##### [repository link](https://github.com/nesi/applications/tree/master/Java/jobs/java_sleep)
 

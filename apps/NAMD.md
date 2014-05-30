@@ -5,9 +5,7 @@
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [mpi](#mpi)
-  - [[repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/mpi)](#repository-linkhttpsgithubcomnesiapplicationstreemasternamdjobsmpi)
   - [cuda](#cuda)
-  - [[repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/cuda)](#repository-linkhttpsgithubcomnesiapplicationstreemasternamdjobscuda)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -65,7 +63,7 @@ cp -pr $SCRATCH_DIR $HOME/OUT/namd
 
 ```
 
-#### [repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/mpi)
+##### [repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/mpi)
 #### cuda
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/NAMD/jobs/cuda/job.sl))
@@ -102,7 +100,7 @@ cp -pr $SCRATCH_DIR $HOME/OUT/namd
 
  * apoa1.namd ([download](https://raw.github.com/nesi/applications/master/NAMD/jobs/cuda/files/apoa1.namd))
 
-#### [repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/cuda)
+##### [repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/cuda)
 
 ### Example LoadLeveler jobs
 LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 

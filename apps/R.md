@@ -9,12 +9,9 @@
   - [Compiling Libraries](#compiling-libraries)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [test](#test)
-  - [[repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)](#repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest)
   - [array](#array)
-  - [[repository link](https://github.com/nesi/applications/tree/master/R/jobs/array)](#repository-linkhttpsgithubcomnesiapplicationstreemasterrjobsarray)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [test](#test-1)
-  - [[repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)](#repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -111,7 +108,7 @@ srun R CMD BATCH test.R
 
  * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/files/test.R))
 
-#### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)
+##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)
 #### array
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/array/job.sl))
@@ -142,7 +139,7 @@ srun R CMD BATCH array.R
 
  * array.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/array/files/array.R))
 
-#### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/array)
+##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/array)
 
 ### Example LoadLeveler jobs
 
@@ -176,5 +173,5 @@ R CMD BATCH test.R
 
  * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/files/test.R))
 
-#### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)
+##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)
 

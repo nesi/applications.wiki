@@ -7,9 +7,7 @@
 - [Example SLURM jobs](#example-slurm-jobs)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [multi-core](#multi-core)
-  - [[repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core)](#repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobsmulti-core)
   - [single](#single)
-  - [[repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single)](#repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobssingle)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -84,7 +82,7 @@ blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -num_threa
 
  * test.fas ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/multi-core/files/test.fas))
 
-#### [repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core)
+##### [repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core)
 #### single 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/single/job.ll))
@@ -118,5 +116,5 @@ blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -out outpu
 
  * test.fas ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/single/files/test.fas))
 
-#### [repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single)
+##### [repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single)
 
