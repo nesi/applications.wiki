@@ -6,11 +6,9 @@
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [abaqus_example](#abaqus_example)
-  - [[repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example)](#repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobsabaqus_example)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [abaqus_example-ll](#abaqus_example-ll)
   - [abaqus_example](#abaqus_example-1)
-  - [[repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemasterabaqusjobs$jobgetjobbasename)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -106,7 +104,6 @@ cp -pr $SCRATCH_DIR $HOME/OUT/abaqus
 
 ```
 
-#### [repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example)
 
 ### Example LoadLeveler jobs
 
@@ -210,5 +207,4 @@ echo "mp_rsh_command = 'ssh -x -n -l %U %H %C'" >> abaqus_v6.env
 /share/apps/aba/6.10-EF1/exec/abq610ef1.exe job=test input=myinput.inp cpus=10 standard_parallel=all mp_mode=mpi interactive
 
 ```
-#### [repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/$job.getJobBaseName())
 

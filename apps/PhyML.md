@@ -6,7 +6,7 @@
 - [Example SLURM jobs](#example-slurm-jobs)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [phyml-mpi-sharedfilesystem](#phyml-mpi-sharedfilesystem)
-  - [[repository link](https://github.com/nesi/applications/tree/master/PhyML/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemasterphymljobs$jobgetjobbasename)
+  - [[repository link](https://github.com/nesi/applications/tree/master/PhyML/jobs/phyml-mpi-sharedfilesystem)](#repository-linkhttpsgithubcomnesiapplicationstreemasterphymljobsphyml-mpi-sharedfilesystem)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -78,5 +78,9 @@ mkdir -p $HOME/OUT/PhyML/
 cp -pr $SCRATCH_DIR $HOME/OUT/PhyML/
 
 ```
-#### [repository link](https://github.com/nesi/applications/tree/master/PhyML/jobs/$job.getJobBaseName())
+##### Input file(s)
+
+ * nucleic ([download](https://raw.github.com/nesi/applications/master/PhyML/jobs/phyml-mpi-sharedfilesystem/files/nucleic))
+
+#### [repository link](https://github.com/nesi/applications/tree/master/PhyML/jobs/phyml-mpi-sharedfilesystem)
 

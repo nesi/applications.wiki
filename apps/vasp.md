@@ -7,7 +7,6 @@
 - [Example SLURM jobs](#example-slurm-jobs)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [example](#example)
-  - [[repository link](https://github.com/nesi/applications/tree/master/vasp/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemastervaspjobs$jobgetjobbasename)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -85,5 +84,4 @@ ulimit -v 6291456 -m 6291456
 MPIRUN vasp.MPI
 
 ```
-#### [repository link](https://github.com/nesi/applications/tree/master/vasp/jobs/$job.getJobBaseName())
 

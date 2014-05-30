@@ -11,8 +11,8 @@
   - [[repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent)](#repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsfluent)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [fluent-ll](#fluent-ll)
+  - [[repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent-ll)](#repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsfluent-ll)
   - [ansys_template](#ansys_template)
-  - [[repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobs$jobgetjobbasename)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -177,6 +177,12 @@ fluent -v2d -g -cnf=$LOADL_HOSTFILE -pinfiniband -ssh << EOFluentInput > output.
 EOFluentInput
 
 ```
+##### Input file(s)
+
+ * fluent.cas ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent-ll/files/fluent.cas))
+ * fluent.dat ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent-ll/files/fluent.dat))
+
+#### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent-ll)
 #### ansys_template 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/ansys_template/job.ll))
@@ -232,5 +238,4 @@ fi
 
 
 ```
-#### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/$job.getJobBaseName())
 

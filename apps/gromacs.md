@@ -5,11 +5,8 @@
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [mpi](#mpi)
-  - [[repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/mpi)](#repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobsmpi)
   - [openmp](#openmp)
-  - [[repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/openmp)](#repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobsopenmp)
   - [cuda-mpi](#cuda-mpi)
-  - [[repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/cuda-mpi)](#repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobscuda-mpi)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -64,7 +61,6 @@ cp -pr $SCRATCH_DIR $HOME/results/
 
 ```
 
-#### [repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/mpi)
 #### openmp
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/openmp/job.sl))
@@ -96,7 +92,6 @@ cp -pr $SCRATCH_DIR $HOME/results/
 
 ```
 
-#### [repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/openmp)
 #### cuda-mpi
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/cuda-mpi/job.sl))
@@ -132,7 +127,6 @@ cp -pr $SCRATCH_DIR $HOME/results/
 
 ```
 
-#### [repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/cuda-mpi)
 
 ### Example LoadLeveler jobs
 LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 

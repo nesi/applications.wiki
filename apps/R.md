@@ -14,7 +14,7 @@
   - [[repository link](https://github.com/nesi/applications/tree/master/R/jobs/array)](#repository-linkhttpsgithubcomnesiapplicationstreemasterrjobsarray)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [test](#test-1)
-  - [[repository link](https://github.com/nesi/applications/tree/master/R/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemasterrjobs$jobgetjobbasename)
+  - [[repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)](#repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -172,5 +172,9 @@ ulimit -v ${limit} -m ${limit}
 R CMD BATCH test.R
 
 ```
-#### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/$job.getJobBaseName())
+##### Input file(s)
+
+ * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/files/test.R))
+
+#### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)
 
