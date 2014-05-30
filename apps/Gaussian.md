@@ -5,7 +5,7 @@
 - [Details](#details)
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [test ([repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test))](#test-repository-linkhttpsgithubcomnesiapplicationstreemastergaussianjobstest)
+  - [test [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test)](#test-repository-linkhttpsgithubcomnesiapplicationstreemastergaussianjobstest)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -54,7 +54,7 @@ In its own input file, Gaussian has flags you can set relating to number of proc
 
 ### Example SLURM jobs
 
-#### test ([repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test))
+#### test [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test)
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/test/job.sl))
 
