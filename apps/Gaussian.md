@@ -6,6 +6,7 @@
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [test](#test)
+  - [[repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test)](#repository-linkhttpsgithubcomnesiapplicationstreemastergaussianjobstest)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -86,6 +87,7 @@ cp -pr $SCRATCH_DIR $PROJECT/OUT/gaussian/
 
 ```
 
+#### [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test)
 
 ### Example LoadLeveler jobs
 LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 
