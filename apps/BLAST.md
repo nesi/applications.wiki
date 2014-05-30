@@ -4,9 +4,9 @@
 
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [array ([repository link](https://github.com/nesi/applications/tree/master/BLAST/jobs/array))](#array-repository-linkhttpsgithubcomnesiapplicationstreemasterblastjobsarray)
+  - [array](#array)
   - [[repository link](https://github.com/nesi/applications/tree/master/BLAST/jobs/array)](#repository-linkhttpsgithubcomnesiapplicationstreemasterblastjobsarray)
-  - [array_multithreads ([repository link](https://github.com/nesi/applications/tree/master/BLAST/jobs/array_multithreads))](#array_multithreads-repository-linkhttpsgithubcomnesiapplicationstreemasterblastjobsarray_multithreads)
+  - [array_multithreads](#array_multithreads)
   - [[repository link](https://github.com/nesi/applications/tree/master/BLAST/jobs/array_multithreads)](#repository-linkhttpsgithubcomnesiapplicationstreemasterblastjobsarray_multithreads)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
@@ -34,7 +34,7 @@ Legacy version. See NCBI-BLAST+ instead.
 
 ### Example SLURM jobs
 
-#### array ([repository link](https://github.com/nesi/applications/tree/master/BLAST/jobs/array))
+#### array
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/BLAST/jobs/array/job.sl))
 
@@ -75,7 +75,7 @@ cp -pr results/$QUERY.out $HOME/OUT/BLAST/
 ```
 
 #### [repository link](https://github.com/nesi/applications/tree/master/BLAST/jobs/array)
-#### array_multithreads ([repository link](https://github.com/nesi/applications/tree/master/BLAST/jobs/array_multithreads))
+#### array_multithreads
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/BLAST/jobs/array_multithreads/job.sl))
 

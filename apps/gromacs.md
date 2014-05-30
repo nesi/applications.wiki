@@ -4,11 +4,11 @@
 
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/mpi))](#mpi-repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobsmpi)
+  - [mpi](#mpi)
   - [[repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/mpi)](#repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobsmpi)
-  - [openmp ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/openmp))](#openmp-repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobsopenmp)
+  - [openmp](#openmp)
   - [[repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/openmp)](#repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobsopenmp)
-  - [cuda-mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/cuda-mpi))](#cuda-mpi-repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobscuda-mpi)
+  - [cuda-mpi](#cuda-mpi)
   - [[repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/cuda-mpi)](#repository-linkhttpsgithubcomnesiapplicationstreemastergromacsjobscuda-mpi)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
@@ -33,7 +33,7 @@ GROMACS is a versatile package to perform molecular dynamics, i.e. simulate the 
 
 ### Example SLURM jobs
 
-#### mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/mpi))
+#### mpi
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/mpi/job.sl))
 
@@ -65,7 +65,7 @@ cp -pr $SCRATCH_DIR $HOME/results/
 ```
 
 #### [repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/mpi)
-#### openmp ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/openmp))
+#### openmp
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/openmp/job.sl))
 
@@ -97,7 +97,7 @@ cp -pr $SCRATCH_DIR $HOME/results/
 ```
 
 #### [repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/openmp)
-#### cuda-mpi ([repository link](https://github.com/nesi/applications/tree/master/gromacs/jobs/cuda-mpi))
+#### cuda-mpi
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/gromacs/jobs/cuda-mpi/job.sl))
 

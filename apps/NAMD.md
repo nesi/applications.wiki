@@ -4,9 +4,9 @@
 
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [mpi ([repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/mpi))](#mpi-repository-linkhttpsgithubcomnesiapplicationstreemasternamdjobsmpi)
+  - [mpi](#mpi)
   - [[repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/mpi)](#repository-linkhttpsgithubcomnesiapplicationstreemasternamdjobsmpi)
-  - [cuda ([repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/cuda))](#cuda-repository-linkhttpsgithubcomnesiapplicationstreemasternamdjobscuda)
+  - [cuda](#cuda)
   - [[repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/cuda)](#repository-linkhttpsgithubcomnesiapplicationstreemasternamdjobscuda)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
@@ -33,7 +33,7 @@ Scalable molecular dynamics
 
 ### Example SLURM jobs
 
-#### mpi ([repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/mpi))
+#### mpi
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/NAMD/jobs/mpi/job.sl))
 
@@ -66,7 +66,7 @@ cp -pr $SCRATCH_DIR $HOME/OUT/namd
 ```
 
 #### [repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/mpi)
-#### cuda ([repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/cuda))
+#### cuda
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/NAMD/jobs/cuda/job.sl))
 

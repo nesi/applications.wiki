@@ -6,8 +6,9 @@
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [multi-core ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core))](#multi-core-repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobsmulti-core)
-  - [single ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single))](#single-repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobssingle)
+  - [multi-core](#multi-core)
+  - [single](#single)
+  - [[repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemasterncbi-blastjobs$jobgetjobbasename)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -48,7 +49,7 @@ There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
 ### Example LoadLeveler jobs
 
-#### multi-core ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core))
+#### multi-core 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/multi-core/job.ll))
 
@@ -78,7 +79,7 @@ module load NCBI-BLAST+/2.2.28
 blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -num_threads 12 -out output.txt
 
 ```
-#### single ([repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single))
+#### single 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/single/job.ll))
 
@@ -107,4 +108,5 @@ module load NCBI-BLAST+/2.2.28
 blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -out output.txt
 
 ```
+#### [repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/$job.getJobBaseName())
 

@@ -6,7 +6,8 @@
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [example ([repository link](https://github.com/nesi/applications/tree/master/vasp/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemastervaspjobsexample)
+  - [example](#example)
+  - [[repository link](https://github.com/nesi/applications/tree/master/vasp/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemastervaspjobs$jobgetjobbasename)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -50,7 +51,7 @@ There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
 ### Example LoadLeveler jobs
 
-#### example ([repository link](https://github.com/nesi/applications/tree/master/vasp/jobs/example))
+#### example 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/vasp/jobs/example/job.ll))
 
@@ -84,4 +85,5 @@ ulimit -v 6291456 -m 6291456
 MPIRUN vasp.MPI
 
 ```
+#### [repository link](https://github.com/nesi/applications/tree/master/vasp/jobs/$job.getJobBaseName())
 

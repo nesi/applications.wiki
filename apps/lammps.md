@@ -4,7 +4,7 @@
 
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [hybrid ([repository link](https://github.com/nesi/applications/tree/master/lammps/jobs/hybrid))](#hybrid-repository-linkhttpsgithubcomnesiapplicationstreemasterlammpsjobshybrid)
+  - [hybrid](#hybrid)
   - [[repository link](https://github.com/nesi/applications/tree/master/lammps/jobs/hybrid)](#repository-linkhttpsgithubcomnesiapplicationstreemasterlammpsjobshybrid)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
@@ -31,7 +31,7 @@ LAMMPS (version 24Apr13) compiled with Intel Cluster Studio XE 2013
 
 ### Example SLURM jobs
 
-#### hybrid ([repository link](https://github.com/nesi/applications/tree/master/lammps/jobs/hybrid))
+#### hybrid
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/lammps/jobs/hybrid/job.sl))
 

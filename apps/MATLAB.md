@@ -8,7 +8,8 @@
   - [Single and Multi-core usage](#single-and-multi-core-usage)
 - [Example SLURM jobs](#example-slurm-jobs)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [fft-example ([repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/fft-example))](#fft-example-repository-linkhttpsgithubcomnesiapplicationstreemastermatlabjobsfft-example)
+  - [fft-example](#fft-example)
+  - [[repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemastermatlabjobs$jobgetjobbasename)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -72,7 +73,7 @@ There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
 ### Example LoadLeveler jobs
 
-#### fft-example ([repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/fft-example))
+#### fft-example 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/MATLAB/jobs/fft-example/job.ll))
 
@@ -98,4 +99,5 @@ module load MATLAB/UoA-FoS-R2012a
 matlab -nodesktop -nosplash -singleCompThread -r fftex
 
 ```
+#### [repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/$job.getJobBaseName())
 

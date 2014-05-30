@@ -5,7 +5,8 @@
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [java_sleep ([repository link](https://github.com/nesi/applications/tree/master/Java/jobs/java_sleep))](#java_sleep-repository-linkhttpsgithubcomnesiapplicationstreemasterjavajobsjava_sleep)
+  - [java_sleep](#java_sleep)
+  - [[repository link](https://github.com/nesi/applications/tree/master/Java/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemasterjavajobs$jobgetjobbasename)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -34,7 +35,7 @@ There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
 ### Example LoadLeveler jobs
 
-#### java_sleep ([repository link](https://github.com/nesi/applications/tree/master/Java/jobs/java_sleep))
+#### java_sleep 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/Java/jobs/java_sleep/job.ll))
 
@@ -65,4 +66,5 @@ ulimit -v 13533184 -m 8290304
 
 
 ```
+#### [repository link](https://github.com/nesi/applications/tree/master/Java/jobs/$job.getJobBaseName())
 

@@ -4,7 +4,7 @@
 
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [example ([repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemasteropenseesjobsexample)
+  - [example](#example)
   - [[repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example)](#repository-linkhttpsgithubcomnesiapplicationstreemasteropenseesjobsexample)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
@@ -33,7 +33,7 @@ The goal of the OpenSees development is to improve the modeling and computationa
 
 ### Example SLURM jobs
 
-#### example ([repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example))
+#### example
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/OpenSees/jobs/example/job.sl))
 

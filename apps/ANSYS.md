@@ -7,11 +7,12 @@
   - [Connecting to the build node](#connecting-to-the-build-node)
   - [Running compute jobs](#running-compute-jobs)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [fluent ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent))](#fluent-repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsfluent)
+  - [fluent](#fluent)
   - [[repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent)](#repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsfluent)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [fluent-ll ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent-ll))](#fluent-ll-repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsfluent-ll)
-  - [ansys_template ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/ansys_template))](#ansys_template-repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobsansys_template)
+  - [fluent-ll](#fluent-ll)
+  - [ansys_template](#ansys_template)
+  - [[repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemasteransysjobs$jobgetjobbasename)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -73,7 +74,7 @@ See the example jobs below. You can submit them to the compute nodes by running
 
 ### Example SLURM jobs
 
-#### fluent ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent))
+#### fluent
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/job.sl))
 
@@ -126,7 +127,7 @@ EOFluentInput
 
 ### Example LoadLeveler jobs
 
-#### fluent-ll ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent-ll))
+#### fluent-ll 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent-ll/job.ll))
 
@@ -176,7 +177,7 @@ fluent -v2d -g -cnf=$LOADL_HOSTFILE -pinfiniband -ssh << EOFluentInput > output.
 EOFluentInput
 
 ```
-#### ansys_template ([repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/ansys_template))
+#### ansys_template 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/ansys_template/job.ll))
 
@@ -231,4 +232,5 @@ fi
 
 
 ```
+#### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/$job.getJobBaseName())
 

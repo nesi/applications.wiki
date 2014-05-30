@@ -5,10 +5,11 @@
 - [Details](#details)
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [example ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemasteroctavejobsexample)
+  - [example](#example)
   - [[repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/example)](#repository-linkhttpsgithubcomnesiapplicationstreemasteroctavejobsexample)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [octave-ll ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/octave-ll))](#octave-ll-repository-linkhttpsgithubcomnesiapplicationstreemasteroctavejobsoctave-ll)
+  - [octave-ll](#octave-ll)
+  - [[repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/$job.getJobBaseName())](#repository-linkhttpsgithubcomnesiapplicationstreemasteroctavejobs$jobgetjobbasename)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -35,7 +36,7 @@ module load Octave
 
 ### Example SLURM jobs
 
-#### example ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/example))
+#### example
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/example/job.sl))
 
@@ -62,7 +63,7 @@ octave  'myTest.m'
 
 ### Example LoadLeveler jobs
 
-#### octave-ll ([repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/octave-ll))
+#### octave-ll 
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave-ll/job.ll))
 
@@ -94,4 +95,5 @@ octave  'myTest.m'
 
 
 ```
+#### [repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/$job.getJobBaseName())
 
