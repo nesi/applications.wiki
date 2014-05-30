@@ -4,7 +4,8 @@
 
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [example [repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example)](#example-repository-linkhttpsgithubcomnesiapplicationstreemasteropenseesjobsexample)
+  - [example ([repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemasteropenseesjobsexample)
+  - [[repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example)](#repository-linkhttpsgithubcomnesiapplicationstreemasteropenseesjobsexample)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -32,7 +33,7 @@ The goal of the OpenSees development is to improve the modeling and computationa
 
 ### Example SLURM jobs
 
-#### example [repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example)
+#### example ([repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/OpenSees/jobs/example/job.sl))
 
@@ -55,7 +56,7 @@ srun OpenSeesMP ./example.tcl
 
  * example.tcl ([download](https://raw.github.com/nesi/applications/master/OpenSees/jobs/example/files/example.tcl))
 
-
+#### [repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example)
 
 ### Example LoadLeveler jobs
 LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 

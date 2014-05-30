@@ -4,7 +4,8 @@
 
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [example [repository link](https://github.com/nesi/applications/tree/master/flexpart-wrf/jobs/example)](#example-repository-linkhttpsgithubcomnesiapplicationstreemasterflexpart-wrfjobsexample)
+  - [example ([repository link](https://github.com/nesi/applications/tree/master/flexpart-wrf/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemasterflexpart-wrfjobsexample)
+  - [[repository link](https://github.com/nesi/applications/tree/master/flexpart-wrf/jobs/example)](#repository-linkhttpsgithubcomnesiapplicationstreemasterflexpart-wrfjobsexample)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -30,7 +31,7 @@ A Lagrangian Particle Dispersion Model
 
 ### Example SLURM jobs
 
-#### example [repository link](https://github.com/nesi/applications/tree/master/flexpart-wrf/jobs/example)
+#### example ([repository link](https://github.com/nesi/applications/tree/master/flexpart-wrf/jobs/example))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/flexpart-wrf/jobs/example/job.sl))
 
@@ -56,7 +57,7 @@ srun flexpart_wrf
 
 ```
 
-
+#### [repository link](https://github.com/nesi/applications/tree/master/flexpart-wrf/jobs/example)
 
 ### Example LoadLeveler jobs
 LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 

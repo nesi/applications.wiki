@@ -4,8 +4,10 @@
 
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [mpi [repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/mpi)](#mpi-repository-linkhttpsgithubcomnesiapplicationstreemastercudajobsmpi)
-  - [example [repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/example)](#example-repository-linkhttpsgithubcomnesiapplicationstreemastercudajobsexample)
+  - [mpi ([repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/mpi))](#mpi-repository-linkhttpsgithubcomnesiapplicationstreemastercudajobsmpi)
+  - [[repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/mpi)](#repository-linkhttpsgithubcomnesiapplicationstreemastercudajobsmpi)
+  - [example ([repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/example))](#example-repository-linkhttpsgithubcomnesiapplicationstreemastercudajobsexample)
+  - [[repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/example)](#repository-linkhttpsgithubcomnesiapplicationstreemastercudajobsexample)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -33,7 +35,7 @@ There is no documentation for this application provided yet. Please contact eres
 
 ### Example SLURM jobs
 
-#### mpi [repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/mpi)
+#### mpi ([repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/mpi))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/CUDA/jobs/mpi/job.sl))
 
@@ -53,8 +55,8 @@ srun binary_cuda_mpi
 
 ```
 
-
-#### example [repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/example)
+#### [repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/mpi)
+#### example ([repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/example))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/CUDA/jobs/example/job.sl))
 
@@ -83,7 +85,7 @@ srun env
 
 ```
 
-
+#### [repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/example)
 
 ### Example LoadLeveler jobs
 LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 

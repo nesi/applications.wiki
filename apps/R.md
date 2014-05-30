@@ -8,10 +8,12 @@
   - [Installing libraries](#installing-libraries)
   - [Compiling Libraries](#compiling-libraries)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [test [repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)](#test-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest)
-  - [array [repository link](https://github.com/nesi/applications/tree/master/R/jobs/array)](#array-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobsarray)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
   - [test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))](#test-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest)
+  - [[repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)](#repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest)
+  - [array ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/array))](#array-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobsarray)
+  - [[repository link](https://github.com/nesi/applications/tree/master/R/jobs/array)](#repository-linkhttpsgithubcomnesiapplicationstreemasterrjobsarray)
+- [Example LoadLeveler jobs](#example-loadleveler-jobs)
+  - [test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))](#test-repository-linkhttpsgithubcomnesiapplicationstreemasterrjobstest-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -89,7 +91,7 @@ This will create the shared object mylib.so. You can then reference the library 
 
 ### Example SLURM jobs
 
-#### test [repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)
+#### test ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/test))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/job.sl))
 
@@ -108,8 +110,8 @@ srun R CMD BATCH test.R
 
  * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/files/test.R))
 
-
-#### array [repository link](https://github.com/nesi/applications/tree/master/R/jobs/array)
+#### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)
+#### array ([repository link](https://github.com/nesi/applications/tree/master/R/jobs/array))
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/array/job.sl))
 
@@ -139,7 +141,7 @@ srun R CMD BATCH array.R
 
  * array.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/array/files/array.R))
 
-
+#### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/array)
 
 ### Example LoadLeveler jobs
 
