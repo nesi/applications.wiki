@@ -8,10 +8,10 @@
   - [Installing libraries](#installing-libraries)
   - [Compiling Libraries](#compiling-libraries)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [test](#test)
-  - [array](#array)
+  - [Example_2_Array](#example_2_array)
+  - [Example_1_Simple](#example_1_simple)
 - [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [test](#test-1)
+  - [Example_1_Simple](#example_1_simple-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -89,29 +89,9 @@ This will create the shared object mylib.so. You can then reference the library 
 
 ### Example SLURM jobs
 
-#### test
+#### Example_2_Array
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/job.sl))
-
-```
-#!/bin/bash
-#SBATCH -J R-test
-#SBATCH -A uoa12345         # Project Account
-#SBATCH --time=01:00:00     # Walltime (hh:mm:ss)
-#SBATCH --mem-per-cpu=2048  # memory/cpu (in MB)
-#SBATCH -C wm               # sb=Sandybridge,wm=Westmere
-srun R CMD BATCH test.R
-
-```
-
-##### Input file(s)
-
- * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/files/test.R))
-
-##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)
-#### array
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/array/job.sl))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_2_Array/job.sl))
 
 ```
 #!/bin/bash
@@ -137,15 +117,35 @@ srun R CMD BATCH array.R
 
 ##### Input file(s)
 
- * array.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/array/files/array.R))
+ * array.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_2_Array/files/array.R))
 
-##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/array)
+##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_2_Array)
+#### Example_1_Simple
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_1_Simple/job.sl))
+
+```
+#!/bin/bash
+#SBATCH -J R-test
+#SBATCH -A uoa12345         # Project Account
+#SBATCH --time=01:00:00     # Walltime (hh:mm:ss)
+#SBATCH --mem-per-cpu=2048  # memory/cpu (in MB)
+#SBATCH -C wm               # sb=Sandybridge,wm=Westmere
+srun R CMD BATCH test.R
+
+```
+
+##### Input file(s)
+
+ * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_1_Simple/files/test.R))
+
+##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_1_Simple)
 
 ### Example LoadLeveler jobs
 
-#### test 
+#### Example_1_Simple 
 
-##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/job.ll))
+##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_1_Simple/job.ll))
 
 ```
 #@ shell = /bin/bash
@@ -171,7 +171,7 @@ R CMD BATCH test.R
 ```
 ##### Input file(s)
 
- * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/test/files/test.R))
+ * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_1_Simple/files/test.R))
 
-##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/test)
+##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_1_Simple)
 
