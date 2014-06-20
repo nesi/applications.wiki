@@ -5,7 +5,6 @@
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [example](#example)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -57,7 +56,4 @@ srun OpenSeesMP ./example.tcl
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/OpenSees/jobs/example)
 
-### Example LoadLeveler jobs
-LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 
-https://wiki.auckland.ac.nz/display/CERES/Cluster+Software. 
 

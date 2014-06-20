@@ -5,9 +5,6 @@
 - [Details](#details)
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [multi-core](#multi-core)
-  - [single](#single)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -46,75 +43,4 @@ Databases are located in /share/db/blast/db and will be updated on the 1st of th
 ### Example SLURM jobs
 There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
-### Example LoadLeveler jobs
-
-#### multi-core 
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/multi-core/job.ll))
-
-```
-#@ shell = /bin/bash
-#@ job_name = blast+
-#@ job_type = serial
-#@ parallel_threads = 12
-#@ wall_clock_limit = 00:30:00
-#@ class = default
-#@ group = nesi
-#@ account_no = uoa12345
-#@ initialdir = /projects/uoa12345
-#@ output = $(job_name).$(jobid).$(stepid).out
-#@ error = $(job_name).$(jobid).$(stepid).err
-#@ resources = ConsumableMemory(2048mb) ConsumableVirtualMemory(2048mb)
-#@ queue
- 
-# Enforce memory constraints for jobs running on single nodes. Value is in KB
-let "limit = 2048 * 1024"
-ulimit -v ${limit} -m ${limit}
- 
-# Load the BLAST module
-module load NCBI-BLAST+/2.2.28
- 
-# Run the query
-blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -num_threads 12 -out output.txt
-
-```
-##### Input file(s)
-
- * test.fas ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/multi-core/files/test.fas))
-
-##### [repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/multi-core)
-#### single 
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/single/job.ll))
-
-```
-#@ shell = /bin/bash
-#@ job_name = blast+
-#@ job_type = serial
-#@ wall_clock_limit = 00:30:00
-#@ class = default
-#@ group = nesi
-#@ account_no = uoa12345
-#@ initialdir = /projects/uoa12345
-#@ output = $(job_name).$(jobid).$(stepid).out
-#@ error = $(job_name).$(jobid).$(stepid).err
-#@ resources = ConsumableMemory(2048mb) ConsumableVirtualMemory(2048mb)
-#@ queue
- 
-# Enforce memory constraints for jobs running on single nodes. Value is in KB
-let "limit = 2048 * 1024"
-ulimit -v ${limit} -m ${limit}
- 
-# Load the BLAST module
-module load NCBI-BLAST+/2.2.28
- 
-# Run the query
-blastn -query test.fas -db refseq_rna -task blastn -dust no -outfmt 7 -out output.txt
-
-```
-##### Input file(s)
-
- * test.fas ([download](https://raw.github.com/nesi/applications/master/NCBI-BLAST+/jobs/single/files/test.fas))
-
-##### [repository link](https://github.com/nesi/applications/tree/master/NCBI-BLAST+/jobs/single)
 

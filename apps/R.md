@@ -10,8 +10,6 @@
 - [Example SLURM jobs](#example-slurm-jobs)
   - [Example_2_Array](#example_2_array)
   - [Example_1_Simple](#example_1_simple)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [Example_1_Simple](#example_1_simple-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -141,37 +139,4 @@ srun R CMD BATCH test.R
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_1_Simple)
 
-### Example LoadLeveler jobs
-
-#### Example_1_Simple 
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_1_Simple/job.ll))
-
-```
-#@ shell = /bin/bash
-#@ job_name = R_test
-#@ class = default
-#@ group = nesi
-#@ account_no = uoa12345
-#@ wall_clock_limit = 00:30:00
-#@ resources = ConsumableMemory(4096mb) ConsumableVirtualMemory(4096mb)
-#@ job_type = serial
-#@ parallel_threads = 1
-#@ initialdir = /projects/uoa12345
-#@ output = stdout.txt
-#@ error = stderr.txt
-#@ queue
- 
-# Enforce memory constraints for jobs running on single nodes. Value is in KB
-let "limit = 4096 * 1024"
-ulimit -v ${limit} -m ${limit}
-
-R CMD BATCH test.R
-
-```
-##### Input file(s)
-
- * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_1_Simple/files/test.R))
-
-##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_1_Simple)
 

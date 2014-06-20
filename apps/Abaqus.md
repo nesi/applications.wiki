@@ -6,9 +6,6 @@
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [abaqus_example](#abaqus_example)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [abaqus_example-ll](#abaqus_example-ll)
-  - [abaqus_example](#abaqus_example-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -89,125 +86,26 @@ NOTE: This doesn't seem to work with Mac OS X
 ###  Load the Environment
 source /etc/profile
 module load Abaqus
+
 ######################################################
 ###  The files will be allocated in the shared FS
-cp myinput.inp $SCRATCH_DIR
-cd $SCRATCH_DIR
+###  uncomment if you have large data sets.
+#cp myinput.inp $SCRATCH_DIR
+#cd $SCRATCH_DIR
+########
+
 source /share/SubmitScripts/slurm/slurm_setup_abaqus-env.sh
 ######################################################
 ###  Run the Parallel Program
-abaqus job=test input=myinput.inp cpus=$SLURM_NTASKS -verbose 3 standard_parallel=all scratch=$SCRATCH_DIR mp_mode=mpi interactive
+abaqus job=test input=myinput.inp cpus=$SLURM_NTASKS -verbose 3 standard_parallel=all mp_mode=mpi interactive
 ######################################################
 ###  Transferring the results to the home directory ($HOME)
-mkdir -p $HOME/OUT/abaqus
-cp -pr $SCRATCH_DIR $HOME/OUT/abaqus
+###  Uncomment if you have large data sets
+#mkdir -p /projects/<myproject>/OUT
+#cp -pr $SCRATCH_DIR /projects/<myproject>/OUT/
 
 ```
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example)
 
-### Example LoadLeveler jobs
-
-#### abaqus_example-ll 
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/Abaqus/jobs/abaqus_example-ll/job.ll))
-
-```
-##########################################################################################
-# for detailed information about LoadLeveler job description files, please visit:
-#    - https://wiki.auckland.ac.nz/display/CERES/NeSI+Pan+Cluster+Job+Submission+Guide
-#    - https://wiki.auckland.ac.nz/display/CERES/LoadLeveler+-+job+submission
-#    - https://wiki.auckland.ac.nz/display/CERES/LoadLeveler+-+example+scripts
-##########################################################################################
-
-#@ shell = /bin/bash
-#@ job_name = test
-#@ class = default
-#@ group = nesi
-#@ account_no = uoa12345
-#@ initialdir = $(HOME)
-#@ wall_clock_limit = 1:00:00
-#@ resources = ConsumableMemory(10gb) ConsumableVirtualMemory(10gb)
-#@ job_type = parallel
-#@ total_tasks = 10
-#@ output = stdout.txt
-#@ error = stderr.txt
-#@ queue
-
-# Enforce memory constraints on master process. Value is in KB
-let "limit = 10 * 1024  *1024"
-ulimit -v ${limit} -m ${limit}
-
-# Prepare the Abaqus env file
-envFile=abaqus_v6.env
-echo "import os">>$envFile
-mp_host_list="["
-
-# Set the hostlist in a format appropriate for Abaqus
-for i in $(cat $LOADL_HOSTFILE) ; do
-    mp_host_list="${mp_host_list}['$i', 1],"
-done
-
-mp_host_list=`echo ${mp_host_list} | sed -e "s/,$//"`
-mp_host_list="${mp_host_list}]"
-export mp_host_list
-echo "mp_host_list=${mp_host_list}" >>abaqus_v6.env
-echo "mp_mpirun_path = {HP:'/share/apps/aba/6.10-EF1/External/mpi/hpmpi-2.3/bin/mpirun'}" >> abaqus_v6.env
-echo "mp_rsh_command = 'ssh -x -n -l %U %H %C'" >> abaqus_v6.env
-
-/share/apps/aba/6.10-EF1/exec/abq610ef1.exe job=test input=myinput.inp cpus=10 standard_parallel=all mp_mode=mpi interactive
-
-```
-##### [repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example-ll)
-#### abaqus_example 
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/Abaqus/jobs/abaqus_example/job.ll))
-
-```
-##########################################################################################
-# for detailed information about LoadLeveler job description files, please visit:
-#    - https://wiki.auckland.ac.nz/display/CERES/NeSI+Pan+Cluster+Job+Submission+Guide
-#    - https://wiki.auckland.ac.nz/display/CERES/LoadLeveler+-+job+submission
-#    - https://wiki.auckland.ac.nz/display/CERES/LoadLeveler+-+example+scripts
-##########################################################################################
-
-#@ shell = /bin/bash
-#@ job_name = test
-#@ class = default
-#@ group = nesi
-#@ account_no = uoa12345
-#@ initialdir = $(HOME)
-#@ wall_clock_limit = 1:00:00
-#@ resources = ConsumableMemory(10gb) ConsumableVirtualMemory(10gb)
-#@ job_type = parallel
-#@ total_tasks = 10
-#@ output = stdout.txt
-#@ error = stderr.txt
-#@ queue
-
-# Enforce memory constraints on master process. Value is in KB
-let "limit = 10 * 1024  *1024"
-ulimit -v ${limit} -m ${limit}
-
-# Prepare the Abaqus env file
-envFile=abaqus_v6.env
-echo "import os">>$envFile
-mp_host_list="["
-
-# Set the hostlist in a format appropriate for Abaqus
-for i in $(cat $LOADL_HOSTFILE) ; do
-    mp_host_list="${mp_host_list}['$i', 1],"
-done
-
-mp_host_list=`echo ${mp_host_list} | sed -e "s/,$//"`
-mp_host_list="${mp_host_list}]"
-export mp_host_list
-echo "mp_host_list=${mp_host_list}" >>abaqus_v6.env
-echo "mp_mpirun_path = {HP:'/share/apps/aba/6.10-EF1/External/mpi/hpmpi-2.3/bin/mpirun'}" >> abaqus_v6.env
-echo "mp_rsh_command = 'ssh -x -n -l %U %H %C'" >> abaqus_v6.env
-
-/share/apps/aba/6.10-EF1/exec/abq610ef1.exe job=test input=myinput.inp cpus=10 standard_parallel=all mp_mode=mpi interactive
-
-```
-##### [repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/abaqus_example)
 

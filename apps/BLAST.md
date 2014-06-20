@@ -6,7 +6,6 @@
 - [Example SLURM jobs](#example-slurm-jobs)
   - [array](#array)
   - [array_multithreads](#array_multithreads)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -115,7 +114,4 @@ cp -pr results/$QUERY.out $HOME/OUT/BLAST/
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/BLAST/jobs/array_multithreads)
 
-### Example LoadLeveler jobs
-LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 
-https://wiki.auckland.ac.nz/display/CERES/Cluster+Software. 
 

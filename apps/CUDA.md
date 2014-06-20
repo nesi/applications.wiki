@@ -6,7 +6,6 @@
 - [Example SLURM jobs](#example-slurm-jobs)
   - [mpi](#mpi)
   - [example](#example)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -85,7 +84,4 @@ srun env
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/CUDA/jobs/example)
 
-### Example LoadLeveler jobs
-LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 
-https://wiki.auckland.ac.nz/display/CERES/Cluster+Software. 
 

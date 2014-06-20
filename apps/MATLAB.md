@@ -7,8 +7,6 @@
   - [Licensing](#licensing)
   - [Single and Multi-core usage](#single-and-multi-core-usage)
 - [Example SLURM jobs](#example-slurm-jobs)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [fft-example](#fft-example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -70,37 +68,4 @@ Matlab runs by default in multi-core mode. However, it does not allow to control
 ### Example SLURM jobs
 There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
 
-### Example LoadLeveler jobs
-
-#### fft-example 
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/MATLAB/jobs/fft-example/job.ll))
-
-```
-#@ shell = /bin/bash
-#@ class = default
-#@ group = nesi
-#@ account_no = uoa12345
-#@ initialdir = /projects/uoa12345
-#@ wall_clock_limit = 00:30:00
-#@ resources = ConsumableMemory(4096mb) ConsumableVirtualMemory(4096mb)
-#@ job_type = serial
-#@ parallel_threads = 1
-#@ output = stdout.txt
-#@ error = stderr.txt
-#@ queue
- 
-# Enforce memory constraints for jobs running on single nodes. Value is in KB
-let "limit = 4096 * 1024"
-ulimit -v ${limit} -m ${limit}
- 
-module load MATLAB/UoA-FoS-R2012a
-matlab -nodesktop -nosplash -singleCompThread -r fftex
-
-```
-##### Input file(s)
-
- * fftex.m ([download](https://raw.github.com/nesi/applications/master/MATLAB/jobs/fft-example/files/fftex.m))
-
-##### [repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/fft-example)
 

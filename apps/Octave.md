@@ -6,8 +6,6 @@
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [example](#example)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
-  - [octave-ll](#octave-ll)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -59,43 +57,4 @@ octave  'myTest.m'
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/example)
 
-### Example LoadLeveler jobs
-
-#### octave-ll 
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave-ll/job.ll))
-
-```
-#! /bin/bash
-#@ job_name	      = getting_started
-#@ job_type       = serial
-#@ initialdir     = $(home)/Octave
-#@ input          = /dev/null
-#@ output         = $(home)/stdout.txt
-#@ error          = $(home)/stderr.txt
-#@ wall_clock_limit = 1:00
-#@ class          = default
-#@ account_no     = uoa12345
-#@ initialdir     = /projects/uoa12345
-#@ restart        = no
-#@ resources      =  ConsumableMemory(2048mb) ConsumableVirtualMemory(2048mb)
-#@ group          = nesi
-#@ shell          = /bin/bash
-#@ notification   = complete
-#@ queue
-#
-
-module load Octave/3.6.4
-
-let "limit = 2048 * 1024"
-ulimit -v ${limit} -m ${limit}
-octave  'myTest.m'
-
-
-```
-##### Input file(s)
-
- * myTest.m ([download](https://raw.github.com/nesi/applications/master/Octave/jobs/octave-ll/files/myTest.m))
-
-##### [repository link](https://github.com/nesi/applications/tree/master/Octave/jobs/octave-ll)
 

@@ -6,7 +6,6 @@
 - [Example SLURM jobs](#example-slurm-jobs)
   - [mpi](#mpi)
   - [cuda](#cuda)
-- [Example LoadLeveler jobs](#example-loadleveler-jobs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -102,7 +101,4 @@ cp -pr $SCRATCH_DIR $HOME/OUT/namd
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/NAMD/jobs/cuda)
 
-### Example LoadLeveler jobs
-LoadLeveler is being replaced by Slurm. For LoadLever job files, please visit the old documentation page: 
-https://wiki.auckland.ac.nz/display/CERES/Cluster+Software. 
 
