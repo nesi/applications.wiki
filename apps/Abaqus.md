@@ -80,11 +80,11 @@ NOTE: This doesn't seem to work with Mac OS X
 #SBATCH -A uoa99999         # Project Account
 #SBATCH --time=08:00:00     # Walltime
 #SBATCH --ntasks=24         # number of tasks
-#SBATCH --mem-per-cpu=1024  # memory/cpu (in MB)
+#SBATCH --mem-per-cpu=8192  # memory/cpu (in MB)
 #SBATCH -C wm               # sb=Sandybridge,wm=Westmere
 ######################################################
-###  Load the Environment
-source /etc/profile
+###  Load the module
+
 module load Abaqus
 
 ######################################################
@@ -97,7 +97,7 @@ module load Abaqus
 source /share/SubmitScripts/slurm/slurm_setup_abaqus-env.sh
 ######################################################
 ###  Run the Parallel Program
-abaqus job=test input=myinput.inp cpus=$SLURM_NTASKS -verbose 3 standard_parallel=all mp_mode=mpi interactive
+abaqus job=test input=myinput.inp cpus=$SLURM_NTASKS -verbose 1 standard_parallel=all mp_mode=mpi interactive
 ######################################################
 ###  Transferring the results to the home directory ($HOME)
 ###  Uncomment if you have large data sets
