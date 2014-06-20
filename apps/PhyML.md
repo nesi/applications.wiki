@@ -14,10 +14,8 @@
 ### Details
 
  * **Homepage**:  http://code.google.com/p/phyml 
- * **Versions available**:
-   * 20120412-goolf-1.5.14
-   * 20120412-sandybridge
-
+ * **Version available**: 20120412-goolf-1.5.14
+    
 
 Maximum likelihood phylogenies
 

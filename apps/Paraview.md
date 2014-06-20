@@ -16,9 +16,7 @@
 
  * **Homepage**:  http://paraview.org/ 
  * **Versions available**:
-   * 4.0.1
    * 4.0.1-gmpolf-1.4.8
-   * 4.1.0
    * 4.1.0-gmpolf-1.4.8
  * **Licensing**: free
 

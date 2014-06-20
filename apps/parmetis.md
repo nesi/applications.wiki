@@ -20,7 +20,6 @@
    * 4.0.3-gmpolf-1.4.8
    * 4.0.3-goolf-1.5.14
    * 4.0.3-goolf-1.6.10
-   * 4.0.3_intel-2013-sandybridge
    * default
 
 

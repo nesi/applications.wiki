@@ -15,14 +15,8 @@
 ### Details
 
  * **Homepage**:  http://www.vasp.at/ 
- * **Versions available**:
-   * 5.2-noarch
-   * 5.2.12-sandybridge
-   * 5.3.2-sandybridge
-   * 5.3.3-ictce-5.4.0-mt
-   * 5.3.3-preproduction
-   * 5.3.3-sandybridge
- * **Licensing**: not free
+ * **Version available**: 5.3.3-ictce-5.4.0-mt
+    
 
 The Vienna Ab initio Simulation Package (VASP) is a computer program for atomic scale materials modelling, e.g. electronic structure calculations and quantum-mechanical molecular dynamics, from first principles.
 

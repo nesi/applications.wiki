@@ -20,14 +20,10 @@
    * 1.53.0-goolf-1.6.10
    * 1.53.0-ictce-5.4.0
    * 1.53.0_gcc-4.4.6-MPI
-   * 1.53.0_intel-2013-MPI-sandybridge
-   * 1.53.0_intel-2013-serial-sandybridge
-   * 1.54.0_intel-2013-MPI-sandybridge
-   * 1.54.0_intel-2013-serial-sandybridge
    * 1.55.0-goolf-1.5.14-Python-2.7.6
 
 
-BOOST Libraries compiled with Intel Cluster Studio XE 2013 (SERIAL)
+Description: Boost provides free peer-reviewed portable C++ source libraries. - Homepage: http://www.boost.org/
 
 
 

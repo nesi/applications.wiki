@@ -17,6 +17,7 @@
 
  * **Homepage**:  n/a
  * **Versions available**:
+   * 3.2
    * 4.0
    * 5.0
    * 5.5

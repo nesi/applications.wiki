@@ -14,8 +14,10 @@
 ### Details
 
  * **Homepage**:  n/a
- * **Version available**: 1.8.1
-    
+ * **Versions available**:
+   * 1.8.1
+   * 1.9-1692
+
 
 Automated determination of macromolecular structures using X-ray crystallography and other methods
 

@@ -15,7 +15,6 @@
 
  * **Homepage**:  http://www.libpng.org/pub/png/libpng.html 
  * **Versions available**:
-   * 1.5.11-goalf-1.1.0-no-OFED
    * 1.6.10-goolf-1.5.14
    * 1.6.10-goolf-1.6.10
    * 1.6.6-goolf-1.5.14

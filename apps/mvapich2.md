@@ -15,7 +15,6 @@
 
  * **Homepage**:  http://mvapich.cse.ohio-state.edu/overview/mvapich2/ 
  * **Versions available**:
-   * 1.4.1p1_gcc-4.3
    * 1.9-GCC-4.7.3
    * 1.9-GCC-4.8.2
 

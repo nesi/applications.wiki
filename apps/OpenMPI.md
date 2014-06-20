@@ -23,12 +23,10 @@
    * 1.6.4-GCC-4.7.2
    * 1.6.4_gcc-4.4.6
    * 1.6.4_gcc-4.4.6-debug
-   * 1.6.4_intel-2013-sandybridge
    * 1.6.4_intel-2013-sandybridge-debug
    * 1.6.4_intel-2013-sandybridge-static
    * 1.6.5-GCC-4.7.2
    * 1.6.5-GCC-4.8.2
-   * 1.6.5_gcc-4.7.3-OFED-sandybridge
    * 1.6.5_gcc-4.7.3-sandybridge-static
    * 1.6.5_gcc-4.7.3-sandybridge-static-debug
    * 1.6.5_gcc-4.8.2-westmere-static

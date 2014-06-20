@@ -24,8 +24,6 @@
    * UoA-FoE-R2012b
    * UoA-FoS
    * UoA-FoS-R2012a
-   * UoA-FoS-R2012a-prev
-   * UoA-FoS-R2012a-test
    * UoA-FoS-R2013a
  * **Licensing**: Commercial
 

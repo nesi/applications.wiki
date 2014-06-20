@@ -15,6 +15,9 @@
 
  * **Homepage**:  n/a
  * **Versions available**:
+   * 6.4_mpi
+   * 6.4_serial
+   * 6.4_smp
    * mpi
    * serial
    * smp

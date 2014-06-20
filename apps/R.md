@@ -21,9 +21,6 @@
 
  * **Homepage**:  http://www.r-project.org/ 
  * **Versions available**:
-   * 2.15.3
-   * 2.15.3-sas-support
-   * 3.0.1
    * 3.0.2-goolf-1.6.10
    * 3.0.3-goolf-1.5.14
    * 3.0.3-goolf-1.6.10
