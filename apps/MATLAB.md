@@ -7,6 +7,7 @@
   - [Licensing](#licensing)
   - [Single and Multi-core usage](#single-and-multi-core-usage)
 - [Example SLURM jobs](#example-slurm-jobs)
+  - [example](#example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -64,6 +65,31 @@ Matlab runs by default in multi-core mode. However, it does not allow to control
 
 
 ### Example SLURM jobs
-There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
+
+#### example
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/MATLAB/jobs/example/job.sl))
+
+```
+#!/bin/bash
+#SBATCH -J Serial_Job
+#SBATCH --job-name=matlab
+#SBATCH -A uoa99999         # Project Account
+#SBATCH --time=00:10:00     # Walltime
+#SBATCH --mem-per-cpu=4096  # memory/cpu (in MB)
+#SBATCH --cpus-per-task=5 
+#SBATCH --mail-type=ALL
+#SBATCH --mail-user=
+#SBATCH -C wm               # sb=Sandybridge,wm=Westmere
+module load MATLAB/UoA-FoE-R2012b
+srun matlab -nodesktop -nosplash -r myLu
+
+```
+
+##### Input file(s)
+
+ * myLu.m ([download](https://raw.github.com/nesi/applications/master/MATLAB/jobs/example/files/myLu.m))
+
+##### [repository link](https://github.com/nesi/applications/tree/master/MATLAB/jobs/example)
 
 
