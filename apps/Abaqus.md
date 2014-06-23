@@ -39,7 +39,7 @@ Abaqus/CAE uses the fox-toolkit for GUI development.
 ### Usage
 
 
-You can run CAE in interactive mode on one of our build nodes. This is only for design purposes.
+You can run CAE in interactive mode on one of our build nodes. We suggest you only use this option to design large problems. The transfer of the Graphical User Interface is quite demanding for the connection. 
 
 NOTE: If you want to test your model you must submit it as a job.
 
