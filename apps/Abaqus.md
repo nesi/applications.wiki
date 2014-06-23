@@ -62,6 +62,10 @@ Start Abaqus CAE
 
 NOTE: This doesn't seem to work with Mac OS X
 
+To check the licences, run
+
+	/share/easybuild/RHEL6.3/westmere/software/ABAQUS/6.13.2-linux-x86_64/6.13-2/code/bin/lmstat -a -c @abaqus.licenses.foe.auckland.ac.nz
+
 
 
 
