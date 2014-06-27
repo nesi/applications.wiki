@@ -90,7 +90,7 @@ NOTE: This doesn't seem to work with Mac OS X
 ######################################################
 ###  Load the module
 
-module load Abaqus
+module load ABAQUS
 
 ######################################################
 ###  The files will be allocated in the shared FS
