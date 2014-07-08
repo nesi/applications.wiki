@@ -84,7 +84,6 @@ See the example jobs below. You can submit them to the compute nodes by running
 #SBATCH --time=01:03:00     # Walltime
 #SBATCH --ntasks=24         # number of tasks
 #SBATCH --mem-per-cpu=1024  # memory/cpu (in MB)
-#SBATCH -C wm               # sb=Sandybridge,wm=Westmere
 ######################################################
 ###  Load the Environment
 module load ANSYS/15.0
@@ -134,7 +133,6 @@ EOFluentInput
 #SBATCH --time=01:00:00     # Walltime
 #SBATCH --ntasks=12         # number of tasks
 #SBATCH --mem-per-cpu=8192  # memory/cpu (in MB)
-#SBATCH -C wm               # sb=Sandybridge,wm=Westmere
 ######################################################
 ###  Load the Environment
 module load ANSYS

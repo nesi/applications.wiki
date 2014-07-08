@@ -94,7 +94,6 @@ This will create the shared object mylib.so. You can then reference the library 
 #SBATCH -A uoa12345         # Project Account
 #SBATCH --time=01:00:00     # Walltime (hh:mm:ss)
 #SBATCH --mem-per-cpu=2048  # memory/cpu (in MB)
-#SBATCH -C wm               # sb=Sandybridge,wm=Westmere
 #SBATCH --array=1-10        # Array definition (max 1000 jobs)
 
 # SLURM creates an environment variable that holds the array id (e.g 1 - 10)
@@ -125,7 +124,6 @@ srun R CMD BATCH array.R
 #SBATCH -A uoa12345         # Project Account
 #SBATCH --time=01:00:00     # Walltime (hh:mm:ss)
 #SBATCH --mem-per-cpu=2048  # memory/cpu (in MB)
-#SBATCH -C wm               # sb=Sandybridge,wm=Westmere
 srun R CMD BATCH test.R
 
 ```
