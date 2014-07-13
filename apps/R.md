@@ -8,6 +8,7 @@
   - [Installing libraries](#installing-libraries)
   - [Compiling Libraries](#compiling-libraries)
 - [Example SLURM jobs](#example-slurm-jobs)
+  - [Example_3_Snow](#example_3_snow)
   - [Example_2_Array](#example_2_array)
   - [Example_1_Simple](#example_1_simple)
 
@@ -84,6 +85,24 @@ This will create the shared object mylib.so. You can then reference the library 
 
 ### Example SLURM jobs
 
+#### Example_3_Snow
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_3_Snow/job.sl))
+
+```
+#!/bin/bash
+#SBATCH -A uoa12345
+#SBATCH --ntasks=12
+#SBATCH --cpus-per-task=1
+#SBATCH --time=01:00:00
+#SBATCH --mem-per-cpu=2G
+module load R/3.1.1-goolf-1.5.14  
+# this version of R has a patched version of the snow library so that there is no need to use RMPISNOW.
+srun Rscript parallel.R
+
+```
+
+##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_3_Snow)
 #### Example_2_Array
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_2_Array/job.sl))
