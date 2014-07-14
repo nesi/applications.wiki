@@ -98,9 +98,13 @@ This will create the shared object mylib.so. You can then reference the library 
 #SBATCH --mem-per-cpu=2G
 module load R/3.1.1-goolf-1.5.14  
 # this version of R has a patched version of the snow library so that there is no need to use RMPISNOW.
-srun Rscript parallel.R
+srun Rscript parallel-snow.R
 
 ```
+
+##### Input file(s)
+
+ * parallel-snow.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_3_Snow/files/parallel-snow.R))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_3_Snow)
 #### Example_2_Array
@@ -124,7 +128,7 @@ srun Rscript parallel.R
 
 # Load the default R environment, for specific versions available see: module spider R
 module load R
-srun R CMD BATCH array.R
+srun RScript array.R
 
 ```
 
@@ -143,7 +147,7 @@ srun R CMD BATCH array.R
 #SBATCH -A uoa12345         # Project Account
 #SBATCH --time=01:00:00     # Walltime (hh:mm:ss)
 #SBATCH --mem-per-cpu=2048  # memory/cpu (in MB)
-srun R CMD BATCH test.R
+srun Rscript test.R
 
 ```
 
