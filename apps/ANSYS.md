@@ -145,7 +145,6 @@ module load ANSYS/15.0
 source /share/SubmitScripts/slurm/slurm_setup_cfx-env.sh
 
 # Executable and input file.
-#defname=ringRev9Ch75.def
 defname=example.def
 
 
