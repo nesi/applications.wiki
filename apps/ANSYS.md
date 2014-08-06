@@ -125,7 +125,7 @@ EOFluentInput
 
 ```
 #!/bin/bash
-# ANSYS_FLUENT SubmitScript
+# ANSYS_CFX SubmitScript
 # Optimized for run parallel job 
 ######################################################
 #SBATCH -J ANSYS_CFX_TEST
