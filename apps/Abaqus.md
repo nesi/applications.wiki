@@ -5,6 +5,7 @@
 - [Details](#details)
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
+  - [python-script](#python-script)
   - [abaqus_example](#abaqus_example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -72,6 +73,36 @@ NOTE: This doesn't seem to work with Mac OS X
 
 ### Example SLURM jobs
 
+#### python-script
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/Abaqus/jobs/python-script/job.sl))
+
+```
+#!/bin/bash
+# Abaqus SubmitScript
+# Optimized for run parallel job 
+######################################################
+#SBATCH -J Abaqus_TEST
+#SBATCH -A uoa99999         # Project Account
+#SBATCH --time=02:00:00     # Walltime
+#SBATCH --ntasks=1         # number of tasks
+#SBATCH --mem-per-cpu=4G  # memory/cpu 
+######################################################
+###  Load the module
+
+module load ABAQUS
+
+source /share/SubmitScripts/slurm/slurm_setup_abaqus-env.sh
+
+abaqus cae -noGUI=composite.py
+
+```
+
+##### Input file(s)
+
+ * composite.py ([download](https://raw.github.com/nesi/applications/master/Abaqus/jobs/python-script/files/composite.py))
+
+##### [repository link](https://github.com/nesi/applications/tree/master/Abaqus/jobs/python-script)
 #### abaqus_example
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/Abaqus/jobs/abaqus_example/job.sl))
