@@ -6,6 +6,7 @@
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [test](#test)
+  - [H2O](#h2o)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -21,7 +22,7 @@
    * D.01
  * **Licensing**: Commercial
 
-Gaussian 09 is the latest version of the Gaussian series of electronic structure programs, used by chemists, chemical engineers, biochemists, physicists and other scientists worldwide. Starting from the fundamental laws of quantum mechanics, Gaussian 09 predicts the energies, molecular structures, vibrational frequencies and molecular properties of molecules and reactions in a wide variety of chemical environments. Gaussian 09¿s models can be applied to both stable species and compounds which are difficult or impossible to observe experimentally (e.g., short-lived intermediates and transition structures).
+Gaussian 09 is the latest version of the Gaussian series of electronic structure programs, used by chemists, chemical engineers, biochemists, physicists and other scientists worldwide. Starting from the fundamental laws of quantum mechanics, Gaussian 09 predicts the energies, molecular structures, vibrational frequencies and molecular properties of molecules and reactions in a wide variety of chemical environments. Gaussian 09's models can be applied to both stable species and compounds which are difficult or impossible to observe experimentally (e.g., short-lived intermediates and transition structures).
 
 
 
@@ -86,5 +87,38 @@ cp -pr $SCRATCH_DIR $PROJECT/OUT/gaussian/
 ```
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test)
+#### H2O
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/H2O/job.sl))
+
+```
+#!/bin/bash
+
+#SBATCH -J H2O
+#SBATCH -A uoa99999         # Project Account
+#SBATCH -t 01:00:00         # Walltime
+#SBATCH --cpus-per-task=8   # 8 OpenMP Threads, same as %NProcShared
+#SBATCH --mem-per-cpu=1280  # Memory per CPU (in MB).
+                            # Total memory (mem-per-cpu multiplied by
+                            # cpus-per-task) should be 2 GB more than
+                            # requested with %Mem in Gaussian input.
+#SBATCH --workdir=/projects/uoa99999/H2O
+#SBATCH -o H2O.out
+#SBATCH -e H2O.err
+#SBATCH --mail-type=ALL
+#SBATCH --mail-user=j.bloggs@auckland.ac.nz
+#SBATCH --mail-user=jblo123@aucklanduni.ac.nz
+
+module load Gaussian/D.01
+export GAUSS_SCRDIR=${SCRATCH_DIR}
+srun g09 < water.gjf
+
+```
+
+##### Input file(s)
+
+ * input.gjf ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/H2O/files/input.gjf))
+
+##### [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/H2O)
 
 
