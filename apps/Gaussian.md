@@ -111,13 +111,13 @@ cp -pr $SCRATCH_DIR $PROJECT/OUT/gaussian/
 
 module load Gaussian/D.01
 export GAUSS_SCRDIR=${SCRATCH_DIR}
-srun g09 < water.gjf
+srun g09 < H2O.gjf
 
 ```
 
 ##### Input file(s)
 
- * input.gjf ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/H2O/files/input.gjf))
+ * H2O.gjf ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/H2O/files/H2O.gjf))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/H2O)
 
