@@ -13,7 +13,7 @@
 
 ### Details
 
- * **Homepage**:  http://python.org/ 
+ * **Homepage**:  http://www.python.org/ 
  * **Versions available**:
    * 2.6.8
    * 2.6.8.lua
