@@ -19,7 +19,7 @@
    * 6.0.0_esmumps-ictce-5.4.0
 
 
-Software package and libraries for sequential and parallel graph partitioning,
+Description: Software package and libraries for sequential and parallel graph partitioning,
 
 
 
