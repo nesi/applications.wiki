@@ -2,10 +2,11 @@
 
 
 
-* [Octave](Octave.md)
-* [OpenSees](OpenSees.md)
-* [Paraview](Paraview.md)
-* [Python](Python.md)
-* [R](R.md)
+* [Octave](Octave)
+* [OpenFoam](OpenFoam)
+* [OpenSees](OpenSees)
+* [Paraview](Paraview)
+* [Python](Python)
+* [R](R)
 
 
