@@ -15,6 +15,7 @@
 
  * **Homepage**:  http://www.bzip.org/ 
  * **Versions available**:
+   * 1.0.6-GCC-4.6.3
    * 1.0.6-gmpolf-1.4.8
    * 1.0.6-goolf-1.5.14
    * 1.0.6-goolf-1.6.10

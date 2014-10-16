@@ -13,9 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 2.4.010312
-    
+ * **Homepage**:  http://korflab.ucdavis.edu/datasets/cegma 
+ * **Versions available**:
+   * 2.4.010312
+   * 2.5-ictce-5.4.0
+
 
 The Core Eukaryotic Genes Mapping Approach, a gene annotation pipeline for eukaryotic genomes
 

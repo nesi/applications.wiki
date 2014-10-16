@@ -20,6 +20,7 @@
    * 2.1-goalf-1.6.10
    * 2.1-goolf-1.5.14
    * 2.1-goolf-1.6.10
+   * 2.1-ictce-5.4.0
 
 
 Description: Szip compression software, providing lossless compression of scientific data - Homepage: http://www.hdfgroup.org/doc_resource/SZIP/

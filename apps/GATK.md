@@ -20,6 +20,7 @@
    * 2.6.5
    * 2.7.1
    * 3.1-1
+   * 3.2-2
 
 
 Genome Analysis Toolkit

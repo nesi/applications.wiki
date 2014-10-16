@@ -16,6 +16,7 @@
  * **Homepage**:  http://www.mcs.anl.gov/petsc/" 
  * **Versions available**:
    * 3.3p7_intel-2013-sandybridge
+   * 3.4.2-ictce-5.4.0-Python-2.7.3
    * 3.4.2_intel-2013-sandybridge
 
 

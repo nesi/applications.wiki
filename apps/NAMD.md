@@ -15,9 +15,15 @@
 
 ### Details
 
- * **Homepage**:  n/a
+ * **Homepage**:  http://www.ks.uiuc.edu/Research/namd/ 
  * **Versions available**:
+   * 2.9
    * 2.9-cuda
+   * 2.9-ictce-5.4.0-ibverbs
+   * 2.9-ictce-5.4.0-mpi
+   * 2.9-ictce-5.4.0-mpi-cuda
+   * 2.9-ictce-5.4.0-mpi-smp
+   * 2.9-ictce-5.4.0-mpi-smp-cuda
    * 2.9-sandybridge
 
 

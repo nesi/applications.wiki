@@ -15,6 +15,7 @@
 
  * **Homepage**:  http://www.mpich.org/ 
  * **Versions available**:
+   * 1.4-GCC-4.8.1
    * 3.0.4-GCC-4.8.1
    * 3.0.4-GCC-4.8.2
 

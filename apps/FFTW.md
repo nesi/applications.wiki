@@ -22,6 +22,7 @@
    * 3.3.3-gompi-1.4.10
    * 3.3.3-gompi-1.6.10
    * 3.3.4-gompi-1.5.14
+   * 3.3.4-ictce-5.4.0
 
 
 Description: FFTW is a C subroutine library for computing the discrete Fourier transform (DFT)

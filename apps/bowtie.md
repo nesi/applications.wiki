@@ -13,9 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
+ * **Homepage**:  http://bowtie-bio.sourceforge.net/index.shtml 
  * **Versions available**:
    * 0.12.7
+   * 1.0.1-goolf-1.5.14
+   * 1.0.1-ictce-5.4.0
    * 2.1.0
 
 

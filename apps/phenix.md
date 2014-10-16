@@ -17,6 +17,9 @@
  * **Versions available**:
    * 1.8.1
    * 1.9-1692
+   * 1.9-1692-gcc-4.4.6
+   * 1.9-1692-goolf-1.4.10
+   * 1.9-1692-goolf-1.5.14
 
 
 Automated determination of macromolecular structures using X-ray crystallography and other methods

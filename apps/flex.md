@@ -15,6 +15,7 @@
 
  * **Homepage**:  http://flex.sourceforge.net/ 
  * **Versions available**:
+   * 2.5.35-ictce-5.4.0
    * 2.5.37
    * 2.5.37-ictce-5.4.0
 

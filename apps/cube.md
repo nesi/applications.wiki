@@ -13,11 +13,13 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 3.4.3
-    
+ * **Homepage**:  http://www.scalasca.org/software/cube-4.x/download.html 
+ * **Versions available**:
+   * 3.4.3
+   * 4.2.3-goolf-1.5.14
 
-Cube is the performance report explorer for Scalasca
+
+Description: Cube, which is used as performance report explorer for Scalasca and
 
 
 

@@ -18,6 +18,7 @@
  * **Versions available**:
    * 4.0.1-gmpolf-1.4.8
    * 4.1.0-gmpolf-1.4.8
+   * 4.1.0-ictce-5.4.0
  * **Licensing**: free
 
 ParaView is an open-source, multi-platform data analysis and visualization application. ParaView users can quickly build visualizations to analyze their data using qualitative and quantitative techniques. The data exploration can be done interactively in 3D or programmatically using ParaViews batch processing capabilities.

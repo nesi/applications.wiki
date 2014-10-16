@@ -13,10 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
+ * **Homepage**:  http://icl.cs.utk.edu/projects/papi/ 
  * **Versions available**:
    * 5.2.0-gcc-4.4.6-sandybridge
    * 5.2.0-gcc-4.7.3-sandybridge
+   * 5.2.0-goolf-1.5.14
    * 5.2.0-intel-2013-sandybridge
 
 

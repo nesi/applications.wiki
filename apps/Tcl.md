@@ -14,8 +14,11 @@
 ### Details
 
  * **Homepage**:  http://www.tcl.tk/ 
- * **Version available**: 8.5.12-gmpolf-1.4.8
-    
+ * **Versions available**:
+   * 8.5.12-gmpolf-1.4.8
+   * 8.5.12-goolf-1.5.14
+   * 8.5.12-ictce-5.4.0
+
 
 Description: Tcl (Tool Command Language) is a very powerful but easy to learn dynamic programming language,
 

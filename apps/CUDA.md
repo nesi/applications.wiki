@@ -15,16 +15,18 @@
 
 ### Details
 
- * **Homepage**:  n/a
+ * **Homepage**:  https://developer.nvidia.com/cuda-toolkit 
  * **Versions available**:
    * 3.2
    * 4.0
    * 5.0
+   * 5.0.35-1
    * 5.5
    * 6.0
+   * 6.0.37
 
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+Description: CUDA (formerly Compute Unified Device Architecture) is a parallel
 
 
 

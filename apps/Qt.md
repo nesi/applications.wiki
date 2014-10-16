@@ -15,6 +15,7 @@
 
  * **Homepage**:  http://qt-project.org/ 
  * **Versions available**:
+   * 4.8.4-goolf-1.5.14
    * 4.8.4-ictce-5.4.0
    * 4.8.5-gmpolf-1.4.8
    * 4.8.5-goolf-1.5.14

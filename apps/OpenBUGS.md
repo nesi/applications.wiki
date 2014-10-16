@@ -14,8 +14,10 @@
 ### Details
 
  * **Homepage**:  http://www.openbugs.net 
- * **Version available**: 3.2.2
-    
+ * **Versions available**:
+   * 3.2.2
+   * 3.2.3
+
 
 Description: Bayesian inference Using Gibbs Sampling - Homepage: http://www.openbugs.net
 

@@ -16,6 +16,7 @@
  * **Homepage**:  http://gcc.gnu.org/ 
  * **Versions available**:
    * 4.6.3
+   * 4.6.4
    * 4.7.2
    * 4.7.3
    * 4.8.1

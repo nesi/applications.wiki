@@ -13,11 +13,13 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 2.01
-    
+ * **Homepage**:  http://soap.genomics.org.cn/index.html 
+ * **Versions available**:
+   * 2.01
+   * 2.03-ictce-5.4.0
 
-SOAPec (version 2.01)
+
+Description: SOAPec is a short-read correction tool and part of SOAPdenovo.
 
 
 

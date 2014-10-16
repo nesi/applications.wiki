@@ -13,9 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 2.4.5
-    
+ * **Homepage**:  http://opencv.org/ 
+ * **Versions available**:
+   * 2.4.5
+   * 2.4.9-goolf-1.5.14
+
 
 OpenCV 2.4.5 compiled with GCC 4.4.6
 

@@ -16,14 +16,17 @@
  * **Homepage**:  http://www.unidata.ucar.edu/software/netcdf/ 
  * **Versions available**:
    * 4.1.3-gcc
+   * 4.1.3-ictce-5.4.0
    * 4.1.3-pgi
    * 4.2-gmpolf-1.4.8
    * 4.2-goolf-1.5.14
    * 4.2-goolf-1.6.10
+   * 4.2-ictce-5.4.0
+   * 4.2.1.1-ictce-5.4.0
    * default
 
 
-NetCDF (version 4.1.3) with GNU compilers
+Description: NetCDF (network Common Data Form) is a set of software libraries
 
 
 

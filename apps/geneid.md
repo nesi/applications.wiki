@@ -13,9 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 1.4.4.Jan_13_2011-sandybridge
-    
+ * **Homepage**:  http://genome.crg.es/software/geneid/index.html 
+ * **Versions available**:
+   * 1.4.4-ictce-5.4.0
+   * 1.4.4.Jan_13_2011-sandybridge
+
 
 Predicts genes in anonymous genomic sequences designed with a hierarchical structure
 

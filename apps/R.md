@@ -22,9 +22,12 @@
 
  * **Homepage**:  http://www.r-project.org/ 
  * **Versions available**:
+   * 3.0.1-goolf-1.4.10-bare
    * 3.0.2-goolf-1.6.10
    * 3.0.3-goolf-1.5.14
    * 3.0.3-goolf-1.6.10
+   * 3.1.1-goolf-1.5.14
+   * 3.1.1-iomkl-6.5.4
    * default
  * **Licensing**: free
 
