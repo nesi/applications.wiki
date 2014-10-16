@@ -55,7 +55,7 @@ Available variables:
 #set( $doc = $applications.get($app) )
 #if( $doc.hasTag('compiler'))
 #set ($application = $doc.getApplicationName())
-* [$application](${application}.md)
+* [$application](${application})
 #end
 #end
 
