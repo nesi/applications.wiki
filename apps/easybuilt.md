@@ -22,7 +22,7 @@
    * westmere.lua
 
 
-Make available the modules built with EasyBuild. No longer required
+Make available the modules built with EasyBuild
 
 
 

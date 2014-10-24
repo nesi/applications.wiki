@@ -13,7 +13,7 @@
 
 ### Details
 
- * **Homepage**:  http://www.python.org/ 
+ * **Homepage**:  http://python.org/ 
  * **Versions available**:
    * 2.6.8
    * 2.6.8.lua
@@ -31,7 +31,7 @@
    * pypy_2.0.2
 
 
-An environment in which Python 3.3.2 is the default python
+An environment in which Python 2.7.4 is the default python, with packages installed for the computational evolution group
 
 
 

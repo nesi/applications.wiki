@@ -24,7 +24,7 @@
    * 2.4.2_gcc-4.4.6
 
 
-Description: GNU libtool is a generic library support script. Libtool hides the complexity of using shared libraries
+GNU Libtool 2.4.2 built with GCC 4.4.6
 
 
 

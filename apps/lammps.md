@@ -20,7 +20,7 @@
    * 24Apr13-sandybridge
 
 
-LAMMPS (version 24Apr13) compiled with Intel Cluster Studio XE 2013
+LAMMPS (version 12Aug13) compiled with Intel Cluster Studio XE 2013
 
 
 

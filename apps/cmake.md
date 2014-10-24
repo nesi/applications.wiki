@@ -29,7 +29,7 @@
    * 2.8.4-ictce-5.4.0
 
 
-Description: CMake, the cross-platform, open-source build system.
+The CMake, the cross-platform, open-source build system. Version 2.8.11.2
 
 
 

@@ -24,7 +24,7 @@
    * 1.55.0-ictce-5.4.0-Python-2.7.3
 
 
-Description: Boost provides free peer-reviewed portable C++ source libraries. - Homepage: http://www.boost.org/
+BOOST Libraries compiled with GCC 4.4.6 with MPI support
 
 
 

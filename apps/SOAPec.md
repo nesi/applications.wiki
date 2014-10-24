@@ -19,7 +19,7 @@
    * 2.03-ictce-5.4.0
 
 
-Description: SOAPec is a short-read correction tool and part of SOAPdenovo.
+SOAPec (version 2.01)
 
 
 

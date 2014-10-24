@@ -19,7 +19,7 @@
    * 2013.4.183
 
 
-Description: C and C++ compiler from Intel - Homepage: http://software.intel.com/en-us/intel-compilers/
+C and C++ compiler from Intel - Homepage: http://software.intel.com/en-us/intel-compilers/
 
 
 

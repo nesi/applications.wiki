@@ -20,7 +20,7 @@
    * 2013_sp1.1.106
 
 
-Description: Fortran compiler from Intel - Homepage: http://software.intel.com/en-us/intel-compilers/
+Fortran compiler from Intel - Homepage: http://software.intel.com/en-us/intel-compilers/
 
 
 

@@ -23,7 +23,7 @@
    * 1.8.9-ictce-5.4.0
 
 
-Description: HDF5 is a unique technology suite that makes possible the management of
+Description: HDF5 is a unique technology suite that makes possible the management
 
 
 
