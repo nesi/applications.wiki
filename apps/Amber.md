@@ -15,7 +15,7 @@ Amber is a molecular simulation package with a wide variety of tools, including 
 ### Usage
 
 Load the Amber CUDA module:
-    module load amber/12-ictce-5.4.0
+    module load Amber/12-ictce-5.4.0
 
 
 
@@ -61,7 +61,7 @@ srun pmemd.MPI -O
 #SBATCH --mem-per-cpu=8132
 
 module load Amber/12-ictce-5.4.0
-srun sander -O
+srun sander.MPI -O
 
 ```
 
@@ -96,7 +96,6 @@ srun pmemd.cuda -O < dummy
 
 ##### Input file(s)
 
- * dummy ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd.cuda_4096wat_oct/files/dummy))
  * inpcrd ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd.cuda_4096wat_oct/files/inpcrd))
  * mdin ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd.cuda_4096wat_oct/files/mdin))
  * prmtop ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd.cuda_4096wat_oct/files/prmtop))
