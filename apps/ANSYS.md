@@ -1,17 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Usage](#usage)
-  - [Connecting to the build node](#connecting-to-the-build-node)
-  - [Running compute jobs](#running-compute-jobs)
-- [Example SLURM jobs](#example-slurm-jobs)
-  - [cfx](#cfx)
-  - [fluent](#fluent)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 

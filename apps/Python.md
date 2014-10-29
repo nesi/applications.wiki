@@ -1,12 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Example SLURM jobs](#example-slurm-jobs)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -31,7 +22,7 @@
    * pypy_2.0.2
 
 
-An environment in which Python 2.7.4 is the default python, with packages installed for the computational evolution group
+An environment in which Python 2.6.8 is the default python
 
 
 

@@ -1,12 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Example SLURM jobs](#example-slurm-jobs)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -21,7 +12,7 @@
    * default
 
 
-GNU Compiler Collection (GCC) based compiler toolchain, including
+Description: GNU Compiler Collection (GCC) based compiler toolchain, including
 
 
 

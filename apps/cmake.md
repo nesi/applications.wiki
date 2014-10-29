@@ -1,12 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Example SLURM jobs](#example-slurm-jobs)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -29,7 +20,7 @@
    * 2.8.4-ictce-5.4.0
 
 
-The CMake, the cross-platform, open-source build system. Version 2.8.11.2
+Description: CMake, the cross-platform, open-source build system.
 
 
 

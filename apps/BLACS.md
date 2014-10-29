@@ -1,12 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Details](#details)
-- [Example SLURM jobs](#example-slurm-jobs)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -20,7 +11,7 @@
    * 1.1-goolf-1.5.14
 
 
-Description: The BLACS (Basic Linear Algebra Communication Subprograms) project is
+The BLACS (Basic Linear Algebra Communication Subprograms) project is
 
 
 
