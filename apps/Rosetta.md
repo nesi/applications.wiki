@@ -15,7 +15,7 @@
 
 ### Details
 
- * **Homepage**:  https://www.rosettacommons.org/x" 
+ * **Homepage**:  https://www.rosettacommons.org/x 
  * **Versions available**:
    * 3.5-gcc-4.4.6
    * 3.5-mpi-gcc-4.4.6
