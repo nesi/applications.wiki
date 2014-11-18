@@ -15,11 +15,11 @@
 
 ### Details
 
- * **Homepage**:   
+ * **Homepage**:  "https://www.rosettacommons.org/" 
  * **Versions available**:
    * 3.5-gcc-4.4.6
    * 3.5-mpi-gcc-4.4.6
- * **Licensing**: 
+ * **Licensing**: "Rosetta is freely available to academic and government laboratories"
 
 Rosetta is the premier software suite for modeling macromolecular structures. As a flexible,
 multi-purpose application, it includes tools for structure prediction, design, and remodeling of proteins and
