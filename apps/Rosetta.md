@@ -17,10 +17,8 @@
 
  * **Homepage**:   
  * **Versions available**:
-   * 2014.20.56838-gcc-4.4.6
    * 3.5-gcc-4.4.6
    * 3.5-mpi-gcc-4.4.6
-   * 3.5-serial-goolf-1.4.10
  * **Licensing**: 
 
 Rosetta is the premier software suite for modeling macromolecular structures. As a flexible,
