@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Example SLURM jobs](#example-slurm-jobs)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 
@@ -10,7 +19,7 @@
    * 4.0-noarch
 
 
-The I-TASSER protein structure prediction workflow (version 3.0)
+The I-TASSER protein structure prediction workflow (version 4.0)
 
 
 

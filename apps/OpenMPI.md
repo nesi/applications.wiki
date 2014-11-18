@@ -1,10 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Example SLURM jobs](#example-slurm-jobs)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 
 
 ### Details
 
- * **Homepage**:  http://www.open-mpi.org/" 
+ * **Homepage**:  http://www.open-mpi.org/ 
  * **Versions available**:
    * 1.4.3-GCC-4.7.3
    * 1.4.3_gcc-4.4.6
@@ -34,7 +43,7 @@
    * default
 
 
-OpenMPI 1.4.3 compiled with GNU Compilers 4.3
+Description: The Open MPI Project is an open source MPI-2 implementation. - Homepage: http://www.open-mpi.org/
 
 
 

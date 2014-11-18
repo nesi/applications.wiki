@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Usage](#usage)
+- [Example SLURM jobs](#example-slurm-jobs)
+  - [test](#test)
+  - [H2O](#h2o)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 
@@ -42,39 +54,6 @@ In its own input file, Gaussian has flags you can set relating to number of proc
 
 ### Example SLURM jobs
 
-#### H2O
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/H2O/job.sl))
-
-```
-#!/bin/bash
-
-#SBATCH -J H2O
-#SBATCH -A uoa99999         # Project Account
-#SBATCH -t 01:00:00         # Walltime
-#SBATCH --cpus-per-task=8   # 8 OpenMP Threads, same as %NProcShared
-#SBATCH --mem-per-cpu=1280  # Memory per CPU (in MB).
-                            # Total memory (mem-per-cpu multiplied by
-                            # cpus-per-task) should be 2 GB more than
-                            # requested with %Mem in Gaussian input.
-#SBATCH --workdir=/projects/uoa99999/H2O
-#SBATCH -o H2O.out
-#SBATCH -e H2O.err
-#SBATCH --mail-type=ALL
-#SBATCH --mail-user=j.bloggs@auckland.ac.nz
-#SBATCH --mail-user=jblo123@aucklanduni.ac.nz
-
-module load Gaussian/D.01
-export GAUSS_SCRDIR=${SCRATCH_DIR}
-srun g09 < H2O.gjf
-
-```
-
-##### Input file(s)
-
- * H2O.gjf ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/H2O/files/H2O.gjf))
-
-##### [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/H2O)
 #### test
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/test/job.sl))
@@ -108,5 +87,38 @@ cp -pr $SCRATCH_DIR $PROJECT/OUT/gaussian/
 ```
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test)
+#### H2O
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/H2O/job.sl))
+
+```
+#!/bin/bash
+
+#SBATCH -J H2O
+#SBATCH -A uoa99999         # Project Account
+#SBATCH -t 01:00:00         # Walltime
+#SBATCH --cpus-per-task=8   # 8 OpenMP Threads, same as %NProcShared
+#SBATCH --mem-per-cpu=1280  # Memory per CPU (in MB).
+                            # Total memory (mem-per-cpu multiplied by
+                            # cpus-per-task) should be 2 GB more than
+                            # requested with %Mem in Gaussian input.
+#SBATCH --workdir=/projects/uoa99999/H2O
+#SBATCH -o H2O.out
+#SBATCH -e H2O.err
+#SBATCH --mail-type=ALL
+#SBATCH --mail-user=j.bloggs@auckland.ac.nz
+#SBATCH --mail-user=jblo123@aucklanduni.ac.nz
+
+module load Gaussian/D.01
+export GAUSS_SCRDIR=${SCRATCH_DIR}
+srun g09 < H2O.gjf
+
+```
+
+##### Input file(s)
+
+ * H2O.gjf ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/H2O/files/H2O.gjf))
+
+##### [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/H2O)
 
 
