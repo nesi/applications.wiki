@@ -23,7 +23,7 @@
    * smp
 
 
-TURBOMOLE -- electronic structure calculations (v 6.4, serial)
+TURBOMOLE -- electronic structure calculations (v6.4 MPI)
 
 
 

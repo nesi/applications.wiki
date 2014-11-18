@@ -19,7 +19,7 @@
    * 5.1.0_intel-2013-sandybridge
 
 
-metis 5.1.0 commpiled with Intel Cluster Studio XE 2013
+METIS 5.1.0 compiled with GCC 4.4.6
 
 
 

@@ -59,8 +59,8 @@ srun pmemd.cuda -O < dummy
 
 ##### Input file(s)
 
- * mdin ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd.cuda_4096wat_oct/files/mdin))
  * inpcrd ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd.cuda_4096wat_oct/files/inpcrd))
+ * mdin ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd.cuda_4096wat_oct/files/mdin))
  * prmtop ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd.cuda_4096wat_oct/files/prmtop))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Amber/jobs/pmemd.cuda_4096wat_oct)
@@ -84,8 +84,8 @@ srun pmemd.MPI -O
 
 ##### Input file(s)
 
- * mdin ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd_4096wat_oct/files/mdin))
  * inpcrd ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd_4096wat_oct/files/inpcrd))
+ * mdin ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd_4096wat_oct/files/mdin))
  * prmtop ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/pmemd_4096wat_oct/files/prmtop))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Amber/jobs/pmemd_4096wat_oct)
@@ -109,8 +109,8 @@ srun sander.MPI -O
 
 ##### Input file(s)
 
- * mdin ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/sander_4096wat_oct/files/mdin))
  * inpcrd ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/sander_4096wat_oct/files/inpcrd))
+ * mdin ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/sander_4096wat_oct/files/mdin))
  * prmtop ([download](https://raw.github.com/nesi/applications/master/Amber/jobs/sander_4096wat_oct/files/prmtop))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Amber/jobs/sander_4096wat_oct)

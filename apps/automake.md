@@ -25,7 +25,7 @@
    * 1.14-ictce-5.4.0
 
 
-Automake: GNU Standards-compliant Makefile generator - Homepage: http://www.gnu.org/software/automake/automake.html
+Description: Automake: GNU Standards-compliant Makefile generator - Homepage: http://www.gnu.org/software/automake/automake.html
 
 
 

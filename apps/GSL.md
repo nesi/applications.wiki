@@ -21,7 +21,7 @@
    * 1.16-ictce-5.4.0
 
 
-Description: The GNU Scientific Library (GSL) is a numerical library for C and C++ programmers.
+GNU Scientific Library compiled with GCC 4.4.6
 
 
 

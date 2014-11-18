@@ -19,7 +19,7 @@
    * 4.2.3-goolf-1.5.14
 
 
-Description: Cube, which is used as performance report explorer for Scalasca and
+Cube is the performance report explorer for Scalasca
 
 
 

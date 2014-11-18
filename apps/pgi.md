@@ -31,7 +31,7 @@
    * 64bit
 
 
-The Portland Group compilers (version 13.4, 32-bit)
+The Portland Group compilers (version 12.10, 32-bit)
 
 
 

@@ -20,7 +20,7 @@
    * 1.1-goolf-1.5.14
 
 
-Description: The BLACS (Basic Linear Algebra Communication Subprograms) project is
+The BLACS (Basic Linear Algebra Communication Subprograms) project is
 
 
 

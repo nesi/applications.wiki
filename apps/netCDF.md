@@ -26,7 +26,7 @@
    * default
 
 
-Description: NetCDF (network Common Data Form) is a set of software libraries
+NetCDF (version 4.1.3) with GNU compilers
 
 
 

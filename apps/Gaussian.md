@@ -5,8 +5,8 @@
 - [Details](#details)
 - [Usage](#usage)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [test](#test)
   - [H2O](#h2o)
+  - [test](#test)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -54,39 +54,6 @@ In its own input file, Gaussian has flags you can set relating to number of proc
 
 ### Example SLURM jobs
 
-#### test
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/test/job.sl))
-
-```
-#!/bin/bash
-# Gaussian SubmitScript
-# Optimized for run parallel job of 8 Cores @ NeSI 
-######################################################
-#SBATCH -J Gaussian
-#SBATCH -A uoa99999         # Project Account
-#SBATCH --time=01:00:00     # Walltime
-#SBATCH --cpus-per-task=8   # 8 OpenMP Threads
-#SBATCH --mem-per-cpu=8132  # memory/cpu (in MB)
-######################################################
-###  Load the Environment Modules for Gaussian
-source /etc/profile.d/modules.sh
-module load Gaussian/D.01
-######################################################
-###  Transferring the data to the local disk  ($SCRATCH_DIR)
-cd $SCRATCH_DIR
-cp /share/test/Gaussian/test0324.com .
-export GAUSS_SCRDIR=$SCRATCH_DIR
-######################################################
-###  Run the Parallel Program
-srun g09 < ./test0324.com > test0324.out
-######################################################
-###  Transferring the results to the project directory
-cp -pr $SCRATCH_DIR $PROJECT/OUT/gaussian/
-
-```
-
-##### [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test)
 #### H2O
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/H2O/job.sl))
@@ -120,5 +87,38 @@ srun g09 < H2O.gjf
  * H2O.gjf ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/H2O/files/H2O.gjf))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/H2O)
+#### test
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/Gaussian/jobs/test/job.sl))
+
+```
+#!/bin/bash
+# Gaussian SubmitScript
+# Optimized for run parallel job of 8 Cores @ NeSI 
+######################################################
+#SBATCH -J Gaussian
+#SBATCH -A uoa99999         # Project Account
+#SBATCH --time=01:00:00     # Walltime
+#SBATCH --cpus-per-task=8   # 8 OpenMP Threads
+#SBATCH --mem-per-cpu=8132  # memory/cpu (in MB)
+######################################################
+###  Load the Environment Modules for Gaussian
+source /etc/profile.d/modules.sh
+module load Gaussian/D.01
+######################################################
+###  Transferring the data to the local disk  ($SCRATCH_DIR)
+cd $SCRATCH_DIR
+cp /share/test/Gaussian/test0324.com .
+export GAUSS_SCRDIR=$SCRATCH_DIR
+######################################################
+###  Run the Parallel Program
+srun g09 < ./test0324.com > test0324.out
+######################################################
+###  Transferring the results to the project directory
+cp -pr $SCRATCH_DIR $PROJECT/OUT/gaussian/
+
+```
+
+##### [repository link](https://github.com/nesi/applications/tree/master/Gaussian/jobs/test)
 
 
