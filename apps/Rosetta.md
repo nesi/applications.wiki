@@ -4,6 +4,8 @@
 
 - [Details](#details)
 - [Example SLURM jobs](#example-slurm-jobs)
+  - [fixbb.mpi](#fixbbmpi)
+  - [fixbb.serial](#fixbbserial)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -31,6 +33,55 @@ nucleic acids.
 
 
 ### Example SLURM jobs
-There are no Slurm job files provided yet. Please contact eresearch@nesi.org.nz.
+
+#### fixbb.mpi
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.mpi/job.sl))
+
+```
+#!/bin/bash
+#SBATCH -J fixbb.mpi
+#SBATCH -A nesi99999         # Project Account
+#SBATCH --time=01:00:00      # Walltime
+#SBATCH --mem-per-cpu=8096   # Memory/cpu (in MB)
+#SBATCH --ntasks=16			 # Number of proccessor cores to use
+
+module load Rosetta/3.5-mpi-gcc-4.4.6
+
+fixbb.mpi.linuxgccrelease -no_binary_dunlib -s 1l2y_centroid.pdb -centroid_input -score:weights centroid_des.wts -out:file:scorefile score.cen_sc
+
+
+```
+
+##### Input file(s)
+
+ * 1l2y_centroid.pdb ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.mpi/files/1l2y_centroid.pdb))
+ * centroid_des.wts ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.mpi/files/centroid_des.wts))
+
+##### [repository link](https://github.com/nesi/applications/tree/master/Rosetta/jobs/fixbb.mpi)
+#### fixbb.serial
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.serial/job.sl))
+
+```
+#!/bin/bash
+#SBATCH -J fixbb.serial
+#SBATCH -A nesi99999         # Project Account
+#SBATCH --time=01:00:00      # Walltime
+#SBATCH --mem-per-cpu=8096   # memory/cpu (in MB)
+
+module load Rosetta/3.5-gcc-4.4.6
+
+fixbb.linuxgccrelease -no_binary_dunlib -s 1l2y_centroid.pdb -centroid_input -score:weights centroid_des.wts -out:file:scorefile score.cen_sc
+
+
+```
+
+##### Input file(s)
+
+ * 1l2y_centroid.pdb ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.serial/files/1l2y_centroid.pdb))
+ * centroid_des.wts ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.serial/files/centroid_des.wts))
+
+##### [repository link](https://github.com/nesi/applications/tree/master/Rosetta/jobs/fixbb.serial)
 
 
