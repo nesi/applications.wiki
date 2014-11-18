@@ -16,7 +16,7 @@
 
 ### Details
 
- * **Homepage**:  "http://www.phenix-online.org/" 
+ * **Homepage**:  http://www.phenix-online.org/ 
  * **Version available**: 1.9-1692
     
 
