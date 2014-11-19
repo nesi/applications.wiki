@@ -1,12 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Top applications](#top-applications)
-- [All software (alphabetically)](#all-software-alphabetically)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -26,6 +17,7 @@
 * [MATLAB](wiki/MATLAB)
 * [NCBI-BLAST+](wiki/NCBI-BLAST+)
 * [Octave](wiki/Octave)
+* [Python](wiki/Python)
 * [R](wiki/R)
 
 
@@ -36,12 +28,14 @@
 
 * [Abaqus](wiki/Abaqus)
 * [ABYSS](wiki/ABYSS)
+* [ALLPATHS-LG](wiki/ALLPATHS-LG)
 * [allpathslg](wiki/allpathslg)
-* [amber](wiki/amber)
+* [Amber](wiki/Amber)
 * [AMOS](wiki/AMOS)
 * [AmpliconNoise](wiki/AmpliconNoise)
 * [ANSYS](wiki/ANSYS)
 * [ant](wiki/ant)
+* [ANTLR](wiki/ANTLR)
 * [ANTs](wiki/ANTs)
 * [argtable](wiki/argtable)
 * [ATLAS](wiki/ATLAS)
@@ -53,8 +47,10 @@
 ##### B
 
 * [BamTools](wiki/BamTools)
+* [BayeSSC](wiki/BayeSSC)
 * [beagle-lib](wiki/beagle-lib)
 * [BEAST](wiki/BEAST)
+* [binutils](wiki/binutils)
 * [BioPerl](wiki/BioPerl)
 * [Bison](wiki/Bison)
 * [BLACS](wiki/BLACS)
@@ -70,10 +66,12 @@
 
 ##### C
 
+* [Cantera](wiki/Cantera)
 * [cd-hit](wiki/cd-hit)
 * [cdbfasta](wiki/cdbfasta)
 * [cegma](wiki/cegma)
 * [CGAL](wiki/CGAL)
+* [Chapel](wiki/Chapel)
 * [Clustal-Omega](wiki/Clustal-Omega)
 * [clustalw](wiki/clustalw)
 * [ClustalW2](wiki/ClustalW2)
@@ -85,6 +83,7 @@
 * [cube](wiki/cube)
 * [CUDA](wiki/CUDA)
 * [Cufflinks](wiki/Cufflinks)
+* [cURL](wiki/cURL)
 * [cutadapt](wiki/cutadapt)
 * [Cytoscape](wiki/Cytoscape)
 
@@ -93,13 +92,17 @@
 * [DB](wiki/DB)
 * [Delft3D](wiki/Delft3D)
 * [DendroPy](wiki/DendroPy)
+* [DMTCP](wiki/DMTCP)
 * [doxygen](wiki/doxygen)
 
 ##### E
 
+* [easybuilt](wiki/easybuilt)
+* [eb.lua](wiki/eb.lua)
 * [eeglab](wiki/eeglab)
 * [Eigen](wiki/Eigen)
 * [eigen3](wiki/eigen3)
+* [EMAN](wiki/EMAN)
 * [exonerate](wiki/exonerate)
 * [expat](wiki/expat)
 
@@ -116,6 +119,7 @@
 * [freetype](wiki/freetype)
 * [freexl](wiki/freexl)
 * [FSL](wiki/FSL)
+* [Full-LengtherNEXT](wiki/Full-LengtherNEXT)
 
 ##### G
 
@@ -123,6 +127,7 @@
 * [Gaussian](wiki/Gaussian)
 * [GCC](wiki/GCC)
 * [gccxml](wiki/gccxml)
+* [GeFREALIGN](wiki/GeFREALIGN)
 * [geneid](wiki/geneid)
 * [GEOS](wiki/GEOS)
 * [gerris](wiki/gerris)
@@ -137,6 +142,7 @@
 * [gmvolf](wiki/gmvolf)
 * [gnuplot](wiki/gnuplot)
 * [goalf](wiki/goalf)
+* [GOLD](wiki/GOLD)
 * [gompi](wiki/gompi)
 * [google-sparsehash](wiki/google-sparsehash)
 * [goolf](wiki/goolf)
@@ -149,8 +155,10 @@
 
 ##### H
 
+* [HaMStR](wiki/HaMStR)
 * [Harminv](wiki/Harminv)
 * [HDF5](wiki/HDF5)
+* [Helyx-os](wiki/Helyx-os)
 * [hmmer](wiki/hmmer)
 * [HPCToolkit](wiki/HPCToolkit)
 * [hpctraceviewer](wiki/hpctraceviewer)
@@ -164,50 +172,70 @@
 * [I-TASSER](wiki/I-TASSER)
 * [ibm](wiki/ibm)
 * [icc](wiki/icc)
+* [iccifort](wiki/iccifort)
 * [ictce](wiki/ictce)
 * [ifort](wiki/ifort)
 * [IGV](wiki/IGV)
+* [IMa2](wiki/IMa2)
 * [ImageMagick](wiki/ImageMagick)
 * [imkl](wiki/imkl)
 * [impi](wiki/impi)
+* [Infernal](wiki/Infernal)
 * [Instruct](wiki/Instruct)
 * [intel](wiki/intel)
 * [intel-mpi](wiki/intel-mpi)
+* [iomkl](wiki/iomkl)
+* [itac](wiki/itac)
 * [ITK](wiki/ITK)
 
 ##### J
 
-* [JasPer](wiki/JasPer)
+* [JAGS](wiki/JAGS)
 * [Java](wiki/Java)
+* [Jellyfish](wiki/Jellyfish)
 * [julia](wiki/julia)
+* [JUnit](wiki/JUnit)
 
 ##### K
 
 
 ##### L
 
+* [LAMARC](wiki/LAMARC)
 * [lammps](wiki/lammps)
 * [LAPACK](wiki/LAPACK)
 * [libctl](wiki/libctl)
 * [libdrm](wiki/libdrm)
 * [libffi](wiki/libffi)
+* [libgflags](wiki/libgflags)
+* [libglog](wiki/libglog)
 * [libjpeg-turbo](wiki/libjpeg-turbo)
+* [libleveldb](wiki/libleveldb)
+* [liblmdb](wiki/liblmdb)
 * [libpciaccess](wiki/libpciaccess)
 * [libpng](wiki/libpng)
 * [libreadline](wiki/libreadline)
+* [libsnappy](wiki/libsnappy)
 * [libspatialite](wiki/libspatialite)
 * [libtool](wiki/libtool)
 * [libunistring](wiki/libunistring)
+* [libXcursor](wiki/libXcursor)
 * [libxml2](wiki/libxml2)
+* [libxslt](wiki/libxslt)
+* [Lis](wiki/Lis)
 * [LLVM](wiki/LLVM)
 * [Lmod](wiki/Lmod)
 
 ##### M
 
 * [M4](wiki/M4)
+* [MAFFT](wiki/MAFFT)
 * [MAKER](wiki/MAKER)
 * [MaSuRCA](wiki/MaSuRCA)
+* [Mathematica](wiki/Mathematica)
 * [MATLAB](wiki/MATLAB)
+* [matplotlib](wiki/matplotlib)
+* [mdtest](wiki/mdtest)
 * [Meep](wiki/Meep)
 * [Mesa](wiki/Mesa)
 * [metis](wiki/metis)
@@ -231,6 +259,7 @@
 * [NAMD](wiki/NAMD)
 * [NASM](wiki/NASM)
 * [NCBI-BLAST+](wiki/NCBI-BLAST+)
+* [NCO](wiki/NCO)
 * [ncurses](wiki/ncurses)
 * [ncview](wiki/ncview)
 * [netCDF](wiki/netCDF)
@@ -238,12 +267,14 @@
 * [NetLogo](wiki/NetLogo)
 * [NEURON](wiki/NEURON)
 * [nonmem](wiki/nonmem)
+* [nseg](wiki/nseg)
 * [NWChem](wiki/NWChem)
 
 ##### O
 
 * [Oases](wiki/Oases)
 * [Octave](wiki/Octave)
+* [OPARI2](wiki/OPARI2)
 * [OpenBLAS](wiki/OpenBLAS)
 * [OpenBUGS](wiki/OpenBUGS)
 * [OpenCMISS](wiki/OpenCMISS)
@@ -251,7 +282,9 @@
 * [OpenFoam](wiki/OpenFoam)
 * [OpenMPI](wiki/OpenMPI)
 * [OpenSees](wiki/OpenSees)
+* [OpenSSL](wiki/OpenSSL)
 * [orca](wiki/orca)
+* [OTF2](wiki/OTF2)
 * [ovito](wiki/ovito)
 
 ##### P
@@ -260,6 +293,9 @@
 * [Paraview](wiki/Paraview)
 * [parmetis](wiki/parmetis)
 * [partitionfinder](wiki/partitionfinder)
+* [PCRE](wiki/PCRE)
+* [PDT](wiki/PDT)
+* [PEAR](wiki/PEAR)
 * [Perl](wiki/Perl)
 * [petsc](wiki/petsc)
 * [pgi](wiki/pgi)
@@ -271,6 +307,8 @@
 * [Pillow](wiki/Pillow)
 * [pkg-config](wiki/pkg-config)
 * [plink](wiki/plink)
+* [PROJ4](wiki/PROJ4)
+* [protobuf](wiki/protobuf)
 * [Python](wiki/Python)
 
 ##### Q
@@ -284,17 +322,28 @@
 * [R](wiki/R)
 * [RAxML](wiki/RAxML)
 * [rdp_classifier](wiki/rdp_classifier)
+* [RECON](wiki/RECON)
+* [Relion](wiki/Relion)
+* [RepeatMasker](wiki/RepeatMasker)
+* [RepeatScout](wiki/RepeatScout)
 * [RMBlast](wiki/RMBlast)
 * [rna-star](wiki/rna-star)
+* [Rosetta](wiki/Rosetta)
 * [RSEM](wiki/RSEM)
+* [Ruby](wiki/Ruby)
 
 ##### S
 
+* [Sage](wiki/Sage)
+* [samblaster](wiki/samblaster)
 * [samtools](wiki/samtools)
 * [SAS](wiki/SAS)
 * [ScaLAPACK](wiki/ScaLAPACK)
 * [Scalasca](wiki/Scalasca)
 * [scikit-image](wiki/scikit-image)
+* [Scipio](wiki/Scipio)
+* [SCons](wiki/SCons)
+* [Score-P](wiki/Score-P)
 * [SCOTCH](wiki/SCOTCH)
 * [seq-gen](wiki/seq-gen)
 * [SGA](wiki/SGA)
@@ -303,9 +352,13 @@
 * [SOAPdenovo](wiki/SOAPdenovo)
 * [SOAPdenovo2](wiki/SOAPdenovo2)
 * [SOAPec](wiki/SOAPec)
+* [SPIDER](wiki/SPIDER)
+* [Spring](wiki/Spring)
 * [SQLite](wiki/SQLite)
 * [sratoolkit](wiki/sratoolkit)
 * [sspace-basic](wiki/sspace-basic)
+* [supermagic](wiki/supermagic)
+* [SWIG](wiki/SWIG)
 * [Szip](wiki/Szip)
 
 ##### T
@@ -315,12 +368,15 @@
 * [tcsh](wiki/tcsh)
 * [tophat](wiki/tophat)
 * [trans-ABySS](wiki/trans-ABySS)
+* [trf](wiki/trf)
 * [trinity](wiki/trinity)
 * [turbomole](wiki/turbomole)
+* [TurboVNC](wiki/TurboVNC)
 
 ##### U
 
 * [uclust](wiki/uclust)
+* [UDUNITS](wiki/UDUNITS)
 * [UltraBEAST](wiki/UltraBEAST)
 
 ##### V
@@ -328,10 +384,14 @@
 * [vasp](wiki/vasp)
 * [vcftools](wiki/vcftools)
 * [velvet](wiki/velvet)
+* [VirtualGL](wiki/VirtualGL)
+* [VTK](wiki/VTK)
+* [VTune](wiki/VTune)
 
 ##### W
 
 * [wise](wiki/wise)
+* [Wise2](wiki/Wise2)
 * [WPS](wiki/WPS)
 * [WRF](wiki/WRF)
 * [WRFDA](wiki/WRFDA)
