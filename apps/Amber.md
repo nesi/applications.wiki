@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Usage](#usage)
+- [Example SLURM jobs](#example-slurm-jobs)
+  - [pmemd_4096wat_oct](#pmemd_4096wat_oct)
+  - [sander_4096wat_oct](#sander_4096wat_oct)
+  - [pmemd.cuda_4096wat_oct](#pmemdcuda_4096wat_oct)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 

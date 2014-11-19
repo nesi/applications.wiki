@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Details](#details)
+- [Usage](#usage)
+  - [Plots and graphics](#plots-and-graphics)
+  - [Installing libraries](#installing-libraries)
+  - [Compiling Libraries](#compiling-libraries)
+- [Example SLURM jobs](#example-slurm-jobs)
+  - [Example_1_Simple](#example_1_simple)
+  - [Example_2_Array](#example_2_array)
+  - [Example_3_Snow](#example_3_snow)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 
@@ -83,7 +99,7 @@ This will create the shared object mylib.so. You can then reference the library 
 #SBATCH --time=01:00:00     # Walltime (hh:mm:ss)
 #SBATCH --mem-per-cpu=2048  # memory/cpu (in MB)
 module load R
-srun RScript test.R
+srun Rscript test.R
 
 ```
 
