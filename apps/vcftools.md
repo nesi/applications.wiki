@@ -13,9 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 0.1.10
-    
+ * **Homepage**:  http://vcftools.sourceforge.net/ 
+ * **Versions available**:
+   * 0.1.10
+   * 0.1.12-goolf-1.5.14-Perl-5.18.2
+
 
 vcftools (version 0.1.10)
 

@@ -13,9 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 1.2.22q
-    
+ * **Homepage**:  http://www.drive5.com/usearch/index.html 
+ * **Versions available**:
+   * 1.2.22q
+   * 1.2.22q-i86linux64
+
 
 Sequence clustering
 

@@ -14,8 +14,10 @@
 ### Details
 
  * **Homepage**:  http://www2.mrc-lmb.cam.ac.uk/relion/index.php/Main_Page 
- * **Version available**: 1.2-ictce-5.4.0
-    
+ * **Versions available**:
+   * 1.2-ictce-5.4.0
+   * 1.3-ictce-5.4.0
+
 
 Description: RELION (for REgularised LIkelihood OptimisatioN, pronounce rely-on)
 

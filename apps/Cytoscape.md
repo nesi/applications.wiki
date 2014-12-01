@@ -13,9 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 2.7.0
-    
+ * **Homepage**:  http://cytoscape.org/ 
+ * **Versions available**:
+   * 2.7.0
+   * 2.7.0-Java-1.7.0_51
+
 
 Complex network analysis and visualisation
 

@@ -19,7 +19,7 @@
    * 4.1.2.040
 
 
-The Intel(R) MPI Library for Linux* OS is a multi-fabric message
+Description: The Intel(R) MPI Library for Linux* OS is a multi-fabric message
 
 
 

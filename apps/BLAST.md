@@ -18,6 +18,7 @@
  * **Homepage**:  http://blast.ncbi.nlm.nih.gov/ 
  * **Versions available**:
    * 2.2.22
+   * 2.2.22-Linux_x86_64
    * 2.2.26
    * 2.2.28
    * 2.2.29-ictce-5.4.0

@@ -21,7 +21,7 @@
    * 2.34.3-ictce-5.4.0
 
 
-GLib is one of the base libraries of the GTK+ project - Homepage: http://www.gtk.org/
+Description: GLib is one of the base libraries of the GTK+ project - Homepage: http://www.gtk.org/
 
 
 
