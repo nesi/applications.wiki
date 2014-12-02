@@ -13,7 +13,7 @@
 
 ### Details
 
- * **Homepage**:  http://www.open-mpi.org/ 
+ * **Homepage**:  http://www.open-mpi.org/" 
  * **Versions available**:
    * 1.4.3-GCC-4.7.3
    * 1.4.3_gcc-4.4.6
@@ -43,7 +43,7 @@
    * default
 
 
-Description: The Open MPI Project is an open source MPI-2 implementation. - Homepage: http://www.open-mpi.org/
+OpenMPI 1.4.3 compiled with GNU Compilers 4.3
 
 
 

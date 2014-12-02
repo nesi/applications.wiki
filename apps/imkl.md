@@ -21,7 +21,7 @@
    * 11.1.1.106
 
 
-Description: Intel Math Kernel Library is a library of highly optimized, extensively threaded math routines
+Description: Intel Math Kernel Library is a library of highly optimized,
 
 
 
