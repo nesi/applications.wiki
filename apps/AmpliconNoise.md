@@ -13,9 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 1.28
-    
+ * **Homepage**:  https://code.google.com/p/ampliconnoise/ 
+ * **Versions available**:
+   * 1.28
+   * 1.29-goolf-1.5.14
+
 
 Noise removal from sequence amplicons
 

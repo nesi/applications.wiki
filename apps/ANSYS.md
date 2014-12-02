@@ -21,6 +21,7 @@
  * **Homepage**:  http://www.ansys.com 
  * **Versions available**:
    * 15.0
+   * 15.0-test
    * v145
    * v150
  * **Licensing**: Commercial
