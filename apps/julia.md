@@ -18,6 +18,8 @@
    * 0.2.0
    * 0.3.0-goolf-1.5.14
    * 0.3.1-goolf-1.5.14
+   * 0.3.2-goolf-1.5.14
+   * 0.3.3-goolf-1.5.14
 
 
 High-level dynamic programming language for technical computing

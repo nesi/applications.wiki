@@ -21,6 +21,7 @@
  * **Homepage**:  http://www.ansys.com 
  * **Versions available**:
    * 15.0
+   * 15.0-test
    * v145
    * v150
  * **Licensing**: Commercial
@@ -57,7 +58,9 @@ or
 
 	cfx5post
 
-and the GUI will appear. 
+and the GUI will appear. If you are connecting from a Windows machine, you may need to use:
+
+	cfx5post -gr mesa 
 
 #### Running compute jobs
 

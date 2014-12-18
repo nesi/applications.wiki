@@ -1,12 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Top applications](#top-applications)
-- [All software (alphabetically)](#all-software-alphabetically)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 
 
@@ -21,10 +12,10 @@
 
 * [Abaqus](wiki/Abaqus)
 * [ANSYS](wiki/ANSYS)
+* [BLAST](wiki/BLAST)
 * [Gaussian](wiki/Gaussian)
 * [gromacs](wiki/gromacs)
 * [MATLAB](wiki/MATLAB)
-* [NCBI-BLAST+](wiki/NCBI-BLAST+)
 * [Octave](wiki/Octave)
 * [Python](wiki/Python)
 * [R](wiki/R)
@@ -81,14 +72,17 @@
 * [cegma](wiki/cegma)
 * [CGAL](wiki/CGAL)
 * [Chapel](wiki/Chapel)
+* [clearcut](wiki/clearcut)
 * [Clustal-Omega](wiki/Clustal-Omega)
 * [clustalw](wiki/clustalw)
 * [ClustalW2](wiki/ClustalW2)
 * [cmake](wiki/cmake)
 * [COLUMBUS](wiki/COLUMBUS)
 * [consel](wiki/consel)
+* [coot](wiki/coot)
 * [cppunit](wiki/cppunit)
 * [CrystalAnalysis](wiki/CrystalAnalysis)
+* [ctffind](wiki/ctffind)
 * [cube](wiki/cube)
 * [CUDA](wiki/CUDA)
 * [Cufflinks](wiki/Cufflinks)
@@ -102,15 +96,18 @@
 * [Delft3D](wiki/Delft3D)
 * [DendroPy](wiki/DendroPy)
 * [DMTCP](wiki/DMTCP)
+* [dosefgpu_driftcorr](wiki/dosefgpu_driftcorr)
 * [doxygen](wiki/doxygen)
 
 ##### E
 
+* [ea-utils](wiki/ea-utils)
 * [easybuilt](wiki/easybuilt)
 * [eb.lua](wiki/eb.lua)
 * [eeglab](wiki/eeglab)
 * [Eigen](wiki/Eigen)
 * [eigen3](wiki/eigen3)
+* [em2em](wiki/em2em)
 * [EMAN](wiki/EMAN)
 * [exonerate](wiki/exonerate)
 * [expat](wiki/expat)
@@ -119,6 +116,7 @@
 
 * [FASTASplitN](wiki/FASTASplitN)
 * [FastTree](wiki/FastTree)
+* [FASTX-Toolkit](wiki/FASTX-Toolkit)
 * [ffmpeg](wiki/ffmpeg)
 * [FFTW](wiki/FFTW)
 * [fftw2](wiki/fftw2)
@@ -132,6 +130,7 @@
 
 ##### G
 
+* [GapCloser](wiki/GapCloser)
 * [GATK](wiki/GATK)
 * [Gaussian](wiki/Gaussian)
 * [GCC](wiki/GCC)
@@ -142,6 +141,7 @@
 * [gerris](wiki/gerris)
 * [gettext](wiki/gettext)
 * [gfsview](wiki/gfsview)
+* [GHC](wiki/GHC)
 * [GLib](wiki/GLib)
 * [gmap](wiki/gmap)
 * [GMP](wiki/GMP)
@@ -188,8 +188,10 @@
 * [IMa2](wiki/IMa2)
 * [ImageMagick](wiki/ImageMagick)
 * [imkl](wiki/imkl)
+* [IMOD](wiki/IMOD)
 * [impi](wiki/impi)
 * [Infernal](wiki/Infernal)
+* [inputproto](wiki/inputproto)
 * [Instruct](wiki/Instruct)
 * [intel](wiki/intel)
 * [intel-mpi](wiki/intel-mpi)
@@ -207,6 +209,8 @@
 
 ##### K
 
+* [kbproto](wiki/kbproto)
+* [KorfSNAP](wiki/KorfSNAP)
 
 ##### L
 
@@ -218,19 +222,28 @@
 * [libffi](wiki/libffi)
 * [libgflags](wiki/libgflags)
 * [libglog](wiki/libglog)
+* [libgtextutils](wiki/libgtextutils)
+* [libICE](wiki/libICE)
 * [libjpeg-turbo](wiki/libjpeg-turbo)
 * [libleveldb](wiki/libleveldb)
 * [liblmdb](wiki/liblmdb)
 * [libpciaccess](wiki/libpciaccess)
 * [libpng](wiki/libpng)
 * [libreadline](wiki/libreadline)
+* [libSM](wiki/libSM)
 * [libsnappy](wiki/libsnappy)
 * [libspatialite](wiki/libspatialite)
 * [libtool](wiki/libtool)
 * [libunistring](wiki/libunistring)
+* [libX11](wiki/libX11)
+* [libXaw](wiki/libXaw)
+* [libxcb](wiki/libxcb)
 * [libXcursor](wiki/libXcursor)
 * [libxml2](wiki/libxml2)
+* [libXmu](wiki/libXmu)
+* [libXpm](wiki/libXpm)
 * [libxslt](wiki/libxslt)
+* [libXt](wiki/libXt)
 * [Lis](wiki/Lis)
 * [LLVM](wiki/LLVM)
 * [Lmod](wiki/Lmod)
@@ -248,7 +261,9 @@
 * [Meep](wiki/Meep)
 * [Mesa](wiki/Mesa)
 * [metis](wiki/metis)
+* [microbiomeutil](wiki/microbiomeutil)
 * [migrate](wiki/migrate)
+* [Migrate-n](wiki/Migrate-n)
 * [MLNX-OFED](wiki/MLNX-OFED)
 * [model](wiki/model)
 * [mothur](wiki/mothur)
@@ -267,7 +282,6 @@
 
 * [NAMD](wiki/NAMD)
 * [NASM](wiki/NASM)
-* [NCBI-BLAST+](wiki/NCBI-BLAST+)
 * [NCO](wiki/NCO)
 * [ncurses](wiki/ncurses)
 * [ncview](wiki/ncview)
@@ -275,6 +289,7 @@
 * [netCDF-Fortran](wiki/netCDF-Fortran)
 * [NetLogo](wiki/NetLogo)
 * [NEURON](wiki/NEURON)
+* [NLopt](wiki/NLopt)
 * [nonmem](wiki/nonmem)
 * [nseg](wiki/nseg)
 * [NWChem](wiki/NWChem)
@@ -301,6 +316,7 @@
 * [PAPI](wiki/PAPI)
 * [Paraview](wiki/Paraview)
 * [parmetis](wiki/parmetis)
+* [ParsInsert](wiki/ParsInsert)
 * [partitionfinder](wiki/partitionfinder)
 * [PCRE](wiki/PCRE)
 * [PDT](wiki/PDT)
@@ -316,8 +332,11 @@
 * [Pillow](wiki/Pillow)
 * [pkg-config](wiki/pkg-config)
 * [plink](wiki/plink)
+* [pplacer](wiki/pplacer)
 * [PROJ4](wiki/PROJ4)
 * [protobuf](wiki/protobuf)
+* [PyCogent](wiki/PyCogent)
+* [PyNAST](wiki/PyNAST)
 * [Python](wiki/Python)
 
 ##### Q
@@ -330,15 +349,18 @@
 
 * [R](wiki/R)
 * [RAxML](wiki/RAxML)
+* [RDP-Classifier](wiki/RDP-Classifier)
 * [rdp_classifier](wiki/rdp_classifier)
 * [RECON](wiki/RECON)
 * [Relion](wiki/Relion)
 * [RepeatMasker](wiki/RepeatMasker)
 * [RepeatScout](wiki/RepeatScout)
+* [ResMap](wiki/ResMap)
 * [RMBlast](wiki/RMBlast)
 * [rna-star](wiki/rna-star)
 * [Rosetta](wiki/Rosetta)
 * [RSEM](wiki/RSEM)
+* [rtax](wiki/rtax)
 * [Ruby](wiki/Ruby)
 
 ##### S
@@ -354,13 +376,16 @@
 * [SCons](wiki/SCons)
 * [Score-P](wiki/Score-P)
 * [SCOTCH](wiki/SCOTCH)
+* [SDL](wiki/SDL)
 * [seq-gen](wiki/seq-gen)
+* [SeqPrep](wiki/SeqPrep)
 * [SGA](wiki/SGA)
 * [SNAP](wiki/SNAP)
 * [snpEff](wiki/snpEff)
 * [SOAPdenovo](wiki/SOAPdenovo)
 * [SOAPdenovo2](wiki/SOAPdenovo2)
 * [SOAPec](wiki/SOAPec)
+* [SourceTracker](wiki/SourceTracker)
 * [SPIDER](wiki/SPIDER)
 * [Spring](wiki/Spring)
 * [SQLite](wiki/SQLite)
@@ -387,6 +412,7 @@
 * [uclust](wiki/uclust)
 * [UDUNITS](wiki/UDUNITS)
 * [UltraBEAST](wiki/UltraBEAST)
+* [USEARCH](wiki/USEARCH)
 
 ##### V
 
@@ -408,6 +434,8 @@
 
 ##### X
 
+* [xcb-proto](wiki/xcb-proto)
+* [xextproto](wiki/xextproto)
 * [xorg-dir2proto](wiki/xorg-dir2proto)
 * [xorg-glproto](wiki/xorg-glproto)
 * [xorg-libxcb](wiki/xorg-libxcb)
@@ -415,6 +443,8 @@
 * [xorg-pciaccess](wiki/xorg-pciaccess)
 * [xorg-util-macros](wiki/xorg-util-macros)
 * [xorg-xcb-proto](wiki/xorg-xcb-proto)
+* [xproto](wiki/xproto)
+* [xtrans](wiki/xtrans)
 
 ##### Y
 

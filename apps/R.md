@@ -28,6 +28,7 @@
    * 3.0.3-goolf-1.6.10
    * 3.1.1-goolf-1.5.14
    * 3.1.1-iomkl-6.5.4
+   * 3.1.2-goolf-1.5.14
    * default
  * **Licensing**: free
 

@@ -14,8 +14,10 @@
 ### Details
 
  * **Homepage**:  http://infernal.janelia.org/ 
- * **Version available**: 1.1-goolf-1.5.14
-    
+ * **Versions available**:
+   * 1.0.2-goolf-1.5.14
+   * 1.1-goolf-1.5.14
+
 
 Description: Infernal ('INFERence of RNA ALignment') is for searching DNA sequence databases
 
