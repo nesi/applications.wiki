@@ -16,7 +16,7 @@
  * **Homepage**:  http://xmlsoft.org/ 
  * **Versions available**:
    * 2.9.1-goolf-1.5.14
-   * 2.9.1-goolf-1.6.10
+   * 2.9.1-ictce-5.4.0
    * 2.9.1-iomkl-6.5.4
 
 

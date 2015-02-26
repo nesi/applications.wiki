@@ -13,11 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 1.9.y
+ * **Homepage**:  http://stnava.github.io/ANTs/ 
+ * **Version available**: 2.1.0rc3-goolf-1.5.14
     
 
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+Description: ANTs extracts information from complex datasets that include imaging. ANTs is useful for managing,
 
 
 

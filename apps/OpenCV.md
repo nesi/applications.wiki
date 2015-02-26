@@ -14,12 +14,10 @@
 ### Details
 
  * **Homepage**:  http://opencv.org/ 
- * **Versions available**:
-   * 2.4.5
-   * 2.4.9-goolf-1.5.14
+ * **Version available**: 2.4.9-goolf-1.5.14
+    
 
-
-OpenCV 2.4.5 compiled with GCC 4.4.6
+Description: OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. OpenCV was built to provide a common infrastructure for computer vision applications and to accelerate the use of machine perception in the commercial products. - Homepage: http://opencv.org/
 
 
 

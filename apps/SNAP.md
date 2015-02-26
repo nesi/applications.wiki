@@ -13,13 +13,11 @@
 
 ### Details
 
- * **Homepage**:  http://korflab.ucdavis.edu/software.html 
- * **Versions available**:
-   * 1.0beta.14-goolf-1.5.14
-   * 2013-11-29-goolf-1.5.14
+ * **Homepage**:  http://snap.cs.berkeley.edu 
+ * **Version available**: 1.0beta.14-goolf-1.5.14
+    
 
-
-Description: Semi-HMM-based Nucleic Acid Parser - Homepage: http://korflab.ucdavis.edu/software.html
+Description: Scalable Nucleotide Alignment Program -- a fast and accurate read aligner for high-throughput sequencing data - Homepage: http://snap.cs.berkeley.edu
 
 
 

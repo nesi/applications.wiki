@@ -14,11 +14,8 @@
 ### Details
 
  * **Homepage**:  http://deweylab.biostat.wisc.edu/rsem/ 
- * **Versions available**:
-   * 1.2.11-goolf-1.5.14
-   * 1.2.11-goolf-1.6.10
-   * default
-
+ * **Version available**: 1.2.11-goolf-1.5.14
+    
 
 Description: Estimates gene and isoform expression levels from RNA-Seq data - Homepage: http://deweylab.biostat.wisc.edu/rsem/
 

@@ -14,12 +14,10 @@
 ### Details
 
  * **Homepage**:  http://vcftools.sourceforge.net/ 
- * **Versions available**:
-   * 0.1.10
-   * 0.1.12-goolf-1.5.14-Perl-5.18.2
+ * **Version available**: 0.1.12-goolf-1.5.14-Perl-5.18.2
+    
 
-
-vcftools (version 0.1.10)
+Description: The aim of VCFtools is to provide
 
 
 

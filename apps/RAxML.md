@@ -16,12 +16,10 @@
  * **Homepage**:  https://github.com/stamatak/standard-RAxML 
  * **Versions available**:
    * 7.3.0-goolf-1.5.14-hybrid-sse3
-   * 7.3.6
-   * 7.9.1
    * 8.0.22-goolf-1.5.14-hybrid-sse3
 
 
-RAxML
+Description: RAxML search algorithm for maximum likelihood based inference of phylogenetic trees. - Homepage: https://github.com/stamatak/standard-RAxML
 
 
 

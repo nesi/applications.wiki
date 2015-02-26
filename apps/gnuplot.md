@@ -14,10 +14,8 @@
 ### Details
 
  * **Homepage**:  http://gnuplot.sourceforge.net/ 
- * **Versions available**:
-   * 4.6.3
-   * 4.6.5-goolf-1.5.14
-
+ * **Version available**: 4.6.5-goolf-1.5.14
+    
 
 A portable, command-line driven graphing utility
 

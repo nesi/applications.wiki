@@ -13,9 +13,12 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Version available**: 3.4.4-sandybridge
-    
+ * **Homepage**:  http://popgen.sc.fsu.edu/Migrate/Migrate-n.html 
+ * **Versions available**:
+   * 3.4.4-ictce-5.4.0
+   * 3.6.6-goolf-1.4.10
+   * 3.6.6-ictce-5.4.0
+
 
 Estimates effective population sizes and past migration rates between N populations
 

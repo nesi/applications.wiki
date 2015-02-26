@@ -15,7 +15,6 @@
 
  * **Homepage**:  http://trac.osgeo.org/geos 
  * **Versions available**:
-   * 3.3.5-gmpolf-1.4.8
    * 3.3.5-goolf-1.5.14
    * 3.3.5-ictce-5.4.0
    * 3.3.5-iomkl-6.5.4

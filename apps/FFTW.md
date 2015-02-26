@@ -15,12 +15,8 @@
 
  * **Homepage**:  http://www.fftw.org 
  * **Versions available**:
-   * 3.3.1-gompi-1.1.0-no-OFED
    * 3.3.3-gmpich2-1.4.8
-   * 3.3.3-gmpich2-1.4.9
-   * 3.3.3-gmvapich2-1.7.12
    * 3.3.3-gompi-1.4.10
-   * 3.3.3-gompi-1.6.10
    * 3.3.4-gompi-1.5.14
    * 3.3.4-ictce-5.4.0
 

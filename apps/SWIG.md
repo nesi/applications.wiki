@@ -14,8 +14,10 @@
 ### Details
 
  * **Homepage**:  http://www.swig.org/ 
- * **Version available**: 2.0.4-goolf-1.5.14-Python-2.7.8
-    
+ * **Versions available**:
+   * 2.0.4-goolf-1.5.14-Python-2.7.8
+   * 2.0.4-ictce-5.4.0-Python-2.7.3
+
 
 Description: SWIG is a software development tool that connects programs written in C and C++ with
 

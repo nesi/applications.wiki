@@ -9,8 +9,8 @@
   - [Compiling Libraries](#compiling-libraries)
 - [Example SLURM jobs](#example-slurm-jobs)
   - [Example_3_Snow](#example_3_snow)
-  - [Example_2_Array](#example_2_array)
   - [Example_1_Simple](#example_1_simple)
+  - [Example_2_Array](#example_2_array)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -23,13 +23,10 @@
  * **Homepage**:  http://www.r-project.org/ 
  * **Versions available**:
    * 3.0.1-goolf-1.4.10-bare
-   * 3.0.2-goolf-1.6.10
    * 3.0.3-goolf-1.5.14
-   * 3.0.3-goolf-1.6.10
    * 3.1.1-goolf-1.5.14
    * 3.1.1-iomkl-6.5.4
    * 3.1.2-goolf-1.5.14
-   * default
  * **Licensing**: free
 
 R is a language and environment for statistical computing and graphics. It is a GNU project which is similar to the S language and environment which was developed at Bell Laboratories (formerly AT&T, now Lucent Technologies) by John Chambers and colleagues. R can be considered as a different implementation of S. There are some important differences, but much code written for S runs unaltered under R.
@@ -111,6 +108,26 @@ srun Rscript parallel-snow.R
  * parallel-snow.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_3_Snow/files/parallel-snow.R))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_3_Snow)
+#### Example_1_Simple
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_1_Simple/job.sl))
+
+```
+#!/bin/bash
+#SBATCH -J R-test
+#SBATCH -A uoa12345         # Project Account
+#SBATCH --time=01:00:00     # Walltime (hh:mm:ss)
+#SBATCH --mem-per-cpu=2048  # memory/cpu (in MB)
+module load R
+srun Rscript test.R
+
+```
+
+##### Input file(s)
+
+ * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_1_Simple/files/test.R))
+
+##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_1_Simple)
 #### Example_2_Array
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_2_Array/job.sl))
@@ -141,25 +158,5 @@ srun RScript array.R
  * array.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_2_Array/files/array.R))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_2_Array)
-#### Example_1_Simple
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_1_Simple/job.sl))
-
-```
-#!/bin/bash
-#SBATCH -J R-test
-#SBATCH -A uoa12345         # Project Account
-#SBATCH --time=01:00:00     # Walltime (hh:mm:ss)
-#SBATCH --mem-per-cpu=2048  # memory/cpu (in MB)
-module load R
-srun Rscript test.R
-
-```
-
-##### Input file(s)
-
- * test.R ([download](https://raw.github.com/nesi/applications/master/R/jobs/Example_1_Simple/files/test.R))
-
-##### [repository link](https://github.com/nesi/applications/tree/master/R/jobs/Example_1_Simple)
 
 

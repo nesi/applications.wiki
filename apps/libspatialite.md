@@ -14,10 +14,8 @@
 ### Details
 
  * **Homepage**:  https://www.gaia-gis.it/fossil/libspatialite/home 
- * **Versions available**:
-   * 4.1.1-gmpolf-1.4.8
-   * 4.1.1-goolf-1.5.14
-
+ * **Version available**: 4.1.1-goolf-1.5.14
+    
 
 Description: SpatiaLite is an open source library intended to extend the SQLite core to support fully fledged Spatial SQL capabilities. - Homepage: https://www.gaia-gis.it/fossil/libspatialite/home
 

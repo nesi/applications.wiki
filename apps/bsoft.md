@@ -13,13 +13,10 @@
 
 ### Details
 
- * **Homepage**:  n/a
+ * **Homepage**:  http://lsbr.niams.nih.gov/bsoft/ 
  * **Versions available**:
-   * 1.8.6
    * 1.8.7
-   * 1.8.7-20130923
-   * test
-   * testomp
+   * 1.8.8-goolf-1.5.14
 
 
 Image and molecular processing in structural biology

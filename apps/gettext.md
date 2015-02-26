@@ -17,7 +17,6 @@
  * **Versions available**:
    * 0.18.2-gmpolf-1.4.8
    * 0.18.2-goolf-1.5.14
-   * 0.18.2-goolf-1.6.10
    * 0.18.2-ictce-5.4.0
 
 

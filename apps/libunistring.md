@@ -14,10 +14,8 @@
 ### Details
 
  * **Homepage**:  http://www.gnu.org/software/libunistring/ 
- * **Versions available**:
-   * 0.9.3-goalf-1.6.10
-   * 0.9.3-goolf-1.5.14
-
+ * **Version available**: 0.9.3-goolf-1.5.14
+    
 
 Description: This library provides functions for manipulating Unicode strings and for manipulating C strings
 

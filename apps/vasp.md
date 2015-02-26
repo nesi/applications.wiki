@@ -16,7 +16,7 @@
 
  * **Homepage**:  http://www.vasp.at/ 
  * **Versions available**:
-   * 5.3.3-ictce-5.4.0-mt
+   * 5.3.5-ictce-5.4.0
    * 5.3.5-iomkl-4.6.13
  * **Licensing**: not free
 

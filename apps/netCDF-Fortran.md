@@ -14,14 +14,10 @@
 ### Details
 
  * **Homepage**:  http://www.unidata.ucar.edu/software/netcdf/ 
- * **Versions available**:
-   * 4.2-goalf-1.1.0-no-OFED
-   * 4.2-ictce-5.4.0
-   * 4.2_intel-2013-impi-sandybridge
-   * 4.2_intel-2013-serial-sandybridge
+ * **Version available**: 4.2-ictce-5.4.0
+    
 
-
-NetCDF (network Common Data Form) is a set of software libraries
+Description: NetCDF (network Common Data Form) is a set of software libraries
 
 
 

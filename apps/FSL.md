@@ -13,13 +13,11 @@
 
 ### Details
 
- * **Homepage**:  n/a
- * **Versions available**:
-   * 5.0.4
-   * 5.0.4-test
+ * **Homepage**:  http://www.fmrib.ox.ac.uk/fsl/ 
+ * **Version available**: 5.0.8-goolf-1.5.14
+    
 
-
-There is no documentation for this application provided yet. Please contact eresearch@nesi.org.nz.
+Description: FSL is a comprehensive library of analysis tools for FMRI, MRI and DTI brain imaging data. - Homepage: http://www.fmrib.ox.ac.uk/fsl/
 
 
 

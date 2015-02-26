@@ -7,8 +7,8 @@
   - [Connecting to the build node](#connecting-to-the-build-node)
   - [Running compute jobs](#running-compute-jobs)
 - [Example SLURM jobs](#example-slurm-jobs)
-  - [fluent](#fluent)
   - [cfx](#cfx)
+  - [fluent](#fluent)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -22,8 +22,8 @@
  * **Versions available**:
    * 15.0
    * 15.0-test
+   * 16.0
    * v145
-   * v150
  * **Licensing**: Commercial
 
 ANSYS, Inc. is an engineering simulation software (computer-aided engineering, or CAE) that is headquartered in Canonsburg, Pennsylvania, United States.
@@ -73,6 +73,35 @@ See the example jobs below. You can submit them to the compute nodes by running
 
 ### Example SLURM jobs
 
+#### cfx
+
+##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/cfx/job.sl))
+
+```
+#!/bin/bash
+# ANSYS_CFX SubmitScript
+# Optimized for run parallel job 
+######################################################
+#SBATCH -J ANSYS_CFX_TEST
+#SBATCH -A uoa99999         # Project Account
+#SBATCH --time=01:00:00     # Walltime
+#SBATCH --ntasks=16         # number of tasks
+#SBATCH --mem-per-cpu=4G    # memory/cpu 
+######################################################
+
+###  Load the Environment
+module load ANSYS/15.0
+
+source /share/SubmitScripts/slurm/slurm_setup_cfx-env2.sh
+
+# Executable and input file.
+defname=example.def
+
+cfx5solve -batch -single -def $defname -par -par-dist $CFX_HOSTLIST
+
+```
+
+##### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/cfx)
 #### fluent
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/job.sl))
@@ -122,34 +151,5 @@ EOFluentInput
  * fluent.dat ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/fluent/files/fluent.dat))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/fluent)
-#### cfx
-
-##### Job description ([download](https://raw.github.com/nesi/applications/master/ANSYS/jobs/cfx/job.sl))
-
-```
-#!/bin/bash
-# ANSYS_CFX SubmitScript
-# Optimized for run parallel job 
-######################################################
-#SBATCH -J ANSYS_CFX_TEST
-#SBATCH -A uoa99999         # Project Account
-#SBATCH --time=01:00:00     # Walltime
-#SBATCH --ntasks=16         # number of tasks
-#SBATCH --mem-per-cpu=4G    # memory/cpu 
-######################################################
-
-###  Load the Environment
-module load ANSYS/15.0
-
-source /share/SubmitScripts/slurm/slurm_setup_cfx-env2.sh
-
-# Executable and input file.
-defname=example.def
-
-cfx5solve -batch -single -def $defname -par -par-dist $CFX_HOSTLIST
-
-```
-
-##### [repository link](https://github.com/nesi/applications/tree/master/ANSYS/jobs/cfx)
 
 

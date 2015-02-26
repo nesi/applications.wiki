@@ -14,8 +14,10 @@
 ### Details
 
  * **Homepage**:  http://grigoriefflab.janelia.org/ctf 
- * **Version available**: 140609-goolf-1.5.14
-    
+ * **Versions available**:
+   * 140609-goolf-1.5.14
+   * 4.0.10-linux64
+
 
 Description: CTFFIND3 and CTFTILT are two programs for finding CTFs of electron micrographs - Homepage: http://grigoriefflab.janelia.org/ctf
 

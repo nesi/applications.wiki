@@ -15,25 +15,17 @@
 
  * **Homepage**:  http://www.python.org/ 
  * **Versions available**:
-   * 2.6.8
-   * 2.6.8.lua
-   * 2.7.3
    * 2.7.3-gmpolf-1.4.8
    * 2.7.3-goolf-1.5.14
    * 2.7.3-goolf-1.5.14-QIIME
    * 2.7.3-ictce-5.4.0
-   * 2.7.3.lua
-   * 2.7.4
-   * 2.7.4.lua
-   * 2.7.4_compevol
    * 2.7.6-goolf-1.5.14
    * 2.7.8-goolf-1.5.14
-   * 3.3.2
+   * 2.7.8-ictce-5.4.0
    * 3.4.1-goolf-1.5.14
-   * pypy_2.0.2
 
 
-An environment in which Python 3.3.2 is the default python
+Python is a programming language that lets you work more quickly and integrate your systems more effectively. - Homepage: http://python.org/
 
 
 

@@ -15,7 +15,6 @@
 
  * **Homepage**:  http://expat.sourceforge.net/ 
  * **Versions available**:
-   * 2.1.0-goolf-1.4.10
    * 2.1.0-goolf-1.5.14
    * 2.1.0-ictce-5.4.0
 

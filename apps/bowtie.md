@@ -15,13 +15,11 @@
 
  * **Homepage**:  http://bowtie-bio.sourceforge.net/index.shtml 
  * **Versions available**:
-   * 0.12.7
    * 1.0.1-goolf-1.5.14
    * 1.0.1-ictce-5.4.0
-   * 2.1.0
 
 
-Bowtie (version 0.12.7)
+Description: Bowtie is an ultrafast, memory-efficient short read aligner.
 
 
 

@@ -18,7 +18,6 @@
 
  * **Homepage**:  http://www.ncbi.nlm.nih.gov/books/NBK1763/ 
  * **Versions available**:
-   * 2.2.22
    * 2.2.22-Linux_x86_64
    * 2.2.26
    * 2.2.28

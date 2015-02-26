@@ -14,11 +14,8 @@
 ### Details
 
  * **Homepage**:  http://bioinf.uni-greifswald.de/augustus/ 
- * **Versions available**:
-   * 3.0.2-goolf-1.5.14
-   * 3.0.2-goolf-1.6.10
-   * default
-
+ * **Version available**: 3.0.2-goolf-1.5.14
+    
 
 Description:  AUGUSTUS is a program that predicts genes in eukaryotic genomic sequences.  - Homepage: http://bioinf.uni-greifswald.de/augustus/
 

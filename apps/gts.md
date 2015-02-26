@@ -14,10 +14,8 @@
 ### Details
 
  * **Homepage**:  http://gts.sourceforge.net 
- * **Versions available**:
-   * 121130-goolf-1.5.14
-   * for-gerris_gcc-4.4.6
-
+ * **Version available**: 121130-goolf-1.5.14
+    
 
 Description: GNU Triangulated Surface Library - Homepage: http://gts.sourceforge.net
 

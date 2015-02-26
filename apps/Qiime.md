@@ -14,12 +14,8 @@
 ### Details
 
  * **Homepage**:  http://qiime.sourceforge.net/ 
- * **Versions available**:
-   * 1.4.0
-   * 1.7.0
-   * 1.7.0_backup
-   * 1.8.0-goolf-1.5.14
-
+ * **Version available**: 1.8.0-goolf-1.5.14
+    
 
 Collection of bioinformatics workflows
 

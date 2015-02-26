@@ -15,7 +15,6 @@
 
  * **Homepage**:  http://www.bioinformatics.org/cd-hit/ 
  * **Versions available**:
-   * 3.1.1
    * 3.1.1-goolf-1.5.14-2007-02-01
    * 4.5.4-ictce-5.4.0-2011-03-07
    * 4.6.1-ictce-5.4.0-2012-08-27

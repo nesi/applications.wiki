@@ -14,10 +14,8 @@
 ### Details
 
  * **Homepage**:  http://www.tortall.net/projects/yasm/ 
- * **Versions available**:
-   * 1.2.0
-   * 1.2.0-goolf-1.5.14
-
+ * **Version available**: 1.2.0-goolf-1.5.14
+    
 
 Description: Yasm-1.2.0: Complete rewrite of the NASM assembler with BSD license - Homepage: http://www.tortall.net/projects/yasm/
 

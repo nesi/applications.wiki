@@ -16,7 +16,9 @@
  * **Homepage**:  http://www.sachse.embl.de/emspring 
  * **Versions available**:
    * 0.82.1339dev
+   * 0.82.1339dev-openib
    * 0.82.1339dev-reslurmed
+   * 0.83.1449
 
 
 A single-particle based helical reconstruction package used to

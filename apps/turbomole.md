@@ -18,12 +18,9 @@
    * 6.4_mpi
    * 6.4_serial
    * 6.4_smp
-   * mpi
-   * serial
-   * smp
 
 
-TURBOMOLE -- electronic structure calculations (v 6.4, serial)
+TURBOMOLE -- electronic structure calculations (v6.4 MPI)
 
 
 

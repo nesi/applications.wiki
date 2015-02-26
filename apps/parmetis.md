@@ -17,10 +17,10 @@
  * **Versions available**:
    * 3.2.0-gmpolf-1.4.8
    * 3.2.0-goolf-1.5.14
+   * 3.2.0-ictce-5.4.0
    * 4.0.3-gmpolf-1.4.8
    * 4.0.3-goolf-1.5.14
-   * 4.0.3-goolf-1.6.10
-   * default
+   * 4.0.3-ictce-5.4.0
 
 
 Description: ParMETIS is an MPI-based parallel library that implements a variety of algorithms for partitioning unstructured graphs,

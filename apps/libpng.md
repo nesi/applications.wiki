@@ -16,12 +16,10 @@
  * **Homepage**:  http://www.libpng.org/pub/png/libpng.html 
  * **Versions available**:
    * 1.6.10-goolf-1.5.14
-   * 1.6.10-goolf-1.6.10
    * 1.6.10-ictce-5.4.0
    * 1.6.10-iomkl-6.5.4
    * 1.6.2-goolf-1.4.10
    * 1.6.6-goolf-1.5.14
-   * 1.6.6-goolf-1.6.10
    * 1.6.9-ictce-5.4.0
 
 

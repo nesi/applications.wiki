@@ -14,10 +14,8 @@
 ### Details
 
  * **Homepage**:  http://sourceforge.net/projects/cdbfasta/ 
- * **Versions available**:
-   * 0.99
-   * 20100722-goolf-1.5.14
-
+ * **Version available**: 20100722-goolf-1.5.14
+    
 
 FASTA file indexing and retrieval tool
 

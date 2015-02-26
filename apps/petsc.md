@@ -13,14 +13,14 @@
 
 ### Details
 
- * **Homepage**:  http://www.mcs.anl.gov/petsc/" 
+ * **Homepage**:  http://www.mcs.anl.gov/petsc 
  * **Versions available**:
-   * 3.3p7_intel-2013-sandybridge
    * 3.4.2-ictce-5.4.0-Python-2.7.3
-   * 3.4.2_intel-2013-sandybridge
+   * 3.5.3-goolf-1.5.14-Python-2.7.8
+   * 3.5.3-ictce-5.4.0-Python-2.7.8
 
 
-PETSc 3.3p7 compiled with Intel Cluster Studio XE 2013 MPI Version
+Description: PETSc, pronounced PET-see (the S is silent), is a suite of data structures and routines for the scalable (parallel) solution
 
 
 

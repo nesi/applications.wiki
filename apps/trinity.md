@@ -14,12 +14,10 @@
 ### Details
 
  * **Homepage**:  http://trinityrnaseq.sourceforge.net/ 
- * **Versions available**:
-   * 2013-02-25
-   * 20140413p1-goolf-1.5.14
+ * **Version available**: 20140413p1-goolf-1.5.14
+    
 
-
-Trinity (version 2013-02-25)
+Description: Trinity represents a novel method for the efficient and robust de novo reconstruction
 
 
 

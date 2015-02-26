@@ -16,11 +16,10 @@
  * **Homepage**:  http://www.netlib.org/blacs/ 
  * **Versions available**:
    * 1.1-gmpolf-1.4.8
-   * 1.1-gompi-1.1.0-no-OFED
    * 1.1-goolf-1.5.14
 
 
-Description: The BLACS (Basic Linear Algebra Communication Subprograms) project is
+The BLACS (Basic Linear Algebra Communication Subprograms) project is
 
 
 

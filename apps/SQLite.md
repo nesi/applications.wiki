@@ -16,6 +16,7 @@
  * **Homepage**:  http://www.hwaci.com/sw/sqlite/ 
  * **Versions available**:
    * 3.8.4.3-goolf-1.5.14
+   * 3.8.4.3-ictce-5.4.0
    * 3.8.4.3-iomkl-6.5.4
 
 

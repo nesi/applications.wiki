@@ -18,13 +18,9 @@
 
  * **Homepage**:  http://www.mathworks.com.au/products/matlab/ 
  * **Versions available**:
-   * 2012b
    * 2012b-FoE
-   * 2012b-Lincoln
    * 2013a-FoS
-   * UoA-FoE
-   * UoA-FoE-R2012b
-   * UoA-FoS
+   * 2013a-VUW
    * UoA-FoS-R2012a
    * UoA-FoS-R2013a
  * **Licensing**: Commercial

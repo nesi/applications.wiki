@@ -16,7 +16,6 @@
  * **Homepage**:  http://freetype.org 
  * **Versions available**:
    * 2.5.3-goolf-1.5.14
-   * 2.5.3-goolf-1.6.10
    * 2.5.3-ictce-5.4.0
    * 2.5.3-iomkl-6.5.4
 

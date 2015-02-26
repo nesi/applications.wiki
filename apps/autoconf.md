@@ -15,11 +15,9 @@
 
  * **Homepage**:  http://www.gnu.org/software/autoconf/ 
  * **Versions available**:
-   * 2.69
    * 2.69-GCC-4.7.2
    * 2.69-GCC-4.8.2
    * 2.69-goolf-1.5.14
-   * 2.69-goolf-1.6.10
    * 2.69-ictce-5.4.0
 
 

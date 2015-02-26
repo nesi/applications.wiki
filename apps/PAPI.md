@@ -14,14 +14,10 @@
 ### Details
 
  * **Homepage**:  http://icl.cs.utk.edu/projects/papi/ 
- * **Versions available**:
-   * 5.2.0-gcc-4.4.6-sandybridge
-   * 5.2.0-gcc-4.7.3-sandybridge
-   * 5.2.0-goolf-1.5.14
-   * 5.2.0-intel-2013-sandybridge
+ * **Version available**: 5.2.0-goolf-1.5.14
+    
 
-
-PAPI performance monitoring programming interface (SandyBridge Version)
+Description: PAPI provides the tool designer and application engineer with a consistent interface and
 
 
 

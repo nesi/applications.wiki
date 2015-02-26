@@ -18,6 +18,7 @@
  * **Homepage**:  https://www.rosettacommons.org/x 
  * **Versions available**:
    * 3.5-gcc-4.4.6
+   * 3.5-ictce-5.4.0
    * 3.5-mpi-gcc-4.4.6
  * **Licensing**: Rosetta is freely available to academic and government laboratories
 
@@ -53,8 +54,8 @@ srun fixbb.mpi.linuxgccrelease -no_binary_dunlib -s 1l2y_centroid.pdb -centroid_
 
 ##### Input file(s)
 
- * centroid_des.wts ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.mpi/files/centroid_des.wts))
  * 1l2y_centroid.pdb ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.mpi/files/1l2y_centroid.pdb))
+ * centroid_des.wts ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.mpi/files/centroid_des.wts))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Rosetta/jobs/fixbb.mpi)
 #### fixbb.serial
@@ -77,8 +78,8 @@ srun fixbb.linuxgccrelease -no_binary_dunlib -s 1l2y_centroid.pdb -centroid_inpu
 
 ##### Input file(s)
 
- * centroid_des.wts ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.serial/files/centroid_des.wts))
  * 1l2y_centroid.pdb ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.serial/files/1l2y_centroid.pdb))
+ * centroid_des.wts ([download](https://raw.github.com/nesi/applications/master/Rosetta/jobs/fixbb.serial/files/centroid_des.wts))
 
 ##### [repository link](https://github.com/nesi/applications/tree/master/Rosetta/jobs/fixbb.serial)
 

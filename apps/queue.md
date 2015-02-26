@@ -20,7 +20,7 @@
    * 2.6.5
 
 
-Queue (version 2.6.4)
+Queue (version 2.5.2)
 
 
 

@@ -17,6 +17,7 @@
  * **Versions available**:
    * 2.3.0
    * 2.3.0-goolf-1.5.14-Python-2.7.8
+   * 2.3.0-ictce-5.4.0-Python-2.7.3
 
 
 Description: SCons is a software construction tool. - Homepage: http://www.scons.org/

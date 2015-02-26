@@ -13,13 +13,14 @@
 
 ### Details
 
- * **Homepage**:  n/a
+ * **Homepage**:  http://glaros.dtc.umn.edu/gkhome/metis/metis/overview 
  * **Versions available**:
    * 5.1.0
-   * 5.1.0_intel-2013-sandybridge
+   * 5.1.0-goolf-1.5.14
+   * 5.1.0-ictce-5.4.0
 
 
-metis 5.1.0 commpiled with Intel Cluster Studio XE 2013
+Description: METIS is a set of serial programs for partitioning graphs, partitioning finite element meshes,
 
 
 

@@ -14,10 +14,8 @@
 ### Details
 
  * **Homepage**:  n/a
- * **Versions available**:
-   * 1.4.8
-   * 1.4.9
-
+ * **Version available**: 1.4.8
+    
 
 Description: gcc and GFortran based compiler toolchain,
 

@@ -14,10 +14,8 @@
 ### Details
 
  * **Homepage**:  http://www.microbesonline.org/fasttree/ 
- * **Versions available**:
-   * 2.1.3
-   * 2.1.7-goolf-1.5.14
-
+ * **Version available**: 2.1.7-goolf-1.5.14
+    
 
 Guesser of phylogenetic trees based on sequence data
 

@@ -17,11 +17,10 @@
  * **Versions available**:
    * 2.34.3-gmpolf-1.4.8
    * 2.34.3-goolf-1.5.14
-   * 2.34.3-goolf-1.6.10
    * 2.34.3-ictce-5.4.0
 
 
-Description: GLib is one of the base libraries of the GTK+ project - Homepage: http://www.gtk.org/
+GLib is one of the base libraries of the GTK+ project - Homepage: http://www.gtk.org/
 
 
 
