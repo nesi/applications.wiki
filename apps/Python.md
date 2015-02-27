@@ -53,7 +53,7 @@ or for Python 3,
     pip3 freeze
 
 
-For Python 2:
+**For Python 2:**
 
     module load Python/2.7.8-goolf-1.5.14
     virtualenv --system-site-packages ~/mypython
