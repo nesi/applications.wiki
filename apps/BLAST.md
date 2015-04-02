@@ -45,7 +45,7 @@ Databases are located in /share/db/blast/db and will be updated on the 1st of th
 
 ##### Job description ([download](https://raw.github.com/nesi/applications/master/BLAST/jobs/multi-core/job.sl))
 
-```
+```bash
 #!/bin/bash
 #SBATCH --job-name       BLAST
 #SBATCH --cpus-per-task  16               # or 12 or 24
