@@ -22,7 +22,6 @@
 * [Abaqus](wiki/Abaqus)
 * [ANSYS](wiki/ANSYS)
 * [BLAST](wiki/BLAST)
-* [Gaussian](wiki/Gaussian)
 * [gromacs](wiki/gromacs)
 * [MATLAB](wiki/MATLAB)
 * [Octave](wiki/Octave)
@@ -141,7 +140,6 @@
 
 * [GapCloser](wiki/GapCloser)
 * [GATK](wiki/GATK)
-* [Gaussian](wiki/Gaussian)
 * [GCC](wiki/GCC)
 * [gccxml](wiki/gccxml)
 * [GeFREALIGN](wiki/GeFREALIGN)
