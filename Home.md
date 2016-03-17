@@ -19,7 +19,7 @@
 
 #### Top applications
 
-* [Abaqus](wiki/Abaqus)
+* [Abaqus](https://support.nesi.org.nz/hc/en-gb/articles/212457807-ABAQUS)
 * [ANSYS](wiki/ANSYS)
 * [BLAST](wiki/BLAST)
 * [Gaussian](https://support.nesi.org.nz/hc/en-gb/articles/207127857-Gaussian)
@@ -35,7 +35,7 @@
 
 ##### A
 
-* [Abaqus](wiki/Abaqus)
+* [Abaqus](https://support.nesi.org.nz/hc/en-gb/articles/212457807-ABAQUS)
 * [ABYSS](wiki/ABYSS)
 * [ALLPATHS-LG](wiki/ALLPATHS-LG)
 * [allpathslg](wiki/allpathslg)
