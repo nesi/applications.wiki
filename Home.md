@@ -424,7 +424,7 @@
 
 ##### V
 
-* [vasp](wiki/vasp)
+* [vasp](https://support.nesi.org.nz/hc/en-gb/articles/209379527-VASP)
 * [vcftools](wiki/vcftools)
 * [velvet](wiki/velvet)
 * [VirtualGL](wiki/VirtualGL)
