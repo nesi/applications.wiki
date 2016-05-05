@@ -26,7 +26,7 @@
 * [gromacs](wiki/gromacs)
 * [MATLAB](wiki/MATLAB)
 * [Octave](wiki/Octave)
-* [Python](wiki/Python)
+* [Python](https://support.nesi.org.nz/hc/en-gb/articles/207782537-Python)
 * [R](wiki/R)
 
 
@@ -345,7 +345,7 @@
 * [protobuf](wiki/protobuf)
 * [PyCogent](wiki/PyCogent)
 * [PyNAST](wiki/PyNAST)
-* [Python](wiki/Python)
+* [Python](https://support.nesi.org.nz/hc/en-gb/articles/207782537-Python)
 
 ##### Q
 
