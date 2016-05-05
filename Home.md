@@ -38,7 +38,6 @@
 * [Abaqus](https://support.nesi.org.nz/hc/en-gb/articles/212457807-ABAQUS)
 * [ABYSS](wiki/ABYSS)
 * [ALLPATHS-LG](https://support.nesi.org.nz/hc/en-gb/articles/218740578-ALLPATHS-LG)
-* [allpathslg](wiki/allpathslg)
 * [Amber](wiki/Amber)
 * [AMOS](wiki/AMOS)
 * [AmpliconNoise](wiki/AmpliconNoise)
