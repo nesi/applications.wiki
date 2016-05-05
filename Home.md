@@ -210,7 +210,7 @@
 ##### J
 
 * [JAGS](wiki/JAGS)
-* [Java](wiki/Java)
+* [Java](https://support.nesi.org.nz/hc/en-gb/articles/207765367-Java)
 * [Jellyfish](wiki/Jellyfish)
 * [julia](wiki/julia)
 * [JUnit](wiki/JUnit)
